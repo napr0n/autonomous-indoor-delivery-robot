@@ -201,6 +201,6 @@ ROS 2, Gazebo, Nav2 and SLAM Toolbox are third-party open-source projects. The Y
 description and vendor software are not redistributed here. Details:
 [ATTRIBUTION.md](ATTRIBUTION.md).
 
-No license has been chosen for this repository yet, so all rights are reserved for now. The
-package manifests (`package.xml`, `setup.py`) declare Apache-2.0, but no license file has been
-added; see [ATTRIBUTION.md](ATTRIBUTION.md#repository-license-status).
+My work in this repository is licensed under the [Apache License 2.0](LICENSE). A SLAM Toolbox
+configuration file and a vendor-derived container command are exceptions, listed in
+[ATTRIBUTION.md](ATTRIBUTION.md#license).

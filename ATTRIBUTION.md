@@ -52,7 +52,7 @@ repository is the **mission-logic and operator interface**: a teammate's Tkinter
 | Gazebo Classic 11 and `gazebo_ros_pkgs` | simulation and plugins | Apache-2.0 |
 | Nav2 1.1.20 (AMCL, map_server, NavFn, DWB, RotationShimController, BT Navigator, …) | localization, planning and control | Apache-2.0 / BSD / LGPL (varies by package) |
 | SLAM Toolbox | mapping | LGPL-2.1 |
-| NumPy, SciPy, Matplotlib, Pillow, PyYAML | analysis and figures | BSD-style / PSF-style |
+| NumPy, SciPy, Matplotlib, Pillow, PyYAML, pytest | analysis, figures and tests | BSD / PSF-based / HPND / MIT |
 
 These are installed from the ROS and Ubuntu package repositories. This repository contains
 configuration files and launch descriptions that use them, not copies of them.
@@ -67,21 +67,41 @@ configuration files and launch descriptions that use them, not copies of them.
   Gazebo; it never writes to the vendor package.
 - The hardware documentation describes the vendor software architecture, as inspected locally,
   so it can be used safely. It names vendor files and quotes configuration values (frame names,
-  LiDAR limits, default domain ID). It does not reproduce vendor source code.
+  LiDAR limits, default domain ID). It does not reproduce vendor source code, apart from the
+  single `docker run` command noted under [License](#license).
 - Gazebo screenshots and figures show the vendor robot model as rendered in simulation.
 
-## Repository license status
+## License
 
-**No open-source license has been applied to this repository yet.** Without a `LICENSE` file,
-the default is "all rights reserved": others may view the code on GitHub but have no grant to
-reuse it. That is acceptable for a portfolio, and it avoids granting rights that might not be
-mine alone to grant.
+Copyright 2026 Ronaldo Napoles. Except as listed below, the contents of this repository are
+licensed under the [Apache License, Version 2.0](LICENSE). That covers the source code,
+launch and configuration files, worlds, maps, tests, scripts, documentation, figures,
+construction drawing and experiment records. The package manifests (`package.xml`, `setup.py`)
+declare the same license.
 
-The package manifests (`package.xml`, `setup.py`) declare `Apache-2.0`, but no license text
-has been added, and the licensing decision is still open. Choosing a license requires
-confirming that the course and the team place no claim on this code. Vendor material and
-teammates' work are not in this repository and would not be covered by any license chosen
-here.
+Compatibility check (2026-11-23):
+
+- **Dependencies.** No third-party software is redistributed. ROS 2, Gazebo, Nav2, SLAM
+  Toolbox and the Python libraries are installed separately. They are used through their
+  public interfaces or run as separate processes. Nothing GPL-licensed is imported.
+- **Nav2-derived files.** These files are adapted from Nav2's Apache-2.0 defaults, so they are
+  compatible with this license; each header names its source and describes the changes:
+  - `config/nav2_office.yaml` (from `nav2_bringup/params/nav2_params.yaml`);
+  - the generated `deployment/src/team13_robot_bringup/config/nav2_hardware.yaml`;
+  - `deployment/src/team13_robot_bringup/behavior_trees/navigate_to_pose_hw_no_motion_recovery.xml`
+    (from `navigate_to_pose_w_replanning_and_recovery.xml`).
+
+Exceptions, i.e. material I do not license:
+
+- `config/slam_toolbox.yaml` is adapted from SLAM Toolbox's example
+  `mapper_params_online_async.yaml` (LGPL-2.1). To the extent it is derived from that file, it
+  remains under LGPL-2.1.
+- The `docker run` command in `deployment/scripts/ros2_humble_team13.sh` is adapted from
+  Yahboom's container start script. Yahboom's portion is not covered by this license; the rest
+  of the script is.
+- Screenshots and figures show third-party software interfaces (Gazebo, RViz) and the Yahboom
+  robot model as rendered in simulation. Those depicted works remain their owners'.
+- Yahboom vendor files and teammates' work are not in this repository.
 
 ## Screenshots and figures
 
