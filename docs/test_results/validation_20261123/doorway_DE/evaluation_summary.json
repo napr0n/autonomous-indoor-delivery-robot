@@ -1,0 +1,4839 @@
+{
+ "bag": "/home/ronaldo/team13_ws/validation_20261123_doorway_eval/bag",
+ "evaluations": 3019,
+ "summary": [
+  {
+   "t": 8.4,
+   "odom": [
+    0.001,
+    0.0,
+    -0.004,
+    -0.0,
+    -0.0
+   ],
+   "local_plan_end": [
+    0.822,
+    -0.56
+   ],
+   "local_plan_len": 42,
+   "n": 127,
+   "n_valid": 127,
+   "best": {
+    "vx": 0.06,
+    "wz": -0.35,
+    "total": 29.4,
+    "critics": {
+     "RotateToGoal": 0.0,
+     "Oscillation": 0.0,
+     "BaseObstacle": 0.0,
+     "GoalAlign": 14.4,
+     "PathAlign": 0.0,
+     "PathDist": 0.0,
+     "GoalDist": 15.0
+    },
+    "end": [
+     0.1,
+     -0.022
+    ]
+   },
+   "best_forward": {
+    "vx": 0.06,
+    "wz": -0.35,
+    "total": 29.4,
+    "critics": {
+     "RotateToGoal": 0.0,
+     "Oscillation": 0.0,
+     "BaseObstacle": 0.0,
+     "GoalAlign": 14.4,
+     "PathAlign": 0.0,
+     "PathDist": 0.0,
+     "GoalDist": 15.0
+    },
+    "end": [
+     0.1,
+     -0.022
+    ]
+   },
+   "best_pure_rotation": {
+    "vx": 0.0,
+    "wz": -0.05,
+    "total": 33.2,
+    "critics": {
+     "RotateToGoal": 0.0,
+     "Oscillation": 0.0,
+     "BaseObstacle": 0.0,
+     "GoalAlign": 15.6,
+     "PathAlign": 0.0,
+     "PathDist": 0.8,
+     "GoalDist": 16.8
+    },
+    "end": [
+     0.001,
+     0.0
+    ]
+   },
+   "best_stop": {
+    "vx": 0.0,
+    "wz": -0.0,
+    "total": 33.2,
+    "critics": {
+     "RotateToGoal": 0.0,
+     "Oscillation": 0.0,
+     "BaseObstacle": 0.0,
+     "GoalAlign": 15.6,
+     "PathAlign": 0.0,
+     "PathDist": 0.8,
+     "GoalDist": 16.8
+    },
+    "end": [
+     0.001,
+     0.0
+    ]
+   },
+   "vx_window": [
+    0.0,
+    0.06
+   ],
+   "wz_window": [
+    -0.35,
+    0.35
+   ]
+  },
+  {
+   "t": 14.4,
+   "odom": [
+    0.295,
+    -0.077,
+    -0.407,
+    0.053,
+    -0.011
+   ],
+   "local_plan_end": [
+    0.077,
+    -1.053
+   ],
+   "local_plan_len": 75,
+   "n": 127,
+   "n_valid": 127,
+   "best": {
+    "vx": 0.06,
+    "wz": -0.05,
+    "total": 21.6,
+    "critics": {
+     "RotateToGoal": 0.0,
+     "Oscillation": 0.0,
+     "BaseObstacle": 0.0,
+     "GoalAlign": 10.2,
+     "PathAlign": 0.0,
+     "PathDist": 0.0,
+     "GoalDist": 11.4
+    },
+    "end": [
+     0.402,
+     -0.129
+    ]
+   },
+   "best_forward": {
+    "vx": 0.06,
+    "wz": -0.05,
+    "total": 21.6,
+    "critics": {
+     "RotateToGoal": 0.0,
+     "Oscillation": 0.0,
+     "BaseObstacle": 0.0,
+     "GoalAlign": 10.2,
+     "PathAlign": 0.0,
+     "PathDist": 0.0,
+     "GoalDist": 11.4
+    },
+    "end": [
+     0.402,
+     -0.129
+    ]
+   },
+   "best_pure_rotation": {
+    "vx": 0.0,
+    "wz": -0.15,
+    "total": 25.2,
+    "critics": {
+     "RotateToGoal": 0.0,
+     "Oscillation": 0.0,
+     "BaseObstacle": 0.0,
+     "GoalAlign": 12.0,
+     "PathAlign": 0.0,
+     "PathDist": 0.0,
+     "GoalDist": 13.2
+    },
+    "end": [
+     0.303,
+     -0.081
+    ]
+   },
+   "best_stop": {
+    "vx": 0.0,
+    "wz": -0.0,
+    "total": 26.6,
+    "critics": {
+     "RotateToGoal": 0.0,
+     "Oscillation": 0.0,
+     "BaseObstacle": 0.0,
+     "GoalAlign": 12.0,
+     "PathAlign": 0.0,
+     "PathDist": 0.8,
+     "GoalDist": 13.8
+    },
+    "end": [
+     0.294,
+     -0.077
+    ]
+   },
+   "vx_window": [
+    0.0,
+    0.06
+   ],
+   "wz_window": [
+    -0.35,
+    0.35
+   ]
+  },
+  {
+   "t": 20.5,
+   "odom": [
+    0.416,
+    -0.137,
+    -0.69,
+    0.0,
+    0.007
+   ],
+   "local_plan_end": [
+    0.042,
+    -1.063
+   ],
+   "local_plan_len": 73,
+   "n": 127,
+   "n_valid": 63,
+   "best": {
+    "vx": 0.0,
+    "wz": 0.05,
+    "total": 31.8,
+    "critics": {
+     "RotateToGoal": 0.0,
+     "Oscillation": 0.0,
+     "BaseObstacle": 0.0,
+     "GoalAlign": 15.6,
+     "PathAlign": 0.0,
+     "PathDist": 0.0,
+     "GoalDist": 16.2
+    },
+    "end": [
+     0.416,
+     -0.137
+    ]
+   },
+   "best_forward": {
+    "vx": 0.0257,
+    "wz": 0.0,
+    "total": 31.8,
+    "critics": {
+     "RotateToGoal": 0.0,
+     "Oscillation": 0.0,
+     "BaseObstacle": 0.0,
+     "GoalAlign": 15.6,
+     "PathAlign": 0.0,
+     "PathDist": 0.0,
+     "GoalDist": 16.2
+    },
+    "end": [
+     0.455,
+     -0.169
+    ]
+   },
+   "best_pure_rotation": {
+    "vx": 0.0,
+    "wz": 0.05,
+    "total": 31.8,
+    "critics": {
+     "RotateToGoal": 0.0,
+     "Oscillation": 0.0,
+     "BaseObstacle": 0.0,
+     "GoalAlign": 15.6,
+     "PathAlign": 0.0,
+     "PathDist": 0.0,
+     "GoalDist": 16.2
+    },
+    "end": [
+     0.416,
+     -0.137
+    ]
+   },
+   "best_stop": null,
+   "vx_window": [
+    0.0,
+    0.06
+   ],
+   "wz_window": [
+    -0.35,
+    0.35
+   ]
+  },
+  {
+   "t": 26.5,
+   "odom": [
+    0.427,
+    -0.146,
+    -0.69,
+    -0.0,
+    -0.0
+   ],
+   "local_plan_end": [
+    0.042,
+    -1.063
+   ],
+   "local_plan_len": 73,
+   "n": 127,
+   "n_valid": 127,
+   "best": {
+    "vx": 0.0,
+    "wz": -0.0,
+    "total": 31.8,
+    "critics": {
+     "RotateToGoal": 0.0,
+     "Oscillation": 0.0,
+     "BaseObstacle": 0.0,
+     "GoalAlign": 15.6,
+     "PathAlign": 0.0,
+     "PathDist": 0.0,
+     "GoalDist": 16.2
+    },
+    "end": [
+     0.427,
+     -0.146
+    ]
+   },
+   "best_forward": {
+    "vx": 0.0257,
+    "wz": -0.0,
+    "total": 31.8,
+    "critics": {
+     "RotateToGoal": 0.0,
+     "Oscillation": 0.0,
+     "BaseObstacle": 0.0,
+     "GoalAlign": 15.6,
+     "PathAlign": 0.0,
+     "PathDist": 0.0,
+     "GoalDist": 16.2
+    },
+    "end": [
+     0.467,
+     -0.178
+    ]
+   },
+   "best_pure_rotation": {
+    "vx": 0.0,
+    "wz": 0.05,
+    "total": 31.8,
+    "critics": {
+     "RotateToGoal": 0.0,
+     "Oscillation": 0.0,
+     "BaseObstacle": 0.0,
+     "GoalAlign": 15.6,
+     "PathAlign": 0.0,
+     "PathDist": 0.0,
+     "GoalDist": 16.2
+    },
+    "end": [
+     0.427,
+     -0.146
+    ]
+   },
+   "best_stop": {
+    "vx": 0.0,
+    "wz": -0.0,
+    "total": 31.8,
+    "critics": {
+     "RotateToGoal": 0.0,
+     "Oscillation": 0.0,
+     "BaseObstacle": 0.0,
+     "GoalAlign": 15.6,
+     "PathAlign": 0.0,
+     "PathDist": 0.0,
+     "GoalDist": 16.2
+    },
+    "end": [
+     0.427,
+     -0.146
+    ]
+   },
+   "vx_window": [
+    0.0,
+    0.06
+   ],
+   "wz_window": [
+    -0.35,
+    0.35
+   ]
+  },
+  {
+   "t": 32.5,
+   "odom": [
+    0.427,
+    -0.146,
+    -0.689,
+    0.0,
+    0.0
+   ],
+   "local_plan_end": [
+    0.042,
+    -1.063
+   ],
+   "local_plan_len": 73,
+   "n": 127,
+   "n_valid": 127,
+   "best": {
+    "vx": 0.0,
+    "wz": -0.0,
+    "total": 31.8,
+    "critics": {
+     "RotateToGoal": 0.0,
+     "Oscillation": 0.0,
+     "BaseObstacle": 0.0,
+     "GoalAlign": 15.6,
+     "PathAlign": 0.0,
+     "PathDist": 0.0,
+     "GoalDist": 16.2
+    },
+    "end": [
+     0.427,
+     -0.146
+    ]
+   },
+   "best_forward": {
+    "vx": 0.0257,
+    "wz": -0.0,
+    "total": 31.8,
+    "critics": {
+     "RotateToGoal": 0.0,
+     "Oscillation": 0.0,
+     "BaseObstacle": 0.0,
+     "GoalAlign": 15.6,
+     "PathAlign": 0.0,
+     "PathDist": 0.0,
+     "GoalDist": 16.2
+    },
+    "end": [
+     0.467,
+     -0.179
+    ]
+   },
+   "best_pure_rotation": {
+    "vx": 0.0,
+    "wz": 0.05,
+    "total": 31.8,
+    "critics": {
+     "RotateToGoal": 0.0,
+     "Oscillation": 0.0,
+     "BaseObstacle": 0.0,
+     "GoalAlign": 15.6,
+     "PathAlign": 0.0,
+     "PathDist": 0.0,
+     "GoalDist": 16.2
+    },
+    "end": [
+     0.427,
+     -0.146
+    ]
+   },
+   "best_stop": {
+    "vx": 0.0,
+    "wz": -0.0,
+    "total": 31.8,
+    "critics": {
+     "RotateToGoal": 0.0,
+     "Oscillation": 0.0,
+     "BaseObstacle": 0.0,
+     "GoalAlign": 15.6,
+     "PathAlign": 0.0,
+     "PathDist": 0.0,
+     "GoalDist": 16.2
+    },
+    "end": [
+     0.427,
+     -0.146
+    ]
+   },
+   "vx_window": [
+    0.0,
+    0.06
+   ],
+   "wz_window": [
+    -0.35,
+    0.35
+   ]
+  },
+  {
+   "t": 38.5,
+   "odom": [
+    0.427,
+    -0.146,
+    -0.689,
+    -0.0,
+    -0.0
+   ],
+   "local_plan_end": [
+    0.042,
+    -1.063
+   ],
+   "local_plan_len": 73,
+   "n": 127,
+   "n_valid": 127,
+   "best": {
+    "vx": 0.0,
+    "wz": -0.0,
+    "total": 31.8,
+    "critics": {
+     "RotateToGoal": 0.0,
+     "Oscillation": 0.0,
+     "BaseObstacle": 0.0,
+     "GoalAlign": 15.6,
+     "PathAlign": 0.0,
+     "PathDist": 0.0,
+     "GoalDist": 16.2
+    },
+    "end": [
+     0.427,
+     -0.146
+    ]
+   },
+   "best_forward": {
+    "vx": 0.0257,
+    "wz": -0.0,
+    "total": 31.8,
+    "critics": {
+     "RotateToGoal": 0.0,
+     "Oscillation": 0.0,
+     "BaseObstacle": 0.0,
+     "GoalAlign": 15.6,
+     "PathAlign": 0.0,
+     "PathDist": 0.0,
+     "GoalDist": 16.2
+    },
+    "end": [
+     0.467,
+     -0.179
+    ]
+   },
+   "best_pure_rotation": {
+    "vx": 0.0,
+    "wz": 0.05,
+    "total": 31.8,
+    "critics": {
+     "RotateToGoal": 0.0,
+     "Oscillation": 0.0,
+     "BaseObstacle": 0.0,
+     "GoalAlign": 15.6,
+     "PathAlign": 0.0,
+     "PathDist": 0.0,
+     "GoalDist": 16.2
+    },
+    "end": [
+     0.427,
+     -0.146
+    ]
+   },
+   "best_stop": {
+    "vx": 0.0,
+    "wz": -0.0,
+    "total": 31.8,
+    "critics": {
+     "RotateToGoal": 0.0,
+     "Oscillation": 0.0,
+     "BaseObstacle": 0.0,
+     "GoalAlign": 15.6,
+     "PathAlign": 0.0,
+     "PathDist": 0.0,
+     "GoalDist": 16.2
+    },
+    "end": [
+     0.427,
+     -0.146
+    ]
+   },
+   "vx_window": [
+    0.0,
+    0.06
+   ],
+   "wz_window": [
+    -0.35,
+    0.35
+   ]
+  },
+  {
+   "t": 44.5,
+   "odom": [
+    0.428,
+    -0.146,
+    -0.688,
+    -0.0,
+    -0.0
+   ],
+   "local_plan_end": [
+    0.042,
+    -1.063
+   ],
+   "local_plan_len": 73,
+   "n": 127,
+   "n_valid": 127,
+   "best": {
+    "vx": 0.0,
+    "wz": -0.0,
+    "total": 31.8,
+    "critics": {
+     "RotateToGoal": 0.0,
+     "Oscillation": 0.0,
+     "BaseObstacle": 0.0,
+     "GoalAlign": 15.6,
+     "PathAlign": 0.0,
+     "PathDist": 0.0,
+     "GoalDist": 16.2
+    },
+    "end": [
+     0.428,
+     -0.146
+    ]
+   },
+   "best_forward": {
+    "vx": 0.0257,
+    "wz": -0.0,
+    "total": 31.8,
+    "critics": {
+     "RotateToGoal": 0.0,
+     "Oscillation": 0.0,
+     "BaseObstacle": 0.0,
+     "GoalAlign": 15.6,
+     "PathAlign": 0.0,
+     "PathDist": 0.0,
+     "GoalDist": 16.2
+    },
+    "end": [
+     0.467,
+     -0.179
+    ]
+   },
+   "best_pure_rotation": {
+    "vx": 0.0,
+    "wz": 0.05,
+    "total": 31.8,
+    "critics": {
+     "RotateToGoal": 0.0,
+     "Oscillation": 0.0,
+     "BaseObstacle": 0.0,
+     "GoalAlign": 15.6,
+     "PathAlign": 0.0,
+     "PathDist": 0.0,
+     "GoalDist": 16.2
+    },
+    "end": [
+     0.428,
+     -0.146
+    ]
+   },
+   "best_stop": {
+    "vx": 0.0,
+    "wz": -0.0,
+    "total": 31.8,
+    "critics": {
+     "RotateToGoal": 0.0,
+     "Oscillation": 0.0,
+     "BaseObstacle": 0.0,
+     "GoalAlign": 15.6,
+     "PathAlign": 0.0,
+     "PathDist": 0.0,
+     "GoalDist": 16.2
+    },
+    "end": [
+     0.428,
+     -0.146
+    ]
+   },
+   "vx_window": [
+    0.0,
+    0.06
+   ],
+   "wz_window": [
+    -0.35,
+    0.35
+   ]
+  },
+  {
+   "t": 50.5,
+   "odom": [
+    0.428,
+    -0.147,
+    -0.688,
+    -0.0,
+    -0.0
+   ],
+   "local_plan_end": [
+    0.042,
+    -1.063
+   ],
+   "local_plan_len": 73,
+   "n": 127,
+   "n_valid": 127,
+   "best": {
+    "vx": 0.0,
+    "wz": -0.0,
+    "total": 31.8,
+    "critics": {
+     "RotateToGoal": 0.0,
+     "Oscillation": 0.0,
+     "BaseObstacle": 0.0,
+     "GoalAlign": 15.6,
+     "PathAlign": 0.0,
+     "PathDist": 0.0,
+     "GoalDist": 16.2
+    },
+    "end": [
+     0.428,
+     -0.147
+    ]
+   },
+   "best_forward": {
+    "vx": 0.0257,
+    "wz": -0.0,
+    "total": 31.8,
+    "critics": {
+     "RotateToGoal": 0.0,
+     "Oscillation": 0.0,
+     "BaseObstacle": 0.0,
+     "GoalAlign": 15.6,
+     "PathAlign": 0.0,
+     "PathDist": 0.0,
+     "GoalDist": 16.2
+    },
+    "end": [
+     0.467,
+     -0.179
+    ]
+   },
+   "best_pure_rotation": {
+    "vx": 0.0,
+    "wz": 0.05,
+    "total": 31.8,
+    "critics": {
+     "RotateToGoal": 0.0,
+     "Oscillation": 0.0,
+     "BaseObstacle": 0.0,
+     "GoalAlign": 15.6,
+     "PathAlign": 0.0,
+     "PathDist": 0.0,
+     "GoalDist": 16.2
+    },
+    "end": [
+     0.428,
+     -0.147
+    ]
+   },
+   "best_stop": {
+    "vx": 0.0,
+    "wz": -0.0,
+    "total": 31.8,
+    "critics": {
+     "RotateToGoal": 0.0,
+     "Oscillation": 0.0,
+     "BaseObstacle": 0.0,
+     "GoalAlign": 15.6,
+     "PathAlign": 0.0,
+     "PathDist": 0.0,
+     "GoalDist": 16.2
+    },
+    "end": [
+     0.428,
+     -0.147
+    ]
+   },
+   "vx_window": [
+    0.0,
+    0.06
+   ],
+   "wz_window": [
+    -0.35,
+    0.35
+   ]
+  },
+  {
+   "t": 56.5,
+   "odom": [
+    0.428,
+    -0.147,
+    -0.688,
+    -0.0,
+    -0.0
+   ],
+   "local_plan_end": [
+    0.042,
+    -1.063
+   ],
+   "local_plan_len": 73,
+   "n": 127,
+   "n_valid": 127,
+   "best": {
+    "vx": 0.0,
+    "wz": -0.0,
+    "total": 31.8,
+    "critics": {
+     "RotateToGoal": 0.0,
+     "Oscillation": 0.0,
+     "BaseObstacle": 0.0,
+     "GoalAlign": 15.6,
+     "PathAlign": 0.0,
+     "PathDist": 0.0,
+     "GoalDist": 16.2
+    },
+    "end": [
+     0.428,
+     -0.147
+    ]
+   },
+   "best_forward": {
+    "vx": 0.0257,
+    "wz": -0.0,
+    "total": 31.8,
+    "critics": {
+     "RotateToGoal": 0.0,
+     "Oscillation": 0.0,
+     "BaseObstacle": 0.0,
+     "GoalAlign": 15.6,
+     "PathAlign": 0.0,
+     "PathDist": 0.0,
+     "GoalDist": 16.2
+    },
+    "end": [
+     0.468,
+     -0.179
+    ]
+   },
+   "best_pure_rotation": {
+    "vx": 0.0,
+    "wz": 0.05,
+    "total": 31.8,
+    "critics": {
+     "RotateToGoal": 0.0,
+     "Oscillation": 0.0,
+     "BaseObstacle": 0.0,
+     "GoalAlign": 15.6,
+     "PathAlign": 0.0,
+     "PathDist": 0.0,
+     "GoalDist": 16.2
+    },
+    "end": [
+     0.428,
+     -0.147
+    ]
+   },
+   "best_stop": {
+    "vx": 0.0,
+    "wz": -0.0,
+    "total": 31.8,
+    "critics": {
+     "RotateToGoal": 0.0,
+     "Oscillation": 0.0,
+     "BaseObstacle": 0.0,
+     "GoalAlign": 15.6,
+     "PathAlign": 0.0,
+     "PathDist": 0.0,
+     "GoalDist": 16.2
+    },
+    "end": [
+     0.428,
+     -0.147
+    ]
+   },
+   "vx_window": [
+    0.0,
+    0.06
+   ],
+   "wz_window": [
+    -0.35,
+    0.35
+   ]
+  },
+  {
+   "t": 75.3,
+   "odom": [
+    0.419,
+    -0.142,
+    -0.567,
+    -0.001,
+    -0.216
+   ],
+   "local_plan_end": [
+    -0.012,
+    -1.035
+   ],
+   "local_plan_len": 72,
+   "n": 127,
+   "n_valid": 127,
+   "best": {
+    "vx": 0.0086,
+    "wz": -0.1,
+    "total": 31.2,
+    "critics": {
+     "RotateToGoal": 0.0,
+     "Oscillation": 0.0,
+     "BaseObstacle": 0.0,
+     "GoalAlign": 15.6,
+     "PathAlign": 0.0,
+     "PathDist": 0.0,
+     "GoalDist": 15.6
+    },
+    "end": [
+     0.433,
+     -0.152
+    ]
+   },
+   "best_forward": {
+    "vx": 0.0257,
+    "wz": -0.35,
+    "total": 31.6,
+    "critics": {
+     "RotateToGoal": 0.0,
+     "Oscillation": 0.0,
+     "BaseObstacle": 0.0,
+     "GoalAlign": 14.4,
+     "PathAlign": 1.6,
+     "PathDist": 0.0,
+     "GoalDist": 15.6
+    },
+    "end": [
+     0.45,
+     -0.179
+    ]
+   },
+   "best_pure_rotation": {
+    "vx": 0.0,
+    "wz": -0.35,
+    "total": 32.8,
+    "critics": {
+     "RotateToGoal": 0.0,
+     "Oscillation": 0.0,
+     "BaseObstacle": 0.0,
+     "GoalAlign": 15.0,
+     "PathAlign": 0.8,
+     "PathDist": 0.8,
+     "GoalDist": 16.2
+    },
+    "end": [
+     0.419,
+     -0.142
+    ]
+   },
+   "best_stop": {
+    "vx": 0.0,
+    "wz": -0.0,
+    "total": 34.0,
+    "critics": {
+     "RotateToGoal": 0.0,
+     "Oscillation": 0.0,
+     "BaseObstacle": 0.0,
+     "GoalAlign": 16.2,
+     "PathAlign": 0.8,
+     "PathDist": 0.8,
+     "GoalDist": 16.2
+    },
+    "end": [
+     0.419,
+     -0.142
+    ]
+   },
+   "vx_window": [
+    0.0,
+    0.06
+   ],
+   "wz_window": [
+    -0.35,
+    0.35
+   ]
+  },
+  {
+   "t": 81.3,
+   "odom": [
+    0.427,
+    -0.144,
+    -0.664,
+    -0.0,
+    0.001
+   ],
+   "local_plan_end": [
+    -0.046,
+    -1.025
+   ],
+   "local_plan_len": 72,
+   "n": 127,
+   "n_valid": 127,
+   "best": {
+    "vx": 0.0,
+    "wz": -0.0,
+    "total": 32.4,
+    "critics": {
+     "RotateToGoal": 0.0,
+     "Oscillation": 0.0,
+     "BaseObstacle": 0.0,
+     "GoalAlign": 16.2,
+     "PathAlign": 0.0,
+     "PathDist": 0.0,
+     "GoalDist": 16.2
+    },
+    "end": [
+     0.427,
+     -0.144
+    ]
+   },
+   "best_forward": {
+    "vx": 0.0257,
+    "wz": -0.05,
+    "total": 32.4,
+    "critics": {
+     "RotateToGoal": 0.0,
+     "Oscillation": 0.0,
+     "BaseObstacle": 0.0,
+     "GoalAlign": 16.2,
+     "PathAlign": 0.0,
+     "PathDist": 0.0,
+     "GoalDist": 16.2
+    },
+    "end": [
+     0.467,
+     -0.177
+    ]
+   },
+   "best_pure_rotation": {
+    "vx": 0.0,
+    "wz": -0.35,
+    "total": 32.6,
+    "critics": {
+     "RotateToGoal": 0.0,
+     "Oscillation": 0.0,
+     "BaseObstacle": 0.0,
+     "GoalAlign": 15.6,
+     "PathAlign": 0.8,
+     "PathDist": 0.0,
+     "GoalDist": 16.2
+    },
+    "end": [
+     0.427,
+     -0.144
+    ]
+   },
+   "best_stop": {
+    "vx": 0.0,
+    "wz": -0.0,
+    "total": 32.4,
+    "critics": {
+     "RotateToGoal": 0.0,
+     "Oscillation": 0.0,
+     "BaseObstacle": 0.0,
+     "GoalAlign": 16.2,
+     "PathAlign": 0.0,
+     "PathDist": 0.0,
+     "GoalDist": 16.2
+    },
+    "end": [
+     0.427,
+     -0.144
+    ]
+   },
+   "vx_window": [
+    0.0,
+    0.06
+   ],
+   "wz_window": [
+    -0.35,
+    0.35
+   ]
+  },
+  {
+   "t": 87.4,
+   "odom": [
+    0.428,
+    -0.145,
+    -0.667,
+    0.0,
+    0.003
+   ],
+   "local_plan_end": [
+    -0.046,
+    -1.025
+   ],
+   "local_plan_len": 72,
+   "n": 127,
+   "n_valid": 127,
+   "best": {
+    "vx": 0.0,
+    "wz": -0.0,
+    "total": 32.4,
+    "critics": {
+     "RotateToGoal": 0.0,
+     "Oscillation": 0.0,
+     "BaseObstacle": 0.0,
+     "GoalAlign": 16.2,
+     "PathAlign": 0.0,
+     "PathDist": 0.0,
+     "GoalDist": 16.2
+    },
+    "end": [
+     0.428,
+     -0.145
+    ]
+   },
+   "best_forward": {
+    "vx": 0.0257,
+    "wz": -0.05,
+    "total": 32.4,
+    "critics": {
+     "RotateToGoal": 0.0,
+     "Oscillation": 0.0,
+     "BaseObstacle": 0.0,
+     "GoalAlign": 16.2,
+     "PathAlign": 0.0,
+     "PathDist": 0.0,
+     "GoalDist": 16.2
+    },
+    "end": [
+     0.467,
+     -0.178
+    ]
+   },
+   "best_pure_rotation": {
+    "vx": 0.0,
+    "wz": -0.35,
+    "total": 32.6,
+    "critics": {
+     "RotateToGoal": 0.0,
+     "Oscillation": 0.0,
+     "BaseObstacle": 0.0,
+     "GoalAlign": 15.6,
+     "PathAlign": 0.8,
+     "PathDist": 0.0,
+     "GoalDist": 16.2
+    },
+    "end": [
+     0.428,
+     -0.145
+    ]
+   },
+   "best_stop": {
+    "vx": 0.0,
+    "wz": -0.0,
+    "total": 32.4,
+    "critics": {
+     "RotateToGoal": 0.0,
+     "Oscillation": 0.0,
+     "BaseObstacle": 0.0,
+     "GoalAlign": 16.2,
+     "PathAlign": 0.0,
+     "PathDist": 0.0,
+     "GoalDist": 16.2
+    },
+    "end": [
+     0.428,
+     -0.145
+    ]
+   },
+   "vx_window": [
+    0.0,
+    0.06
+   ],
+   "wz_window": [
+    -0.35,
+    0.35
+   ]
+  },
+  {
+   "t": 93.4,
+   "odom": [
+    0.428,
+    -0.145,
+    -0.671,
+    -0.0,
+    0.002
+   ],
+   "local_plan_end": [
+    -0.046,
+    -1.025
+   ],
+   "local_plan_len": 72,
+   "n": 127,
+   "n_valid": 127,
+   "best": {
+    "vx": 0.0,
+    "wz": -0.05,
+    "total": 32.4,
+    "critics": {
+     "RotateToGoal": 0.0,
+     "Oscillation": 0.0,
+     "BaseObstacle": 0.0,
+     "GoalAlign": 16.2,
+     "PathAlign": 0.0,
+     "PathDist": 0.0,
+     "GoalDist": 16.2
+    },
+    "end": [
+     0.428,
+     -0.145
+    ]
+   },
+   "best_forward": {
+    "vx": 0.0257,
+    "wz": -0.05,
+    "total": 32.4,
+    "critics": {
+     "RotateToGoal": 0.0,
+     "Oscillation": 0.0,
+     "BaseObstacle": 0.0,
+     "GoalAlign": 16.2,
+     "PathAlign": 0.0,
+     "PathDist": 0.0,
+     "GoalDist": 16.2
+    },
+    "end": [
+     0.467,
+     -0.179
+    ]
+   },
+   "best_pure_rotation": {
+    "vx": 0.0,
+    "wz": -0.05,
+    "total": 32.4,
+    "critics": {
+     "RotateToGoal": 0.0,
+     "Oscillation": 0.0,
+     "BaseObstacle": 0.0,
+     "GoalAlign": 16.2,
+     "PathAlign": 0.0,
+     "PathDist": 0.0,
+     "GoalDist": 16.2
+    },
+    "end": [
+     0.428,
+     -0.145
+    ]
+   },
+   "best_stop": {
+    "vx": 0.0,
+    "wz": -0.0,
+    "total": 32.4,
+    "critics": {
+     "RotateToGoal": 0.0,
+     "Oscillation": 0.0,
+     "BaseObstacle": 0.0,
+     "GoalAlign": 16.2,
+     "PathAlign": 0.0,
+     "PathDist": 0.0,
+     "GoalDist": 16.2
+    },
+    "end": [
+     0.428,
+     -0.145
+    ]
+   },
+   "vx_window": [
+    0.0,
+    0.06
+   ],
+   "wz_window": [
+    -0.35,
+    0.35
+   ]
+  },
+  {
+   "t": 99.4,
+   "odom": [
+    0.428,
+    -0.146,
+    -0.674,
+    0.0,
+    0.0
+   ],
+   "local_plan_end": [
+    -0.046,
+    -1.025
+   ],
+   "local_plan_len": 72,
+   "n": 127,
+   "n_valid": 127,
+   "best": {
+    "vx": 0.0,
+    "wz": -0.05,
+    "total": 32.4,
+    "critics": {
+     "RotateToGoal": 0.0,
+     "Oscillation": 0.0,
+     "BaseObstacle": 0.0,
+     "GoalAlign": 16.2,
+     "PathAlign": 0.0,
+     "PathDist": 0.0,
+     "GoalDist": 16.2
+    },
+    "end": [
+     0.428,
+     -0.146
+    ]
+   },
+   "best_forward": {
+    "vx": 0.0257,
+    "wz": -0.05,
+    "total": 32.4,
+    "critics": {
+     "RotateToGoal": 0.0,
+     "Oscillation": 0.0,
+     "BaseObstacle": 0.0,
+     "GoalAlign": 16.2,
+     "PathAlign": 0.0,
+     "PathDist": 0.0,
+     "GoalDist": 16.2
+    },
+    "end": [
+     0.468,
+     -0.179
+    ]
+   },
+   "best_pure_rotation": {
+    "vx": 0.0,
+    "wz": -0.05,
+    "total": 32.4,
+    "critics": {
+     "RotateToGoal": 0.0,
+     "Oscillation": 0.0,
+     "BaseObstacle": 0.0,
+     "GoalAlign": 16.2,
+     "PathAlign": 0.0,
+     "PathDist": 0.0,
+     "GoalDist": 16.2
+    },
+    "end": [
+     0.428,
+     -0.146
+    ]
+   },
+   "best_stop": {
+    "vx": 0.0,
+    "wz": -0.0,
+    "total": 32.4,
+    "critics": {
+     "RotateToGoal": 0.0,
+     "Oscillation": 0.0,
+     "BaseObstacle": 0.0,
+     "GoalAlign": 16.2,
+     "PathAlign": 0.0,
+     "PathDist": 0.0,
+     "GoalDist": 16.2
+    },
+    "end": [
+     0.428,
+     -0.146
+    ]
+   },
+   "vx_window": [
+    0.0,
+    0.06
+   ],
+   "wz_window": [
+    -0.35,
+    0.35
+   ]
+  },
+  {
+   "t": 105.4,
+   "odom": [
+    0.429,
+    -0.146,
+    -0.676,
+    -0.0,
+    0.001
+   ],
+   "local_plan_end": [
+    -0.046,
+    -1.025
+   ],
+   "local_plan_len": 72,
+   "n": 127,
+   "n_valid": 127,
+   "best": {
+    "vx": 0.0,
+    "wz": -0.05,
+    "total": 32.4,
+    "critics": {
+     "RotateToGoal": 0.0,
+     "Oscillation": 0.0,
+     "BaseObstacle": 0.0,
+     "GoalAlign": 16.2,
+     "PathAlign": 0.0,
+     "PathDist": 0.0,
+     "GoalDist": 16.2
+    },
+    "end": [
+     0.429,
+     -0.146
+    ]
+   },
+   "best_forward": {
+    "vx": 0.0257,
+    "wz": -0.05,
+    "total": 32.4,
+    "critics": {
+     "RotateToGoal": 0.0,
+     "Oscillation": 0.0,
+     "BaseObstacle": 0.0,
+     "GoalAlign": 16.2,
+     "PathAlign": 0.0,
+     "PathDist": 0.0,
+     "GoalDist": 16.2
+    },
+    "end": [
+     0.468,
+     -0.179
+    ]
+   },
+   "best_pure_rotation": {
+    "vx": 0.0,
+    "wz": -0.05,
+    "total": 32.4,
+    "critics": {
+     "RotateToGoal": 0.0,
+     "Oscillation": 0.0,
+     "BaseObstacle": 0.0,
+     "GoalAlign": 16.2,
+     "PathAlign": 0.0,
+     "PathDist": 0.0,
+     "GoalDist": 16.2
+    },
+    "end": [
+     0.429,
+     -0.146
+    ]
+   },
+   "best_stop": {
+    "vx": 0.0,
+    "wz": -0.0,
+    "total": 32.4,
+    "critics": {
+     "RotateToGoal": 0.0,
+     "Oscillation": 0.0,
+     "BaseObstacle": 0.0,
+     "GoalAlign": 16.2,
+     "PathAlign": 0.0,
+     "PathDist": 0.0,
+     "GoalDist": 16.2
+    },
+    "end": [
+     0.429,
+     -0.146
+    ]
+   },
+   "vx_window": [
+    0.0,
+    0.06
+   ],
+   "wz_window": [
+    -0.35,
+    0.35
+   ]
+  },
+  {
+   "t": 112.6,
+   "odom": [
+    0.429,
+    -0.146,
+    -0.675,
+    0.0,
+    0.006
+   ],
+   "local_plan_end": [
+    -0.046,
+    -1.025
+   ],
+   "local_plan_len": 72,
+   "n": 127,
+   "n_valid": 127,
+   "best": {
+    "vx": 0.0,
+    "wz": -0.0,
+    "total": 32.4,
+    "critics": {
+     "RotateToGoal": 0.0,
+     "Oscillation": 0.0,
+     "BaseObstacle": 0.0,
+     "GoalAlign": 16.2,
+     "PathAlign": 0.0,
+     "PathDist": 0.0,
+     "GoalDist": 16.2
+    },
+    "end": [
+     0.427,
+     -0.148
+    ]
+   },
+   "best_forward": {
+    "vx": 0.0257,
+    "wz": -0.0,
+    "total": 32.4,
+    "critics": {
+     "RotateToGoal": 0.0,
+     "Oscillation": 0.0,
+     "BaseObstacle": 0.0,
+     "GoalAlign": 16.2,
+     "PathAlign": 0.0,
+     "PathDist": 0.0,
+     "GoalDist": 16.2
+    },
+    "end": [
+     0.467,
+     -0.18
+    ]
+   },
+   "best_pure_rotation": {
+    "vx": 0.0,
+    "wz": 0.05,
+    "total": 32.4,
+    "critics": {
+     "RotateToGoal": 0.0,
+     "Oscillation": 0.0,
+     "BaseObstacle": 0.0,
+     "GoalAlign": 16.2,
+     "PathAlign": 0.0,
+     "PathDist": 0.0,
+     "GoalDist": 16.2
+    },
+    "end": [
+     0.427,
+     -0.148
+    ]
+   },
+   "best_stop": {
+    "vx": 0.0,
+    "wz": -0.0,
+    "total": 32.4,
+    "critics": {
+     "RotateToGoal": 0.0,
+     "Oscillation": 0.0,
+     "BaseObstacle": 0.0,
+     "GoalAlign": 16.2,
+     "PathAlign": 0.0,
+     "PathDist": 0.0,
+     "GoalDist": 16.2
+    },
+    "end": [
+     0.427,
+     -0.148
+    ]
+   },
+   "vx_window": [
+    0.0,
+    0.06
+   ],
+   "wz_window": [
+    -0.35,
+    0.35
+   ]
+  },
+  {
+   "t": 118.6,
+   "odom": [
+    0.429,
+    -0.145,
+    -0.667,
+    0.0,
+    0.006
+   ],
+   "local_plan_end": [
+    -0.021,
+    -1.025
+   ],
+   "local_plan_len": 71,
+   "n": 127,
+   "n_valid": 127,
+   "best": {
+    "vx": 0.0,
+    "wz": -0.0,
+    "total": 31.8,
+    "critics": {
+     "RotateToGoal": 0.0,
+     "Oscillation": 0.0,
+     "BaseObstacle": 0.0,
+     "GoalAlign": 15.6,
+     "PathAlign": 0.0,
+     "PathDist": 0.0,
+     "GoalDist": 16.2
+    },
+    "end": [
+     0.428,
+     -0.147
+    ]
+   },
+   "best_forward": {
+    "vx": 0.0257,
+    "wz": -0.05,
+    "total": 31.8,
+    "critics": {
+     "RotateToGoal": 0.0,
+     "Oscillation": 0.0,
+     "BaseObstacle": 0.0,
+     "GoalAlign": 15.6,
+     "PathAlign": 0.0,
+     "PathDist": 0.0,
+     "GoalDist": 16.2
+    },
+    "end": [
+     0.467,
+     -0.18
+    ]
+   },
+   "best_pure_rotation": {
+    "vx": 0.0,
+    "wz": 0.05,
+    "total": 31.8,
+    "critics": {
+     "RotateToGoal": 0.0,
+     "Oscillation": 0.0,
+     "BaseObstacle": 0.0,
+     "GoalAlign": 15.6,
+     "PathAlign": 0.0,
+     "PathDist": 0.0,
+     "GoalDist": 16.2
+    },
+    "end": [
+     0.428,
+     -0.147
+    ]
+   },
+   "best_stop": {
+    "vx": 0.0,
+    "wz": -0.0,
+    "total": 31.8,
+    "critics": {
+     "RotateToGoal": 0.0,
+     "Oscillation": 0.0,
+     "BaseObstacle": 0.0,
+     "GoalAlign": 15.6,
+     "PathAlign": 0.0,
+     "PathDist": 0.0,
+     "GoalDist": 16.2
+    },
+    "end": [
+     0.428,
+     -0.147
+    ]
+   },
+   "vx_window": [
+    0.0,
+    0.06
+   ],
+   "wz_window": [
+    -0.35,
+    0.35
+   ]
+  },
+  {
+   "t": 124.6,
+   "odom": [
+    0.43,
+    -0.145,
+    -0.677,
+    0.0,
+    -0.002
+   ],
+   "local_plan_end": [
+    -0.021,
+    -1.025
+   ],
+   "local_plan_len": 71,
+   "n": 127,
+   "n_valid": 127,
+   "best": {
+    "vx": 0.0,
+    "wz": -0.05,
+    "total": 31.8,
+    "critics": {
+     "RotateToGoal": 0.0,
+     "Oscillation": 0.0,
+     "BaseObstacle": 0.0,
+     "GoalAlign": 15.6,
+     "PathAlign": 0.0,
+     "PathDist": 0.0,
+     "GoalDist": 16.2
+    },
+    "end": [
+     0.43,
+     -0.145
+    ]
+   },
+   "best_forward": {
+    "vx": 0.0257,
+    "wz": -0.05,
+    "total": 31.8,
+    "critics": {
+     "RotateToGoal": 0.0,
+     "Oscillation": 0.0,
+     "BaseObstacle": 0.0,
+     "GoalAlign": 15.6,
+     "PathAlign": 0.0,
+     "PathDist": 0.0,
+     "GoalDist": 16.2
+    },
+    "end": [
+     0.469,
+     -0.179
+    ]
+   },
+   "best_pure_rotation": {
+    "vx": 0.0,
+    "wz": -0.05,
+    "total": 31.8,
+    "critics": {
+     "RotateToGoal": 0.0,
+     "Oscillation": 0.0,
+     "BaseObstacle": 0.0,
+     "GoalAlign": 15.6,
+     "PathAlign": 0.0,
+     "PathDist": 0.0,
+     "GoalDist": 16.2
+    },
+    "end": [
+     0.43,
+     -0.145
+    ]
+   },
+   "best_stop": {
+    "vx": 0.0,
+    "wz": -0.0,
+    "total": 31.8,
+    "critics": {
+     "RotateToGoal": 0.0,
+     "Oscillation": 0.0,
+     "BaseObstacle": 0.0,
+     "GoalAlign": 15.6,
+     "PathAlign": 0.0,
+     "PathDist": 0.0,
+     "GoalDist": 16.2
+    },
+    "end": [
+     0.43,
+     -0.145
+    ]
+   },
+   "vx_window": [
+    0.0,
+    0.06
+   ],
+   "wz_window": [
+    -0.35,
+    0.35
+   ]
+  },
+  {
+   "t": 130.6,
+   "odom": [
+    0.43,
+    -0.146,
+    -0.69,
+    0.0,
+    -0.002
+   ],
+   "local_plan_end": [
+    -0.021,
+    -1.025
+   ],
+   "local_plan_len": 71,
+   "n": 127,
+   "n_valid": 127,
+   "best": {
+    "vx": 0.0,
+    "wz": -0.05,
+    "total": 31.8,
+    "critics": {
+     "RotateToGoal": 0.0,
+     "Oscillation": 0.0,
+     "BaseObstacle": 0.0,
+     "GoalAlign": 15.6,
+     "PathAlign": 0.0,
+     "PathDist": 0.0,
+     "GoalDist": 16.2
+    },
+    "end": [
+     0.43,
+     -0.146
+    ]
+   },
+   "best_forward": {
+    "vx": 0.0257,
+    "wz": -0.0,
+    "total": 31.8,
+    "critics": {
+     "RotateToGoal": 0.0,
+     "Oscillation": 0.0,
+     "BaseObstacle": 0.0,
+     "GoalAlign": 15.6,
+     "PathAlign": 0.0,
+     "PathDist": 0.0,
+     "GoalDist": 16.2
+    },
+    "end": [
+     0.47,
+     -0.178
+    ]
+   },
+   "best_pure_rotation": {
+    "vx": 0.0,
+    "wz": -0.05,
+    "total": 31.8,
+    "critics": {
+     "RotateToGoal": 0.0,
+     "Oscillation": 0.0,
+     "BaseObstacle": 0.0,
+     "GoalAlign": 15.6,
+     "PathAlign": 0.0,
+     "PathDist": 0.0,
+     "GoalDist": 16.2
+    },
+    "end": [
+     0.43,
+     -0.146
+    ]
+   },
+   "best_stop": {
+    "vx": 0.0,
+    "wz": -0.0,
+    "total": 31.8,
+    "critics": {
+     "RotateToGoal": 0.0,
+     "Oscillation": 0.0,
+     "BaseObstacle": 0.0,
+     "GoalAlign": 15.6,
+     "PathAlign": 0.0,
+     "PathDist": 0.0,
+     "GoalDist": 16.2
+    },
+    "end": [
+     0.43,
+     -0.146
+    ]
+   },
+   "vx_window": [
+    0.0,
+    0.06
+   ],
+   "wz_window": [
+    -0.35,
+    0.35
+   ]
+  },
+  {
+   "t": 136.6,
+   "odom": [
+    0.437,
+    -0.151,
+    -0.751,
+    0.0,
+    -0.002
+   ],
+   "local_plan_end": [
+    -0.021,
+    -1.031
+   ],
+   "local_plan_len": 71,
+   "n": 127,
+   "n_valid": 127,
+   "best": {
+    "vx": 0.0,
+    "wz": -0.05,
+    "total": 31.2,
+    "critics": {
+     "RotateToGoal": 0.0,
+     "Oscillation": 0.0,
+     "BaseObstacle": 0.0,
+     "GoalAlign": 15.6,
+     "PathAlign": 0.0,
+     "PathDist": 0.0,
+     "GoalDist": 15.6
+    },
+    "end": [
+     0.437,
+     -0.151
+    ]
+   },
+   "best_forward": {
+    "vx": 0.0343,
+    "wz": -0.05,
+    "total": 31.8,
+    "critics": {
+     "RotateToGoal": 0.0,
+     "Oscillation": 0.0,
+     "BaseObstacle": 0.0,
+     "GoalAlign": 15.6,
+     "PathAlign": 0.0,
+     "PathDist": 0.0,
+     "GoalDist": 16.2
+    },
+    "end": [
+     0.486,
+     -0.199
+    ]
+   },
+   "best_pure_rotation": {
+    "vx": 0.0,
+    "wz": -0.05,
+    "total": 31.2,
+    "critics": {
+     "RotateToGoal": 0.0,
+     "Oscillation": 0.0,
+     "BaseObstacle": 0.0,
+     "GoalAlign": 15.6,
+     "PathAlign": 0.0,
+     "PathDist": 0.0,
+     "GoalDist": 15.6
+    },
+    "end": [
+     0.437,
+     -0.151
+    ]
+   },
+   "best_stop": {
+    "vx": 0.0,
+    "wz": -0.0,
+    "total": 31.2,
+    "critics": {
+     "RotateToGoal": 0.0,
+     "Oscillation": 0.0,
+     "BaseObstacle": 0.0,
+     "GoalAlign": 15.6,
+     "PathAlign": 0.0,
+     "PathDist": 0.0,
+     "GoalDist": 15.6
+    },
+    "end": [
+     0.437,
+     -0.151
+    ]
+   },
+   "vx_window": [
+    0.0,
+    0.06
+   ],
+   "wz_window": [
+    -0.35,
+    0.35
+   ]
+  },
+  {
+   "t": 142.6,
+   "odom": [
+    0.438,
+    -0.151,
+    -0.763,
+    0.0,
+    -0.002
+   ],
+   "local_plan_end": [
+    -0.018,
+    -1.031
+   ],
+   "local_plan_len": 71,
+   "n": 127,
+   "n_valid": 127,
+   "best": {
+    "vx": 0.0,
+    "wz": -0.05,
+    "total": 31.2,
+    "critics": {
+     "RotateToGoal": 0.0,
+     "Oscillation": 0.0,
+     "BaseObstacle": 0.0,
+     "GoalAlign": 15.6,
+     "PathAlign": 0.0,
+     "PathDist": 0.0,
+     "GoalDist": 15.6
+    },
+    "end": [
+     0.438,
+     -0.151
+    ]
+   },
+   "best_forward": {
+    "vx": 0.0343,
+    "wz": -0.0,
+    "total": 31.8,
+    "critics": {
+     "RotateToGoal": 0.0,
+     "Oscillation": 0.0,
+     "BaseObstacle": 0.0,
+     "GoalAlign": 15.6,
+     "PathAlign": 0.0,
+     "PathDist": 0.0,
+     "GoalDist": 16.2
+    },
+    "end": [
+     0.487,
+     -0.198
+    ]
+   },
+   "best_pure_rotation": {
+    "vx": 0.0,
+    "wz": -0.05,
+    "total": 31.2,
+    "critics": {
+     "RotateToGoal": 0.0,
+     "Oscillation": 0.0,
+     "BaseObstacle": 0.0,
+     "GoalAlign": 15.6,
+     "PathAlign": 0.0,
+     "PathDist": 0.0,
+     "GoalDist": 15.6
+    },
+    "end": [
+     0.438,
+     -0.151
+    ]
+   },
+   "best_stop": {
+    "vx": 0.0,
+    "wz": -0.0,
+    "total": 31.2,
+    "critics": {
+     "RotateToGoal": 0.0,
+     "Oscillation": 0.0,
+     "BaseObstacle": 0.0,
+     "GoalAlign": 15.6,
+     "PathAlign": 0.0,
+     "PathDist": 0.0,
+     "GoalDist": 15.6
+    },
+    "end": [
+     0.438,
+     -0.151
+    ]
+   },
+   "vx_window": [
+    0.0,
+    0.06
+   ],
+   "wz_window": [
+    -0.35,
+    0.35
+   ]
+  },
+  {
+   "t": 148.6,
+   "odom": [
+    0.438,
+    -0.151,
+    -0.774,
+    0.0,
+    -0.002
+   ],
+   "local_plan_end": [
+    -0.018,
+    -1.031
+   ],
+   "local_plan_len": 71,
+   "n": 127,
+   "n_valid": 127,
+   "best": {
+    "vx": 0.0,
+    "wz": -0.05,
+    "total": 31.2,
+    "critics": {
+     "RotateToGoal": 0.0,
+     "Oscillation": 0.0,
+     "BaseObstacle": 0.0,
+     "GoalAlign": 15.6,
+     "PathAlign": 0.0,
+     "PathDist": 0.0,
+     "GoalDist": 15.6
+    },
+    "end": [
+     0.438,
+     -0.151
+    ]
+   },
+   "best_forward": {
+    "vx": 0.0343,
+    "wz": -0.0,
+    "total": 31.8,
+    "critics": {
+     "RotateToGoal": 0.0,
+     "Oscillation": 0.0,
+     "BaseObstacle": 0.0,
+     "GoalAlign": 15.6,
+     "PathAlign": 0.0,
+     "PathDist": 0.0,
+     "GoalDist": 16.2
+    },
+    "end": [
+     0.487,
+     -0.199
+    ]
+   },
+   "best_pure_rotation": {
+    "vx": 0.0,
+    "wz": -0.05,
+    "total": 31.2,
+    "critics": {
+     "RotateToGoal": 0.0,
+     "Oscillation": 0.0,
+     "BaseObstacle": 0.0,
+     "GoalAlign": 15.6,
+     "PathAlign": 0.0,
+     "PathDist": 0.0,
+     "GoalDist": 15.6
+    },
+    "end": [
+     0.438,
+     -0.151
+    ]
+   },
+   "best_stop": {
+    "vx": 0.0,
+    "wz": -0.0,
+    "total": 31.2,
+    "critics": {
+     "RotateToGoal": 0.0,
+     "Oscillation": 0.0,
+     "BaseObstacle": 0.0,
+     "GoalAlign": 15.6,
+     "PathAlign": 0.0,
+     "PathDist": 0.0,
+     "GoalDist": 15.6
+    },
+    "end": [
+     0.438,
+     -0.151
+    ]
+   },
+   "vx_window": [
+    0.0,
+    0.06
+   ],
+   "wz_window": [
+    -0.35,
+    0.35
+   ]
+  },
+  {
+   "t": 159.4,
+   "odom": [
+    0.232,
+    0.071,
+    -0.822,
+    -0.052,
+    -0.001
+   ],
+   "local_plan_end": [
+    0.863,
+    -0.683
+   ],
+   "local_plan_len": 41,
+   "n": 127,
+   "n_valid": 127,
+   "best": {
+    "vx": 0.0429,
+    "wz": 0.15,
+    "total": 30.0,
+    "critics": {
+     "RotateToGoal": 0.0,
+     "Oscillation": 0.0,
+     "BaseObstacle": 0.0,
+     "GoalAlign": 14.4,
+     "PathAlign": 0.0,
+     "PathDist": 0.0,
+     "GoalDist": 15.6
+    },
+    "end": [
+     0.266,
+     0.047
+    ]
+   },
+   "best_forward": {
+    "vx": 0.0429,
+    "wz": 0.15,
+    "total": 30.0,
+    "critics": {
+     "RotateToGoal": 0.0,
+     "Oscillation": 0.0,
+     "BaseObstacle": 0.0,
+     "GoalAlign": 14.4,
+     "PathAlign": 0.0,
+     "PathDist": 0.0,
+     "GoalDist": 15.6
+    },
+    "end": [
+     0.266,
+     0.047
+    ]
+   },
+   "best_pure_rotation": {
+    "vx": 0.0,
+    "wz": 0.05,
+    "total": 33.2,
+    "critics": {
+     "RotateToGoal": 0.0,
+     "Oscillation": 0.0,
+     "BaseObstacle": 0.0,
+     "GoalAlign": 15.6,
+     "PathAlign": 0.0,
+     "PathDist": 0.8,
+     "GoalDist": 16.8
+    },
+    "end": [
+     0.23,
+     0.073
+    ]
+   },
+   "best_stop": {
+    "vx": 0.0,
+    "wz": -0.0,
+    "total": 34.0,
+    "critics": {
+     "RotateToGoal": 0.0,
+     "Oscillation": 0.0,
+     "BaseObstacle": 0.0,
+     "GoalAlign": 15.6,
+     "PathAlign": 0.8,
+     "PathDist": 0.8,
+     "GoalDist": 16.8
+    },
+    "end": [
+     0.23,
+     0.073
+    ]
+   },
+   "vx_window": [
+    0.0,
+    0.06
+   ],
+   "wz_window": [
+    -0.35,
+    0.35
+   ]
+  },
+  {
+   "t": 165.4,
+   "odom": [
+    0.396,
+    -0.1,
+    -0.779,
+    0.022,
+    -0.074
+   ],
+   "local_plan_end": [
+    0.083,
+    -1.044
+   ],
+   "local_plan_len": 69,
+   "n": 127,
+   "n_valid": 127,
+   "best": {
+    "vx": 0.0,
+    "wz": -0.35,
+    "total": 28.2,
+    "critics": {
+     "RotateToGoal": 0.0,
+     "Oscillation": 0.0,
+     "BaseObstacle": 0.0,
+     "GoalAlign": 13.8,
+     "PathAlign": 0.0,
+     "PathDist": 0.0,
+     "GoalDist": 14.4
+    },
+    "end": [
+     0.397,
+     -0.101
+    ]
+   },
+   "best_forward": {
+    "vx": 0.0343,
+    "wz": -0.05,
+    "total": 28.8,
+    "critics": {
+     "RotateToGoal": 0.0,
+     "Oscillation": 0.0,
+     "BaseObstacle": 0.0,
+     "GoalAlign": 14.4,
+     "PathAlign": 0.0,
+     "PathDist": 0.0,
+     "GoalDist": 14.4
+    },
+    "end": [
+     0.444,
+     -0.151
+    ]
+   },
+   "best_pure_rotation": {
+    "vx": 0.0,
+    "wz": -0.35,
+    "total": 28.2,
+    "critics": {
+     "RotateToGoal": 0.0,
+     "Oscillation": 0.0,
+     "BaseObstacle": 0.0,
+     "GoalAlign": 13.8,
+     "PathAlign": 0.0,
+     "PathDist": 0.0,
+     "GoalDist": 14.4
+    },
+    "end": [
+     0.397,
+     -0.101
+    ]
+   },
+   "best_stop": {
+    "vx": 0.0,
+    "wz": -0.0,
+    "total": 28.8,
+    "critics": {
+     "RotateToGoal": 0.0,
+     "Oscillation": 0.0,
+     "BaseObstacle": 0.0,
+     "GoalAlign": 14.4,
+     "PathAlign": 0.0,
+     "PathDist": 0.0,
+     "GoalDist": 14.4
+    },
+    "end": [
+     0.397,
+     -0.101
+    ]
+   },
+   "vx_window": [
+    0.0,
+    0.06
+   ],
+   "wz_window": [
+    -0.35,
+    0.35
+   ]
+  },
+  {
+   "t": 171.4,
+   "odom": [
+    0.403,
+    -0.104,
+    -0.917,
+    0.0,
+    -0.004
+   ],
+   "local_plan_end": [
+    0.073,
+    -1.041
+   ],
+   "local_plan_len": 68,
+   "n": 127,
+   "n_valid": 127,
+   "best": {
+    "vx": 0.0,
+    "wz": -0.05,
+    "total": 30.0,
+    "critics": {
+     "RotateToGoal": 0.0,
+     "Oscillation": 0.0,
+     "BaseObstacle": 0.0,
+     "GoalAlign": 15.0,
+     "PathAlign": 0.0,
+     "PathDist": 0.0,
+     "GoalDist": 15.0
+    },
+    "end": [
+     0.403,
+     -0.104
+    ]
+   },
+   "best_forward": {
+    "vx": 0.0257,
+    "wz": 0.05,
+    "total": 30.0,
+    "critics": {
+     "RotateToGoal": 0.0,
+     "Oscillation": 0.0,
+     "BaseObstacle": 0.0,
+     "GoalAlign": 15.0,
+     "PathAlign": 0.0,
+     "PathDist": 0.0,
+     "GoalDist": 15.0
+    },
+    "end": [
+     0.436,
+     -0.144
+    ]
+   },
+   "best_pure_rotation": {
+    "vx": 0.0,
+    "wz": -0.05,
+    "total": 30.0,
+    "critics": {
+     "RotateToGoal": 0.0,
+     "Oscillation": 0.0,
+     "BaseObstacle": 0.0,
+     "GoalAlign": 15.0,
+     "PathAlign": 0.0,
+     "PathDist": 0.0,
+     "GoalDist": 15.0
+    },
+    "end": [
+     0.403,
+     -0.104
+    ]
+   },
+   "best_stop": {
+    "vx": 0.0,
+    "wz": -0.0,
+    "total": 30.0,
+    "critics": {
+     "RotateToGoal": 0.0,
+     "Oscillation": 0.0,
+     "BaseObstacle": 0.0,
+     "GoalAlign": 15.0,
+     "PathAlign": 0.0,
+     "PathDist": 0.0,
+     "GoalDist": 15.0
+    },
+    "end": [
+     0.403,
+     -0.104
+    ]
+   },
+   "vx_window": [
+    0.0,
+    0.06
+   ],
+   "wz_window": [
+    -0.35,
+    0.35
+   ]
+  },
+  {
+   "t": 177.4,
+   "odom": [
+    0.404,
+    -0.104,
+    -0.941,
+    -0.0,
+    -0.001
+   ],
+   "local_plan_end": [
+    0.074,
+    -1.041
+   ],
+   "local_plan_len": 68,
+   "n": 127,
+   "n_valid": 127,
+   "best": {
+    "vx": 0.0,
+    "wz": -0.05,
+    "total": 30.0,
+    "critics": {
+     "RotateToGoal": 0.0,
+     "Oscillation": 0.0,
+     "BaseObstacle": 0.0,
+     "GoalAlign": 15.0,
+     "PathAlign": 0.0,
+     "PathDist": 0.0,
+     "GoalDist": 15.0
+    },
+    "end": [
+     0.404,
+     -0.104
+    ]
+   },
+   "best_forward": {
+    "vx": 0.0257,
+    "wz": 0.05,
+    "total": 30.0,
+    "critics": {
+     "RotateToGoal": 0.0,
+     "Oscillation": 0.0,
+     "BaseObstacle": 0.0,
+     "GoalAlign": 15.0,
+     "PathAlign": 0.0,
+     "PathDist": 0.0,
+     "GoalDist": 15.0
+    },
+    "end": [
+     0.435,
+     -0.145
+    ]
+   },
+   "best_pure_rotation": {
+    "vx": 0.0,
+    "wz": -0.05,
+    "total": 30.0,
+    "critics": {
+     "RotateToGoal": 0.0,
+     "Oscillation": 0.0,
+     "BaseObstacle": 0.0,
+     "GoalAlign": 15.0,
+     "PathAlign": 0.0,
+     "PathDist": 0.0,
+     "GoalDist": 15.0
+    },
+    "end": [
+     0.404,
+     -0.104
+    ]
+   },
+   "best_stop": {
+    "vx": 0.0,
+    "wz": -0.0,
+    "total": 30.0,
+    "critics": {
+     "RotateToGoal": 0.0,
+     "Oscillation": 0.0,
+     "BaseObstacle": 0.0,
+     "GoalAlign": 15.0,
+     "PathAlign": 0.0,
+     "PathDist": 0.0,
+     "GoalDist": 15.0
+    },
+    "end": [
+     0.404,
+     -0.104
+    ]
+   },
+   "vx_window": [
+    0.0,
+    0.06
+   ],
+   "wz_window": [
+    -0.35,
+    0.35
+   ]
+  },
+  {
+   "t": 183.4,
+   "odom": [
+    0.404,
+    -0.105,
+    -0.966,
+    0.0,
+    -0.009
+   ],
+   "local_plan_end": [
+    0.074,
+    -1.041
+   ],
+   "local_plan_len": 68,
+   "n": 127,
+   "n_valid": 127,
+   "best": {
+    "vx": 0.0,
+    "wz": -0.05,
+    "total": 30.0,
+    "critics": {
+     "RotateToGoal": 0.0,
+     "Oscillation": 0.0,
+     "BaseObstacle": 0.0,
+     "GoalAlign": 15.0,
+     "PathAlign": 0.0,
+     "PathDist": 0.0,
+     "GoalDist": 15.0
+    },
+    "end": [
+     0.404,
+     -0.105
+    ]
+   },
+   "best_forward": {
+    "vx": 0.0257,
+    "wz": 0.1,
+    "total": 30.0,
+    "critics": {
+     "RotateToGoal": 0.0,
+     "Oscillation": 0.0,
+     "BaseObstacle": 0.0,
+     "GoalAlign": 15.0,
+     "PathAlign": 0.0,
+     "PathDist": 0.0,
+     "GoalDist": 15.0
+    },
+    "end": [
+     0.437,
+     -0.145
+    ]
+   },
+   "best_pure_rotation": {
+    "vx": 0.0,
+    "wz": -0.05,
+    "total": 30.0,
+    "critics": {
+     "RotateToGoal": 0.0,
+     "Oscillation": 0.0,
+     "BaseObstacle": 0.0,
+     "GoalAlign": 15.0,
+     "PathAlign": 0.0,
+     "PathDist": 0.0,
+     "GoalDist": 15.0
+    },
+    "end": [
+     0.404,
+     -0.105
+    ]
+   },
+   "best_stop": {
+    "vx": 0.0,
+    "wz": -0.0,
+    "total": 30.0,
+    "critics": {
+     "RotateToGoal": 0.0,
+     "Oscillation": 0.0,
+     "BaseObstacle": 0.0,
+     "GoalAlign": 15.0,
+     "PathAlign": 0.0,
+     "PathDist": 0.0,
+     "GoalDist": 15.0
+    },
+    "end": [
+     0.404,
+     -0.105
+    ]
+   },
+   "vx_window": [
+    0.0,
+    0.06
+   ],
+   "wz_window": [
+    -0.35,
+    0.35
+   ]
+  },
+  {
+   "t": 189.4,
+   "odom": [
+    0.405,
+    -0.105,
+    -0.988,
+    0.0,
+    -0.01
+   ],
+   "local_plan_end": [
+    0.072,
+    -1.04
+   ],
+   "local_plan_len": 68,
+   "n": 127,
+   "n_valid": 127,
+   "best": {
+    "vx": 0.0,
+    "wz": -0.05,
+    "total": 30.0,
+    "critics": {
+     "RotateToGoal": 0.0,
+     "Oscillation": 0.0,
+     "BaseObstacle": 0.0,
+     "GoalAlign": 15.0,
+     "PathAlign": 0.0,
+     "PathDist": 0.0,
+     "GoalDist": 15.0
+    },
+    "end": [
+     0.405,
+     -0.105
+    ]
+   },
+   "best_forward": {
+    "vx": 0.0257,
+    "wz": 0.1,
+    "total": 30.0,
+    "critics": {
+     "RotateToGoal": 0.0,
+     "Oscillation": 0.0,
+     "BaseObstacle": 0.0,
+     "GoalAlign": 15.0,
+     "PathAlign": 0.0,
+     "PathDist": 0.0,
+     "GoalDist": 15.0
+    },
+    "end": [
+     0.436,
+     -0.146
+    ]
+   },
+   "best_pure_rotation": {
+    "vx": 0.0,
+    "wz": -0.05,
+    "total": 30.0,
+    "critics": {
+     "RotateToGoal": 0.0,
+     "Oscillation": 0.0,
+     "BaseObstacle": 0.0,
+     "GoalAlign": 15.0,
+     "PathAlign": 0.0,
+     "PathDist": 0.0,
+     "GoalDist": 15.0
+    },
+    "end": [
+     0.405,
+     -0.105
+    ]
+   },
+   "best_stop": {
+    "vx": 0.0,
+    "wz": -0.0,
+    "total": 30.0,
+    "critics": {
+     "RotateToGoal": 0.0,
+     "Oscillation": 0.0,
+     "BaseObstacle": 0.0,
+     "GoalAlign": 15.0,
+     "PathAlign": 0.0,
+     "PathDist": 0.0,
+     "GoalDist": 15.0
+    },
+    "end": [
+     0.405,
+     -0.105
+    ]
+   },
+   "vx_window": [
+    0.0,
+    0.06
+   ],
+   "wz_window": [
+    -0.35,
+    0.35
+   ]
+  },
+  {
+   "t": 195.4,
+   "odom": [
+    0.435,
+    -0.145,
+    -1.149,
+    0.0,
+    -0.126
+   ],
+   "local_plan_end": [
+    0.009,
+    -1.049
+   ],
+   "local_plan_len": 70,
+   "n": 127,
+   "n_valid": 127,
+   "best": {
+    "vx": 0.0086,
+    "wz": -0.35,
+    "total": 30.4,
+    "critics": {
+     "RotateToGoal": 0.0,
+     "Oscillation": 0.0,
+     "BaseObstacle": 0.0,
+     "GoalAlign": 13.8,
+     "PathAlign": 1.6,
+     "PathDist": 0.0,
+     "GoalDist": 15.0
+    },
+    "end": [
+     0.445,
+     -0.161
+    ]
+   },
+   "best_forward": {
+    "vx": 0.0257,
+    "wz": -0.35,
+    "total": 30.4,
+    "critics": {
+     "RotateToGoal": 0.0,
+     "Oscillation": 0.0,
+     "BaseObstacle": 0.0,
+     "GoalAlign": 13.8,
+     "PathAlign": 1.6,
+     "PathDist": 0.0,
+     "GoalDist": 15.0
+    },
+    "end": [
+     0.45,
+     -0.192
+    ]
+   },
+   "best_pure_rotation": {
+    "vx": 0.0,
+    "wz": -0.35,
+    "total": 31.6,
+    "critics": {
+     "RotateToGoal": 0.0,
+     "Oscillation": 0.0,
+     "BaseObstacle": 0.0,
+     "GoalAlign": 14.4,
+     "PathAlign": 0.8,
+     "PathDist": 0.8,
+     "GoalDist": 15.6
+    },
+    "end": [
+     0.443,
+     -0.144
+    ]
+   },
+   "best_stop": {
+    "vx": 0.0,
+    "wz": -0.0,
+    "total": 32.2,
+    "critics": {
+     "RotateToGoal": 0.0,
+     "Oscillation": 0.0,
+     "BaseObstacle": 0.0,
+     "GoalAlign": 15.0,
+     "PathAlign": 0.8,
+     "PathDist": 0.8,
+     "GoalDist": 15.6
+    },
+    "end": [
+     0.442,
+     -0.142
+    ]
+   },
+   "vx_window": [
+    0.0,
+    0.06
+   ],
+   "wz_window": [
+    -0.35,
+    0.35
+   ]
+  },
+  {
+   "t": 203.1,
+   "odom": [
+    0.453,
+    -0.182,
+    -0.936,
+    0.005,
+    0.194
+   ],
+   "local_plan_end": [
+    -0.065,
+    -1.038
+   ],
+   "local_plan_len": 72,
+   "n": 127,
+   "n_valid": 127,
+   "best": {
+    "vx": 0.0086,
+    "wz": -0.35,
+    "total": 34.4,
+    "critics": {
+     "RotateToGoal": 0.0,
+     "Oscillation": 0.0,
+     "BaseObstacle": 0.0,
+     "GoalAlign": 17.4,
+     "PathAlign": 0.8,
+     "PathDist": 0.0,
+     "GoalDist": 16.2
+    },
+    "end": [
+     0.456,
+     -0.202
+    ]
+   },
+   "best_forward": {
+    "vx": 0.0257,
+    "wz": 0.1,
+    "total": 34.8,
+    "critics": {
+     "RotateToGoal": 0.0,
+     "Oscillation": 0.0,
+     "BaseObstacle": 0.0,
+     "GoalAlign": 18.6,
+     "PathAlign": 0.0,
+     "PathDist": 0.0,
+     "GoalDist": 16.2
+    },
+    "end": [
+     0.48,
+     -0.227
+    ]
+   },
+   "best_pure_rotation": {
+    "vx": 0.0,
+    "wz": -0.35,
+    "total": 35.2,
+    "critics": {
+     "RotateToGoal": 0.0,
+     "Oscillation": 0.0,
+     "BaseObstacle": 0.0,
+     "GoalAlign": 17.4,
+     "PathAlign": 0.8,
+     "PathDist": 0.8,
+     "GoalDist": 16.2
+    },
+    "end": [
+     0.446,
+     -0.188
+    ]
+   },
+   "best_stop": {
+    "vx": 0.0,
+    "wz": -0.0,
+    "total": 35.8,
+    "critics": {
+     "RotateToGoal": 0.0,
+     "Oscillation": 0.0,
+     "BaseObstacle": 0.0,
+     "GoalAlign": 18.0,
+     "PathAlign": 0.8,
+     "PathDist": 0.8,
+     "GoalDist": 16.2
+    },
+    "end": [
+     0.446,
+     -0.188
+    ]
+   },
+   "vx_window": [
+    0.0,
+    0.06
+   ],
+   "wz_window": [
+    -0.35,
+    0.35
+   ]
+  },
+  {
+   "t": 209.1,
+   "odom": [
+    0.483,
+    -0.214,
+    -1.349,
+    -0.002,
+    0.114
+   ],
+   "local_plan_end": [
+    -0.049,
+    -1.046
+   ],
+   "local_plan_len": 70,
+   "n": 127,
+   "n_valid": 127,
+   "best": {
+    "vx": 0.0,
+    "wz": 0.3,
+    "total": 35.0,
+    "critics": {
+     "RotateToGoal": 0.0,
+     "Oscillation": 0.0,
+     "BaseObstacle": 0.0,
+     "GoalAlign": 18.6,
+     "PathAlign": 0.0,
+     "PathDist": 0.8,
+     "GoalDist": 15.6
+    },
+    "end": [
+     0.48,
+     -0.215
+    ]
+   },
+   "best_forward": {
+    "vx": 0.0257,
+    "wz": 0.25,
+    "total": 35.2,
+    "critics": {
+     "RotateToGoal": 0.0,
+     "Oscillation": 0.0,
+     "BaseObstacle": 0.0,
+     "GoalAlign": 18.0,
+     "PathAlign": 0.8,
+     "PathDist": 0.8,
+     "GoalDist": 15.6
+    },
+    "end": [
+     0.501,
+     -0.26
+    ]
+   },
+   "best_pure_rotation": {
+    "vx": 0.0,
+    "wz": 0.3,
+    "total": 35.0,
+    "critics": {
+     "RotateToGoal": 0.0,
+     "Oscillation": 0.0,
+     "BaseObstacle": 0.0,
+     "GoalAlign": 18.6,
+     "PathAlign": 0.0,
+     "PathDist": 0.8,
+     "GoalDist": 15.6
+    },
+    "end": [
+     0.48,
+     -0.215
+    ]
+   },
+   "best_stop": {
+    "vx": 0.0,
+    "wz": -0.0,
+    "total": 35.4,
+    "critics": {
+     "RotateToGoal": 0.0,
+     "Oscillation": 0.0,
+     "BaseObstacle": 0.0,
+     "GoalAlign": 17.4,
+     "PathAlign": 1.6,
+     "PathDist": 0.8,
+     "GoalDist": 15.6
+    },
+    "end": [
+     0.48,
+     -0.214
+    ]
+   },
+   "vx_window": [
+    0.0,
+    0.06
+   ],
+   "wz_window": [
+    -0.35,
+    0.35
+   ]
+  },
+  {
+   "t": 215.1,
+   "odom": [
+    0.489,
+    -0.219,
+    -1.299,
+    0.0,
+    0.091
+   ],
+   "local_plan_end": [
+    -0.049,
+    -1.047
+   ],
+   "local_plan_len": 70,
+   "n": 127,
+   "n_valid": 127,
+   "best": {
+    "vx": 0.0,
+    "wz": 0.3,
+    "total": 35.0,
+    "critics": {
+     "RotateToGoal": 0.0,
+     "Oscillation": 0.0,
+     "BaseObstacle": 0.0,
+     "GoalAlign": 18.6,
+     "PathAlign": 0.0,
+     "PathDist": 0.8,
+     "GoalDist": 15.6
+    },
+    "end": [
+     0.476,
+     -0.227
+    ]
+   },
+   "best_forward": {
+    "vx": 0.0257,
+    "wz": 0.3,
+    "total": 35.2,
+    "critics": {
+     "RotateToGoal": 0.0,
+     "Oscillation": 0.0,
+     "BaseObstacle": 0.0,
+     "GoalAlign": 18.0,
+     "PathAlign": 0.8,
+     "PathDist": 0.8,
+     "GoalDist": 15.6
+    },
+    "end": [
+     0.501,
+     -0.268
+    ]
+   },
+   "best_pure_rotation": {
+    "vx": 0.0,
+    "wz": 0.3,
+    "total": 35.0,
+    "critics": {
+     "RotateToGoal": 0.0,
+     "Oscillation": 0.0,
+     "BaseObstacle": 0.0,
+     "GoalAlign": 18.6,
+     "PathAlign": 0.0,
+     "PathDist": 0.8,
+     "GoalDist": 15.6
+    },
+    "end": [
+     0.476,
+     -0.227
+    ]
+   },
+   "best_stop": {
+    "vx": 0.0,
+    "wz": -0.0,
+    "total": 35.4,
+    "critics": {
+     "RotateToGoal": 0.0,
+     "Oscillation": 0.0,
+     "BaseObstacle": 0.0,
+     "GoalAlign": 17.4,
+     "PathAlign": 1.6,
+     "PathDist": 0.8,
+     "GoalDist": 15.6
+    },
+    "end": [
+     0.474,
+     -0.223
+    ]
+   },
+   "vx_window": [
+    0.0,
+    0.06
+   ],
+   "wz_window": [
+    -0.35,
+    0.35
+   ]
+  },
+  {
+   "t": 221.1,
+   "odom": [
+    0.495,
+    -0.228,
+    -1.272,
+    -0.0,
+    -0.102
+   ],
+   "local_plan_end": [
+    -0.071,
+    -1.032
+   ],
+   "local_plan_len": 71,
+   "n": 127,
+   "n_valid": 127,
+   "best": {
+    "vx": 0.0086,
+    "wz": -0.15,
+    "total": 35.8,
+    "critics": {
+     "RotateToGoal": 0.0,
+     "Oscillation": 0.0,
+     "BaseObstacle": 0.0,
+     "GoalAlign": 17.4,
+     "PathAlign": 1.6,
+     "PathDist": 0.0,
+     "GoalDist": 16.8
+    },
+    "end": [
+     0.5,
+     -0.244
+    ]
+   },
+   "best_forward": {
+    "vx": 0.0257,
+    "wz": -0.15,
+    "total": 36.2,
+    "critics": {
+     "RotateToGoal": 0.0,
+     "Oscillation": 0.0,
+     "BaseObstacle": 0.0,
+     "GoalAlign": 16.8,
+     "PathAlign": 2.4,
+     "PathDist": 0.8,
+     "GoalDist": 16.2
+    },
+    "end": [
+     0.506,
+     -0.277
+    ]
+   },
+   "best_pure_rotation": {
+    "vx": 0.0,
+    "wz": -0.1,
+    "total": 36.0,
+    "critics": {
+     "RotateToGoal": 0.0,
+     "Oscillation": 0.0,
+     "BaseObstacle": 0.0,
+     "GoalAlign": 17.4,
+     "PathAlign": 1.6,
+     "PathDist": 0.8,
+     "GoalDist": 16.2
+    },
+    "end": [
+     0.497,
+     -0.227
+    ]
+   },
+   "best_stop": {
+    "vx": 0.0,
+    "wz": -0.0,
+    "total": 36.0,
+    "critics": {
+     "RotateToGoal": 0.0,
+     "Oscillation": 0.0,
+     "BaseObstacle": 0.0,
+     "GoalAlign": 17.4,
+     "PathAlign": 1.6,
+     "PathDist": 0.8,
+     "GoalDist": 16.2
+    },
+    "end": [
+     0.497,
+     -0.227
+    ]
+   },
+   "vx_window": [
+    0.0,
+    0.06
+   ],
+   "wz_window": [
+    -0.35,
+    0.35
+   ]
+  },
+  {
+   "t": 227.1,
+   "odom": [
+    0.509,
+    -0.25,
+    -1.496,
+    0.0,
+    0.004
+   ],
+   "local_plan_end": [
+    -0.081,
+    -1.054
+   ],
+   "local_plan_len": 71,
+   "n": 127,
+   "n_valid": 127,
+   "best": {
+    "vx": 0.0,
+    "wz": 0.05,
+    "total": 35.0,
+    "critics": {
+     "RotateToGoal": 0.0,
+     "Oscillation": 0.0,
+     "BaseObstacle": 0.0,
+     "GoalAlign": 17.4,
+     "PathAlign": 0.8,
+     "PathDist": 0.0,
+     "GoalDist": 16.8
+    },
+    "end": [
+     0.509,
+     -0.25
+    ]
+   },
+   "best_forward": {
+    "vx": 0.0257,
+    "wz": -0.35,
+    "total": 35.4,
+    "critics": {
+     "RotateToGoal": 0.0,
+     "Oscillation": 0.0,
+     "BaseObstacle": 0.0,
+     "GoalAlign": 16.2,
+     "PathAlign": 2.4,
+     "PathDist": 0.0,
+     "GoalDist": 16.8
+    },
+    "end": [
+     0.503,
+     -0.298
+    ]
+   },
+   "best_pure_rotation": {
+    "vx": 0.0,
+    "wz": 0.05,
+    "total": 35.0,
+    "critics": {
+     "RotateToGoal": 0.0,
+     "Oscillation": 0.0,
+     "BaseObstacle": 0.0,
+     "GoalAlign": 17.4,
+     "PathAlign": 0.8,
+     "PathDist": 0.0,
+     "GoalDist": 16.8
+    },
+    "end": [
+     0.509,
+     -0.25
+    ]
+   },
+   "best_stop": {
+    "vx": 0.0,
+    "wz": -0.0,
+    "total": 35.2,
+    "critics": {
+     "RotateToGoal": 0.0,
+     "Oscillation": 0.0,
+     "BaseObstacle": 0.0,
+     "GoalAlign": 16.8,
+     "PathAlign": 1.6,
+     "PathDist": 0.0,
+     "GoalDist": 16.8
+    },
+    "end": [
+     0.509,
+     -0.25
+    ]
+   },
+   "vx_window": [
+    0.0,
+    0.06
+   ],
+   "wz_window": [
+    -0.35,
+    0.35
+   ]
+  },
+  {
+   "t": 233.1,
+   "odom": [
+    0.509,
+    -0.251,
+    -1.469,
+    0.0,
+    0.008
+   ],
+   "local_plan_end": [
+    -0.081,
+    -1.054
+   ],
+   "local_plan_len": 71,
+   "n": 127,
+   "n_valid": 127,
+   "best": {
+    "vx": 0.0,
+    "wz": 0.05,
+    "total": 35.0,
+    "critics": {
+     "RotateToGoal": 0.0,
+     "Oscillation": 0.0,
+     "BaseObstacle": 0.0,
+     "GoalAlign": 17.4,
+     "PathAlign": 0.8,
+     "PathDist": 0.0,
+     "GoalDist": 16.8
+    },
+    "end": [
+     0.509,
+     -0.251
+    ]
+   },
+   "best_forward": {
+    "vx": 0.0257,
+    "wz": -0.35,
+    "total": 35.4,
+    "critics": {
+     "RotateToGoal": 0.0,
+     "Oscillation": 0.0,
+     "BaseObstacle": 0.0,
+     "GoalAlign": 16.2,
+     "PathAlign": 2.4,
+     "PathDist": 0.0,
+     "GoalDist": 16.8
+    },
+    "end": [
+     0.505,
+     -0.299
+    ]
+   },
+   "best_pure_rotation": {
+    "vx": 0.0,
+    "wz": 0.05,
+    "total": 35.0,
+    "critics": {
+     "RotateToGoal": 0.0,
+     "Oscillation": 0.0,
+     "BaseObstacle": 0.0,
+     "GoalAlign": 17.4,
+     "PathAlign": 0.8,
+     "PathDist": 0.0,
+     "GoalDist": 16.8
+    },
+    "end": [
+     0.509,
+     -0.251
+    ]
+   },
+   "best_stop": {
+    "vx": 0.0,
+    "wz": -0.0,
+    "total": 35.2,
+    "critics": {
+     "RotateToGoal": 0.0,
+     "Oscillation": 0.0,
+     "BaseObstacle": 0.0,
+     "GoalAlign": 16.8,
+     "PathAlign": 1.6,
+     "PathDist": 0.0,
+     "GoalDist": 16.8
+    },
+    "end": [
+     0.509,
+     -0.251
+    ]
+   },
+   "vx_window": [
+    0.0,
+    0.06
+   ],
+   "wz_window": [
+    -0.35,
+    0.35
+   ]
+  },
+  {
+   "t": 239.1,
+   "odom": [
+    0.509,
+    -0.251,
+    -1.441,
+    0.0,
+    -0.0
+   ],
+   "local_plan_end": [
+    -0.079,
+    -1.054
+   ],
+   "local_plan_len": 71,
+   "n": 127,
+   "n_valid": 127,
+   "best": {
+    "vx": 0.0,
+    "wz": 0.05,
+    "total": 35.0,
+    "critics": {
+     "RotateToGoal": 0.0,
+     "Oscillation": 0.0,
+     "BaseObstacle": 0.0,
+     "GoalAlign": 17.4,
+     "PathAlign": 0.8,
+     "PathDist": 0.0,
+     "GoalDist": 16.8
+    },
+    "end": [
+     0.509,
+     -0.251
+    ]
+   },
+   "best_forward": {
+    "vx": 0.0257,
+    "wz": -0.35,
+    "total": 35.4,
+    "critics": {
+     "RotateToGoal": 0.0,
+     "Oscillation": 0.0,
+     "BaseObstacle": 0.0,
+     "GoalAlign": 16.2,
+     "PathAlign": 2.4,
+     "PathDist": 0.0,
+     "GoalDist": 16.8
+    },
+    "end": [
+     0.506,
+     -0.3
+    ]
+   },
+   "best_pure_rotation": {
+    "vx": 0.0,
+    "wz": 0.05,
+    "total": 35.0,
+    "critics": {
+     "RotateToGoal": 0.0,
+     "Oscillation": 0.0,
+     "BaseObstacle": 0.0,
+     "GoalAlign": 17.4,
+     "PathAlign": 0.8,
+     "PathDist": 0.0,
+     "GoalDist": 16.8
+    },
+    "end": [
+     0.509,
+     -0.251
+    ]
+   },
+   "best_stop": {
+    "vx": 0.0,
+    "wz": -0.0,
+    "total": 35.2,
+    "critics": {
+     "RotateToGoal": 0.0,
+     "Oscillation": 0.0,
+     "BaseObstacle": 0.0,
+     "GoalAlign": 16.8,
+     "PathAlign": 1.6,
+     "PathDist": 0.0,
+     "GoalDist": 16.8
+    },
+    "end": [
+     0.509,
+     -0.251
+    ]
+   },
+   "vx_window": [
+    0.0,
+    0.06
+   ],
+   "wz_window": [
+    -0.35,
+    0.35
+   ]
+  },
+  {
+   "t": 245.1,
+   "odom": [
+    0.509,
+    -0.252,
+    -1.417,
+    0.0,
+    -0.001
+   ],
+   "local_plan_end": [
+    -0.086,
+    -1.046
+   ],
+   "local_plan_len": 71,
+   "n": 127,
+   "n_valid": 127,
+   "best": {
+    "vx": 0.0,
+    "wz": 0.05,
+    "total": 35.0,
+    "critics": {
+     "RotateToGoal": 0.0,
+     "Oscillation": 0.0,
+     "BaseObstacle": 0.0,
+     "GoalAlign": 18.0,
+     "PathAlign": 0.8,
+     "PathDist": 0.0,
+     "GoalDist": 16.2
+    },
+    "end": [
+     0.509,
+     -0.252
+    ]
+   },
+   "best_forward": {
+    "vx": 0.0257,
+    "wz": 0.05,
+    "total": 35.4,
+    "critics": {
+     "RotateToGoal": 0.0,
+     "Oscillation": 0.0,
+     "BaseObstacle": 0.0,
+     "GoalAlign": 17.4,
+     "PathAlign": 1.6,
+     "PathDist": 0.8,
+     "GoalDist": 15.6
+    },
+    "end": [
+     0.518,
+     -0.302
+    ]
+   },
+   "best_pure_rotation": {
+    "vx": 0.0,
+    "wz": 0.05,
+    "total": 35.0,
+    "critics": {
+     "RotateToGoal": 0.0,
+     "Oscillation": 0.0,
+     "BaseObstacle": 0.0,
+     "GoalAlign": 18.0,
+     "PathAlign": 0.8,
+     "PathDist": 0.0,
+     "GoalDist": 16.2
+    },
+    "end": [
+     0.509,
+     -0.252
+    ]
+   },
+   "best_stop": {
+    "vx": 0.0,
+    "wz": -0.0,
+    "total": 35.2,
+    "critics": {
+     "RotateToGoal": 0.0,
+     "Oscillation": 0.0,
+     "BaseObstacle": 0.0,
+     "GoalAlign": 17.4,
+     "PathAlign": 1.6,
+     "PathDist": 0.0,
+     "GoalDist": 16.2
+    },
+    "end": [
+     0.509,
+     -0.252
+    ]
+   },
+   "vx_window": [
+    0.0,
+    0.06
+   ],
+   "wz_window": [
+    -0.35,
+    0.35
+   ]
+  },
+  {
+   "t": 251.1,
+   "odom": [
+    0.509,
+    -0.253,
+    -1.394,
+    0.0,
+    0.004
+   ],
+   "local_plan_end": [
+    -0.089,
+    -1.039
+   ],
+   "local_plan_len": 71,
+   "n": 127,
+   "n_valid": 127,
+   "best": {
+    "vx": 0.0,
+    "wz": 0.05,
+    "total": 35.0,
+    "critics": {
+     "RotateToGoal": 0.0,
+     "Oscillation": 0.0,
+     "BaseObstacle": 0.0,
+     "GoalAlign": 18.0,
+     "PathAlign": 0.8,
+     "PathDist": 0.0,
+     "GoalDist": 16.2
+    },
+    "end": [
+     0.509,
+     -0.253
+    ]
+   },
+   "best_forward": {
+    "vx": 0.0257,
+    "wz": 0.05,
+    "total": 35.4,
+    "critics": {
+     "RotateToGoal": 0.0,
+     "Oscillation": 0.0,
+     "BaseObstacle": 0.0,
+     "GoalAlign": 17.4,
+     "PathAlign": 1.6,
+     "PathDist": 0.8,
+     "GoalDist": 15.6
+    },
+    "end": [
+     0.52,
+     -0.303
+    ]
+   },
+   "best_pure_rotation": {
+    "vx": 0.0,
+    "wz": 0.05,
+    "total": 35.0,
+    "critics": {
+     "RotateToGoal": 0.0,
+     "Oscillation": 0.0,
+     "BaseObstacle": 0.0,
+     "GoalAlign": 18.0,
+     "PathAlign": 0.8,
+     "PathDist": 0.0,
+     "GoalDist": 16.2
+    },
+    "end": [
+     0.509,
+     -0.253
+    ]
+   },
+   "best_stop": {
+    "vx": 0.0,
+    "wz": -0.0,
+    "total": 35.2,
+    "critics": {
+     "RotateToGoal": 0.0,
+     "Oscillation": 0.0,
+     "BaseObstacle": 0.0,
+     "GoalAlign": 17.4,
+     "PathAlign": 1.6,
+     "PathDist": 0.0,
+     "GoalDist": 16.2
+    },
+    "end": [
+     0.509,
+     -0.253
+    ]
+   },
+   "vx_window": [
+    0.0,
+    0.06
+   ],
+   "wz_window": [
+    -0.35,
+    0.35
+   ]
+  },
+  {
+   "t": 257.1,
+   "odom": [
+    0.509,
+    -0.253,
+    -1.372,
+    0.0,
+    0.004
+   ],
+   "local_plan_end": [
+    -0.083,
+    -1.047
+   ],
+   "local_plan_len": 71,
+   "n": 127,
+   "n_valid": 127,
+   "best": {
+    "vx": 0.0,
+    "wz": 0.05,
+    "total": 35.0,
+    "critics": {
+     "RotateToGoal": 0.0,
+     "Oscillation": 0.0,
+     "BaseObstacle": 0.0,
+     "GoalAlign": 18.0,
+     "PathAlign": 0.8,
+     "PathDist": 0.0,
+     "GoalDist": 16.2
+    },
+    "end": [
+     0.509,
+     -0.253
+    ]
+   },
+   "best_forward": {
+    "vx": 0.0257,
+    "wz": -0.35,
+    "total": 35.6,
+    "critics": {
+     "RotateToGoal": 0.0,
+     "Oscillation": 0.0,
+     "BaseObstacle": 0.0,
+     "GoalAlign": 16.8,
+     "PathAlign": 2.4,
+     "PathDist": 0.8,
+     "GoalDist": 15.6
+    },
+    "end": [
+     0.51,
+     -0.302
+    ]
+   },
+   "best_pure_rotation": {
+    "vx": 0.0,
+    "wz": 0.05,
+    "total": 35.0,
+    "critics": {
+     "RotateToGoal": 0.0,
+     "Oscillation": 0.0,
+     "BaseObstacle": 0.0,
+     "GoalAlign": 18.0,
+     "PathAlign": 0.8,
+     "PathDist": 0.0,
+     "GoalDist": 16.2
+    },
+    "end": [
+     0.509,
+     -0.253
+    ]
+   },
+   "best_stop": {
+    "vx": 0.0,
+    "wz": -0.0,
+    "total": 35.2,
+    "critics": {
+     "RotateToGoal": 0.0,
+     "Oscillation": 0.0,
+     "BaseObstacle": 0.0,
+     "GoalAlign": 17.4,
+     "PathAlign": 1.6,
+     "PathDist": 0.0,
+     "GoalDist": 16.2
+    },
+    "end": [
+     0.509,
+     -0.253
+    ]
+   },
+   "vx_window": [
+    0.0,
+    0.06
+   ],
+   "wz_window": [
+    -0.35,
+    0.35
+   ]
+  },
+  {
+   "t": 272.9,
+   "odom": [
+    0.52,
+    -0.267,
+    -0.629,
+    -0.005,
+    -0.204
+   ],
+   "local_plan_end": [
+    -0.108,
+    -1.03
+   ],
+   "local_plan_len": 71,
+   "n": 127,
+   "n_valid": 127,
+   "best": {
+    "vx": 0.0,
+    "wz": -0.05,
+    "total": 36.0,
+    "critics": {
+     "RotateToGoal": 0.0,
+     "Oscillation": 0.0,
+     "BaseObstacle": 0.0,
+     "GoalAlign": 19.2,
+     "PathAlign": 0.0,
+     "PathDist": 0.0,
+     "GoalDist": 16.8
+    },
+    "end": [
+     0.527,
+     -0.258
+    ]
+   },
+   "best_forward": {
+    "vx": 0.0257,
+    "wz": -0.0,
+    "total": 36.6,
+    "critics": {
+     "RotateToGoal": 0.0,
+     "Oscillation": 0.0,
+     "BaseObstacle": 0.0,
+     "GoalAlign": 19.2,
+     "PathAlign": 0.0,
+     "PathDist": 0.0,
+     "GoalDist": 17.4
+    },
+    "end": [
+     0.567,
+     -0.289
+    ]
+   },
+   "best_pure_rotation": {
+    "vx": 0.0,
+    "wz": -0.05,
+    "total": 36.0,
+    "critics": {
+     "RotateToGoal": 0.0,
+     "Oscillation": 0.0,
+     "BaseObstacle": 0.0,
+     "GoalAlign": 19.2,
+     "PathAlign": 0.0,
+     "PathDist": 0.0,
+     "GoalDist": 16.8
+    },
+    "end": [
+     0.527,
+     -0.258
+    ]
+   },
+   "best_stop": {
+    "vx": 0.0,
+    "wz": -0.0,
+    "total": 36.0,
+    "critics": {
+     "RotateToGoal": 0.0,
+     "Oscillation": 0.0,
+     "BaseObstacle": 0.0,
+     "GoalAlign": 19.2,
+     "PathAlign": 0.0,
+     "PathDist": 0.0,
+     "GoalDist": 16.8
+    },
+    "end": [
+     0.526,
+     -0.258
+    ]
+   },
+   "vx_window": [
+    0.0,
+    0.06
+   ],
+   "wz_window": [
+    -0.35,
+    0.35
+   ]
+  },
+  {
+   "t": 278.9,
+   "odom": [
+    0.522,
+    -0.253,
+    -1.097,
+    0.0,
+    -0.001
+   ],
+   "local_plan_end": [
+    -0.096,
+    -1.024
+   ],
+   "local_plan_len": 71,
+   "n": 127,
+   "n_valid": 127,
+   "best": {
+    "vx": 0.0,
+    "wz": -0.05,
+    "total": 35.8,
+    "critics": {
+     "RotateToGoal": 0.0,
+     "Oscillation": 0.0,
+     "BaseObstacle": 0.0,
+     "GoalAlign": 18.0,
+     "PathAlign": 0.8,
+     "PathDist": 0.8,
+     "GoalDist": 16.2
+    },
+    "end": [
+     0.522,
+     -0.253
+    ]
+   },
+   "best_forward": {
+    "vx": 0.0257,
+    "wz": -0.15,
+    "total": 36.0,
+    "critics": {
+     "RotateToGoal": 0.0,
+     "Oscillation": 0.0,
+     "BaseObstacle": 0.0,
+     "GoalAlign": 17.4,
+     "PathAlign": 1.6,
+     "PathDist": 0.8,
+     "GoalDist": 16.2
+    },
+    "end": [
+     0.54,
+     -0.3
+    ]
+   },
+   "best_pure_rotation": {
+    "vx": 0.0,
+    "wz": -0.05,
+    "total": 35.8,
+    "critics": {
+     "RotateToGoal": 0.0,
+     "Oscillation": 0.0,
+     "BaseObstacle": 0.0,
+     "GoalAlign": 18.0,
+     "PathAlign": 0.8,
+     "PathDist": 0.8,
+     "GoalDist": 16.2
+    },
+    "end": [
+     0.522,
+     -0.253
+    ]
+   },
+   "best_stop": {
+    "vx": 0.0,
+    "wz": -0.0,
+    "total": 35.8,
+    "critics": {
+     "RotateToGoal": 0.0,
+     "Oscillation": 0.0,
+     "BaseObstacle": 0.0,
+     "GoalAlign": 18.0,
+     "PathAlign": 0.8,
+     "PathDist": 0.8,
+     "GoalDist": 16.2
+    },
+    "end": [
+     0.522,
+     -0.253
+    ]
+   },
+   "vx_window": [
+    0.0,
+    0.06
+   ],
+   "wz_window": [
+    -0.35,
+    0.35
+   ]
+  },
+  {
+   "t": 284.9,
+   "odom": [
+    0.522,
+    -0.254,
+    -1.117,
+    0.0,
+    -0.003
+   ],
+   "local_plan_end": [
+    -0.096,
+    -1.024
+   ],
+   "local_plan_len": 71,
+   "n": 127,
+   "n_valid": 127,
+   "best": {
+    "vx": 0.0,
+    "wz": -0.05,
+    "total": 35.8,
+    "critics": {
+     "RotateToGoal": 0.0,
+     "Oscillation": 0.0,
+     "BaseObstacle": 0.0,
+     "GoalAlign": 18.0,
+     "PathAlign": 0.8,
+     "PathDist": 0.8,
+     "GoalDist": 16.2
+    },
+    "end": [
+     0.522,
+     -0.254
+    ]
+   },
+   "best_forward": {
+    "vx": 0.0257,
+    "wz": -0.0,
+    "total": 36.0,
+    "critics": {
+     "RotateToGoal": 0.0,
+     "Oscillation": 0.0,
+     "BaseObstacle": 0.0,
+     "GoalAlign": 17.4,
+     "PathAlign": 1.6,
+     "PathDist": 0.8,
+     "GoalDist": 16.2
+    },
+    "end": [
+     0.545,
+     -0.3
+    ]
+   },
+   "best_pure_rotation": {
+    "vx": 0.0,
+    "wz": -0.05,
+    "total": 35.8,
+    "critics": {
+     "RotateToGoal": 0.0,
+     "Oscillation": 0.0,
+     "BaseObstacle": 0.0,
+     "GoalAlign": 18.0,
+     "PathAlign": 0.8,
+     "PathDist": 0.8,
+     "GoalDist": 16.2
+    },
+    "end": [
+     0.522,
+     -0.254
+    ]
+   },
+   "best_stop": {
+    "vx": 0.0,
+    "wz": -0.0,
+    "total": 35.8,
+    "critics": {
+     "RotateToGoal": 0.0,
+     "Oscillation": 0.0,
+     "BaseObstacle": 0.0,
+     "GoalAlign": 18.0,
+     "PathAlign": 0.8,
+     "PathDist": 0.8,
+     "GoalDist": 16.2
+    },
+    "end": [
+     0.522,
+     -0.254
+    ]
+   },
+   "vx_window": [
+    0.0,
+    0.06
+   ],
+   "wz_window": [
+    -0.35,
+    0.35
+   ]
+  },
+  {
+   "t": 290.9,
+   "odom": [
+    0.522,
+    -0.254,
+    -1.137,
+    0.0,
+    -0.009
+   ],
+   "local_plan_end": [
+    -0.115,
+    -1.025
+   ],
+   "local_plan_len": 72,
+   "n": 127,
+   "n_valid": 127,
+   "best": {
+    "vx": 0.0,
+    "wz": -0.05,
+    "total": 36.4,
+    "critics": {
+     "RotateToGoal": 0.0,
+     "Oscillation": 0.0,
+     "BaseObstacle": 0.0,
+     "GoalAlign": 18.0,
+     "PathAlign": 0.8,
+     "PathDist": 0.8,
+     "GoalDist": 16.8
+    },
+    "end": [
+     0.522,
+     -0.254
+    ]
+   },
+   "best_forward": {
+    "vx": 0.0257,
+    "wz": -0.1,
+    "total": 36.8,
+    "critics": {
+     "RotateToGoal": 0.0,
+     "Oscillation": 0.0,
+     "BaseObstacle": 0.0,
+     "GoalAlign": 17.4,
+     "PathAlign": 1.6,
+     "PathDist": 1.6,
+     "GoalDist": 16.2
+    },
+    "end": [
+     0.54,
+     -0.303
+    ]
+   },
+   "best_pure_rotation": {
+    "vx": 0.0,
+    "wz": -0.05,
+    "total": 36.4,
+    "critics": {
+     "RotateToGoal": 0.0,
+     "Oscillation": 0.0,
+     "BaseObstacle": 0.0,
+     "GoalAlign": 18.0,
+     "PathAlign": 0.8,
+     "PathDist": 0.8,
+     "GoalDist": 16.8
+    },
+    "end": [
+     0.522,
+     -0.254
+    ]
+   },
+   "best_stop": {
+    "vx": 0.0,
+    "wz": -0.0,
+    "total": 36.4,
+    "critics": {
+     "RotateToGoal": 0.0,
+     "Oscillation": 0.0,
+     "BaseObstacle": 0.0,
+     "GoalAlign": 18.0,
+     "PathAlign": 0.8,
+     "PathDist": 0.8,
+     "GoalDist": 16.8
+    },
+    "end": [
+     0.522,
+     -0.254
+    ]
+   },
+   "vx_window": [
+    0.0,
+    0.06
+   ],
+   "wz_window": [
+    -0.35,
+    0.35
+   ]
+  },
+  {
+   "t": 296.9,
+   "odom": [
+    0.522,
+    -0.255,
+    -1.15,
+    -0.0,
+    0.001
+   ],
+   "local_plan_end": [
+    -0.115,
+    -1.025
+   ],
+   "local_plan_len": 72,
+   "n": 127,
+   "n_valid": 127,
+   "best": {
+    "vx": 0.0,
+    "wz": -0.0,
+    "total": 36.4,
+    "critics": {
+     "RotateToGoal": 0.0,
+     "Oscillation": 0.0,
+     "BaseObstacle": 0.0,
+     "GoalAlign": 18.0,
+     "PathAlign": 0.8,
+     "PathDist": 0.8,
+     "GoalDist": 16.8
+    },
+    "end": [
+     0.522,
+     -0.255
+    ]
+   },
+   "best_forward": {
+    "vx": 0.0257,
+    "wz": -0.05,
+    "total": 36.8,
+    "critics": {
+     "RotateToGoal": 0.0,
+     "Oscillation": 0.0,
+     "BaseObstacle": 0.0,
+     "GoalAlign": 17.4,
+     "PathAlign": 1.6,
+     "PathDist": 1.6,
+     "GoalDist": 16.2
+    },
+    "end": [
+     0.542,
+     -0.303
+    ]
+   },
+   "best_pure_rotation": {
+    "vx": 0.0,
+    "wz": 0.05,
+    "total": 36.4,
+    "critics": {
+     "RotateToGoal": 0.0,
+     "Oscillation": 0.0,
+     "BaseObstacle": 0.0,
+     "GoalAlign": 18.0,
+     "PathAlign": 0.8,
+     "PathDist": 0.8,
+     "GoalDist": 16.8
+    },
+    "end": [
+     0.522,
+     -0.255
+    ]
+   },
+   "best_stop": {
+    "vx": 0.0,
+    "wz": -0.0,
+    "total": 36.4,
+    "critics": {
+     "RotateToGoal": 0.0,
+     "Oscillation": 0.0,
+     "BaseObstacle": 0.0,
+     "GoalAlign": 18.0,
+     "PathAlign": 0.8,
+     "PathDist": 0.8,
+     "GoalDist": 16.8
+    },
+    "end": [
+     0.522,
+     -0.255
+    ]
+   },
+   "vx_window": [
+    0.0,
+    0.06
+   ],
+   "wz_window": [
+    -0.35,
+    0.35
+   ]
+  },
+  {
+   "t": 302.9,
+   "odom": [
+    0.523,
+    -0.256,
+    -1.15,
+    -0.0,
+    -0.0
+   ],
+   "local_plan_end": [
+    -0.115,
+    -1.025
+   ],
+   "local_plan_len": 72,
+   "n": 127,
+   "n_valid": 127,
+   "best": {
+    "vx": 0.0,
+    "wz": -0.0,
+    "total": 36.4,
+    "critics": {
+     "RotateToGoal": 0.0,
+     "Oscillation": 0.0,
+     "BaseObstacle": 0.0,
+     "GoalAlign": 18.0,
+     "PathAlign": 0.8,
+     "PathDist": 0.8,
+     "GoalDist": 16.8
+    },
+    "end": [
+     0.523,
+     -0.256
+    ]
+   },
+   "best_forward": {
+    "vx": 0.0257,
+    "wz": -0.05,
+    "total": 36.8,
+    "critics": {
+     "RotateToGoal": 0.0,
+     "Oscillation": 0.0,
+     "BaseObstacle": 0.0,
+     "GoalAlign": 17.4,
+     "PathAlign": 1.6,
+     "PathDist": 1.6,
+     "GoalDist": 16.2
+    },
+    "end": [
+     0.542,
+     -0.303
+    ]
+   },
+   "best_pure_rotation": {
+    "vx": 0.0,
+    "wz": 0.05,
+    "total": 36.4,
+    "critics": {
+     "RotateToGoal": 0.0,
+     "Oscillation": 0.0,
+     "BaseObstacle": 0.0,
+     "GoalAlign": 18.0,
+     "PathAlign": 0.8,
+     "PathDist": 0.8,
+     "GoalDist": 16.8
+    },
+    "end": [
+     0.523,
+     -0.256
+    ]
+   },
+   "best_stop": {
+    "vx": 0.0,
+    "wz": -0.0,
+    "total": 36.4,
+    "critics": {
+     "RotateToGoal": 0.0,
+     "Oscillation": 0.0,
+     "BaseObstacle": 0.0,
+     "GoalAlign": 18.0,
+     "PathAlign": 0.8,
+     "PathDist": 0.8,
+     "GoalDist": 16.8
+    },
+    "end": [
+     0.523,
+     -0.256
+    ]
+   },
+   "vx_window": [
+    0.0,
+    0.06
+   ],
+   "wz_window": [
+    -0.35,
+    0.35
+   ]
+  },
+  {
+   "t": 323.3,
+   "odom": [
+    0.568,
+    -0.268,
+    2.848,
+    -0.0,
+    -0.247
+   ],
+   "local_plan_end": [
+    -0.331,
+    0.155
+   ],
+   "local_plan_len": 41,
+   "n": 127,
+   "n_valid": 127,
+   "best": {
+    "vx": 0.0429,
+    "wz": -0.05,
+    "total": 28.8,
+    "critics": {
+     "RotateToGoal": 0.0,
+     "Oscillation": 0.0,
+     "BaseObstacle": 0.0,
+     "GoalAlign": 14.4,
+     "PathAlign": 0.0,
+     "PathDist": 0.0,
+     "GoalDist": 14.4
+    },
+    "end": [
+     0.488,
+     -0.24
+    ]
+   },
+   "best_forward": {
+    "vx": 0.0429,
+    "wz": -0.05,
+    "total": 28.8,
+    "critics": {
+     "RotateToGoal": 0.0,
+     "Oscillation": 0.0,
+     "BaseObstacle": 0.0,
+     "GoalAlign": 14.4,
+     "PathAlign": 0.0,
+     "PathDist": 0.0,
+     "GoalDist": 14.4
+    },
+    "end": [
+     0.488,
+     -0.24
+    ]
+   },
+   "best_pure_rotation": {
+    "vx": 0.0,
+    "wz": -0.2,
+    "total": 32.4,
+    "critics": {
+     "RotateToGoal": 0.0,
+     "Oscillation": 0.0,
+     "BaseObstacle": 0.0,
+     "GoalAlign": 16.2,
+     "PathAlign": 0.0,
+     "PathDist": 0.0,
+     "GoalDist": 16.2
+    },
+    "end": [
+     0.568,
+     -0.268
+    ]
+   },
+   "best_stop": {
+    "vx": 0.0,
+    "wz": -0.0,
+    "total": 32.4,
+    "critics": {
+     "RotateToGoal": 0.0,
+     "Oscillation": 0.0,
+     "BaseObstacle": 0.0,
+     "GoalAlign": 16.2,
+     "PathAlign": 0.0,
+     "PathDist": 0.0,
+     "GoalDist": 16.2
+    },
+    "end": [
+     0.568,
+     -0.268
+    ]
+   },
+   "vx_window": [
+    0.0,
+    0.06
+   ],
+   "wz_window": [
+    -0.35,
+    0.35
+   ]
+  },
+  {
+   "t": 329.3,
+   "odom": [
+    0.294,
+    -0.155,
+    2.729,
+    0.06,
+    0.005
+   ],
+   "local_plan_end": [
+    -0.596,
+    0.294
+   ],
+   "local_plan_len": 42,
+   "n": 127,
+   "n_valid": 127,
+   "best": {
+    "vx": 0.0514,
+    "wz": 0.1,
+    "total": 25.8,
+    "critics": {
+     "RotateToGoal": 0.0,
+     "Oscillation": 0.0,
+     "BaseObstacle": 0.0,
+     "GoalAlign": 12.0,
+     "PathAlign": 0.0,
+     "PathDist": 0.0,
+     "GoalDist": 13.8
+    },
+    "end": [
+     0.197,
+     -0.121
+    ]
+   },
+   "best_forward": {
+    "vx": 0.0514,
+    "wz": 0.1,
+    "total": 25.8,
+    "critics": {
+     "RotateToGoal": 0.0,
+     "Oscillation": 0.0,
+     "BaseObstacle": 0.0,
+     "GoalAlign": 12.0,
+     "PathAlign": 0.0,
+     "PathDist": 0.0,
+     "GoalDist": 13.8
+    },
+    "end": [
+     0.197,
+     -0.121
+    ]
+   },
+   "best_pure_rotation": {
+    "vx": 0.0,
+    "wz": 0.05,
+    "total": 29.4,
+    "critics": {
+     "RotateToGoal": 0.0,
+     "Oscillation": 0.0,
+     "BaseObstacle": 0.0,
+     "GoalAlign": 13.8,
+     "PathAlign": 0.0,
+     "PathDist": 0.0,
+     "GoalDist": 15.6
+    },
+    "end": [
+     0.294,
+     -0.155
+    ]
+   },
+   "best_stop": {
+    "vx": 0.0,
+    "wz": -0.0,
+    "total": 30.0,
+    "critics": {
+     "RotateToGoal": 0.0,
+     "Oscillation": 0.0,
+     "BaseObstacle": 0.0,
+     "GoalAlign": 14.4,
+     "PathAlign": 0.0,
+     "PathDist": 0.0,
+     "GoalDist": 15.6
+    },
+    "end": [
+     0.294,
+     -0.155
+    ]
+   },
+   "vx_window": [
+    0.0,
+    0.06
+   ],
+   "wz_window": [
+    -0.35,
+    0.35
+   ]
+  },
+  {
+   "t": 335.3,
+   "odom": [
+    0.0,
+    -0.021,
+    2.676,
+    0.051,
+    0.004
+   ],
+   "local_plan_end": [
+    -0.699,
+    0.438
+   ],
+   "local_plan_len": 40,
+   "n": 127,
+   "n_valid": 127,
+   "best": {
+    "vx": 0.06,
+    "wz": -0.0,
+    "total": 22.8,
+    "critics": {
+     "RotateToGoal": 0.0,
+     "Oscillation": 0.0,
+     "BaseObstacle": 0.0,
+     "GoalAlign": 11.4,
+     "PathAlign": 0.0,
+     "PathDist": 0.0,
+     "GoalDist": 11.4
+    },
+    "end": [
+     -0.111,
+     0.035
+    ]
+   },
+   "best_forward": {
+    "vx": 0.06,
+    "wz": -0.0,
+    "total": 22.8,
+    "critics": {
+     "RotateToGoal": 0.0,
+     "Oscillation": 0.0,
+     "BaseObstacle": 0.0,
+     "GoalAlign": 11.4,
+     "PathAlign": 0.0,
+     "PathDist": 0.0,
+     "GoalDist": 11.4
+    },
+    "end": [
+     -0.111,
+     0.035
+    ]
+   },
+   "best_pure_rotation": {
+    "vx": 0.0,
+    "wz": 0.1,
+    "total": 26.4,
+    "critics": {
+     "RotateToGoal": 0.0,
+     "Oscillation": 0.0,
+     "BaseObstacle": 0.0,
+     "GoalAlign": 13.2,
+     "PathAlign": 0.0,
+     "PathDist": 0.0,
+     "GoalDist": 13.2
+    },
+    "end": [
+     -0.012,
+     -0.015
+    ]
+   },
+   "best_stop": {
+    "vx": 0.0,
+    "wz": -0.0,
+    "total": 27.8,
+    "critics": {
+     "RotateToGoal": 0.0,
+     "Oscillation": 0.0,
+     "BaseObstacle": 0.0,
+     "GoalAlign": 13.8,
+     "PathAlign": 0.8,
+     "PathDist": 0.0,
+     "GoalDist": 13.2
+    },
+    "end": [
+     -0.004,
+     -0.019
+    ]
+   },
+   "vx_window": [
+    0.0,
+    0.06
+   ],
+   "wz_window": [
+    -0.35,
+    0.35
+   ]
+  },
+  {
+   "t": 341.3,
+   "odom": [
+    -0.289,
+    0.119,
+    2.713,
+    0.043,
+    0.001
+   ],
+   "local_plan_end": [
+    -0.72,
+    0.428
+   ],
+   "local_plan_len": 28,
+   "n": 127,
+   "n_valid": 127,
+   "best": {
+    "vx": 0.06,
+    "wz": 0.15,
+    "total": 13.8,
+    "critics": {
+     "RotateToGoal": 0.0,
+     "Oscillation": 0.0,
+     "BaseObstacle": 0.0,
+     "GoalAlign": 7.2,
+     "PathAlign": 0.0,
+     "PathDist": 0.0,
+     "GoalDist": 6.6
+    },
+    "end": [
+     -0.403,
+     0.156
+    ]
+   },
+   "best_forward": {
+    "vx": 0.06,
+    "wz": 0.15,
+    "total": 13.8,
+    "critics": {
+     "RotateToGoal": 0.0,
+     "Oscillation": 0.0,
+     "BaseObstacle": 0.0,
+     "GoalAlign": 7.2,
+     "PathAlign": 0.0,
+     "PathDist": 0.0,
+     "GoalDist": 6.6
+    },
+    "end": [
+     -0.403,
+     0.156
+    ]
+   },
+   "best_pure_rotation": {
+    "vx": 0.0,
+    "wz": 0.1,
+    "total": 18.6,
+    "critics": {
+     "RotateToGoal": 0.0,
+     "Oscillation": 0.0,
+     "BaseObstacle": 0.0,
+     "GoalAlign": 9.6,
+     "PathAlign": 0.0,
+     "PathDist": 0.0,
+     "GoalDist": 9.0
+    },
+    "end": [
+     -0.291,
+     0.119
+    ]
+   },
+   "best_stop": {
+    "vx": 0.0,
+    "wz": -0.0,
+    "total": 18.8,
+    "critics": {
+     "RotateToGoal": 0.0,
+     "Oscillation": 0.0,
+     "BaseObstacle": 0.0,
+     "GoalAlign": 9.0,
+     "PathAlign": 0.8,
+     "PathDist": 0.0,
+     "GoalDist": 9.0
+    },
+    "end": [
+     -0.289,
+     0.119
+    ]
+   },
+   "vx_window": [
+    0.0,
+    0.06
+   ],
+   "wz_window": [
+    -0.35,
+    0.35
+   ]
+  },
+  {
+   "t": 347.3,
+   "odom": [
+    -0.585,
+    0.253,
+    2.661,
+    0.053,
+    -0.105
+   ],
+   "local_plan_end": [
+    -0.713,
+    0.443
+   ],
+   "local_plan_len": 15,
+   "n": 127,
+   "n_valid": 127,
+   "best": {
+    "vx": 0.0514,
+    "wz": -0.35,
+    "total": 4.4,
+    "critics": {
+     "RotateToGoal": 0.0,
+     "Oscillation": 0.0,
+     "BaseObstacle": 0.0,
+     "GoalAlign": 1.8,
+     "PathAlign": 0.0,
+     "PathDist": 0.8,
+     "GoalDist": 1.8
+    },
+    "end": [
+     -0.66,
+     0.321
+    ]
+   },
+   "best_forward": {
+    "vx": 0.0514,
+    "wz": -0.35,
+    "total": 4.4,
+    "critics": {
+     "RotateToGoal": 0.0,
+     "Oscillation": 0.0,
+     "BaseObstacle": 0.0,
+     "GoalAlign": 1.8,
+     "PathAlign": 0.0,
+     "PathDist": 0.8,
+     "GoalDist": 1.8
+    },
+    "end": [
+     -0.66,
+     0.321
+    ]
+   },
+   "best_pure_rotation": {
+    "vx": 0.0,
+    "wz": 0.05,
+    "total": 8.6,
+    "critics": {
+     "RotateToGoal": 0.0,
+     "Oscillation": 0.0,
+     "BaseObstacle": 0.0,
+     "GoalAlign": 4.2,
+     "PathAlign": 0.0,
+     "PathDist": 0.8,
+     "GoalDist": 3.6
+    },
+    "end": [
+     -0.585,
+     0.253
+    ]
+   },
+   "best_stop": {
+    "vx": 0.0,
+    "wz": -0.0,
+    "total": 8.6,
+    "critics": {
+     "RotateToGoal": 0.0,
+     "Oscillation": 0.0,
+     "BaseObstacle": 0.0,
+     "GoalAlign": 4.2,
+     "PathAlign": 0.0,
+     "PathDist": 0.8,
+     "GoalDist": 3.6
+    },
+    "end": [
+     -0.585,
+     0.253
+    ]
+   },
+   "vx_window": [
+    0.0,
+    0.06
+   ],
+   "wz_window": [
+    -0.35,
+    0.35
+   ]
+  }
+ ]
+}

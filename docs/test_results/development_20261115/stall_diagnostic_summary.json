@@ -1,0 +1,12 @@
+{
+  "odom_xy": [
+    -2.616700044917764,
+    -1.968572321555919
+  ],
+  "local_costmap_center_cost": 59,
+  "nearest_lethal_or_inscribed_cell_square_m": 0.06670006093651715,
+  "published_footprint_max_radius_m": 0.14562207047649564,
+  "command_linear_x": 0.017142857142857144,
+  "command_angular_z": 0.19999999999999993,
+  "limitation": "Latest messages are near-time samples, not exact synchronized collision ground truth. Costmap cells >=99 include inscribed inflation."
+}

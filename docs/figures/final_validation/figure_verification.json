@@ -1,0 +1,38 @@
+{
+ "workflow_result": "COMPLETED",
+ "pgm_sha256_matches_report": true,
+ "cell_counts": {
+  "occupied": 929,
+  "free": 9993,
+  "unknown": 1178
+ },
+ "cell_counts_match_report": true,
+ "report_alignment_map_to_world": [
+  0.0,
+  0.0,
+  0.0
+ ],
+ "baseline_cells": 6655,
+ "baseline_area_m2": 16.637500000000003,
+ "observed_cells": 6652,
+ "unknown_cells": 3,
+ "occupied_on_reachable_cells": 0,
+ "reachable_observed_fraction": 0.999549211119459,
+ "saved_report_fraction": 0.999549211119459,
+ "evaluate_coverage_now_fraction": 0.999549211119459,
+ "fraction_matches_saved_report": true,
+ "fraction_matches_evaluate_coverage": true,
+ "identity_alignment_within_one_cell": 0.9989235737351991,
+ "identity_alignment_supported": true,
+ "figures": [
+  "fig1_occupancy_map.png",
+  "fig1b_occupancy_map_pixel_exact_10x.png",
+  "fig2_reachable_space_coverage.png",
+  "fig3_exploration_trajectory.png",
+  "fig4_saved_map_navigation.png",
+  "fig5_rviz_REPRODUCED_map_robot_lidar.png",
+  "fig6_rviz_REPRODUCED_navigation_path.png",
+  "fig7_rviz_REPRODUCED_all_displays.png",
+  "fig8_rviz_REPRODUCED_navigation_path_all_displays.png"
+ ]
+}

@@ -1,0 +1,18 @@
+{
+  "yaml": "/home/ronaldo/team13_ws/src/team13_simulation/maps/office_autonomous_20261103_02/office_explored.yaml",
+  "image": "/home/ronaldo/team13_ws/src/team13_simulation/maps/office_autonomous_20261103_02/office_explored.pgm",
+  "resolution_m": 0.05,
+  "origin": [
+    -3.07,
+    -2.5,
+    0
+  ],
+  "width": 122,
+  "height": 103,
+  "occupied": 766,
+  "free": 7107,
+  "unknown": 4693,
+  "observed_area_m2": 19.682500000000005,
+  "sha256": "cfc1d868f209783cc7208acafb73144b208ba58750967a9372ed3861d7ca331a",
+  "limitation": "Map-cell statistics do not establish full office coverage."
+}

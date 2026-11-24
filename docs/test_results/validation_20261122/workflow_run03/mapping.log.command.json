@@ -1,0 +1,1 @@
+["ros2", "launch", "team13_simulation", "exploration_mapping.launch.py", "gui:=false", "rviz:=false"]

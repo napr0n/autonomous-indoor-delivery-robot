@@ -1,0 +1,19 @@
+-- run_test.py: invoking following command in '/home/ronaldo/team13_ws/build/team13_simulation':
+ - /usr/bin/python3 -u -m pytest /home/ronaldo/team13_ws/src/team13_simulation/tests -o cache_dir=/home/ronaldo/team13_ws/build/team13_simulation/ament_cmake_pytest/exploration/.cache --junit-xml=/home/ronaldo/team13_ws/build/team13_simulation/test_results/team13_simulation/exploration.xunit.xml --junit-prefix=team13_simulation
+
+============================= test session starts ==============================
+platform linux -- Python 3.10.12, pytest-6.2.5, py-1.10.0, pluggy-0.13.0
+cachedir: build/team13_simulation/ament_cmake_pytest/exploration/.cache
+rootdir: /home/ronaldo/team13_ws
+plugins: launch-testing-ros-0.19.14, ament-flake8-0.12.15, ament-pep257-0.12.15, ament-xmllint-0.12.15, ament-lint-0.12.15, launch-testing-1.0.15, ament-copyright-0.12.15, colcon-core-0.21.3, cov-3.0.0
+collected 24 items
+
+../../src/team13_simulation/tests/test_exploration.py .................. [ 75%]
+......                                                                   [100%]
+
+- generated xml file: /home/ronaldo/team13_ws/build/team13_simulation/test_results/team13_simulation/exploration.xunit.xml -
+============================== 24 passed in 0.70s ==============================
+
+
+-- run_test.py: return code 0
+-- run_test.py: verify result file '/home/ronaldo/team13_ws/build/team13_simulation/test_results/team13_simulation/exploration.xunit.xml'

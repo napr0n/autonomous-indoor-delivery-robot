@@ -1,0 +1,1 @@
+["ros2", "run", "team13_simulation", "frontier_explorer.py", "--validated-live-slam", "--output", "/home/ronaldo/team13_ws/demo_auto_20261122_02/exploration", "--max-sim-seconds", "900.0", "--max-wall-seconds", "1800.0", "--max-goals", "30"]

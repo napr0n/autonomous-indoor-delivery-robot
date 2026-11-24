@@ -1,0 +1,37 @@
+doorway repro; run03 map; shim default | INCOMPLETE/ERROR: TimeoutError: wall watchdog expired (not a simulation duration)
+{
+  "trial": "DR-02",
+  "mode": "navigation",
+  "goal_x_m": -0.74,
+  "goal_y_m": 0.41,
+  "goal_yaw_rad": 1.5707963,
+  "initial_x_m": 0.48940846817020356,
+  "initial_y_m": -0.1685383065474383,
+  "initial_yaw_rad": -0.8912411475803946,
+  "plan_status": 4,
+  "planning_time_s": 0.0,
+  "planned_length_m": 1.4380152202588057,
+  "plan_endpoint_error_m": 0.0,
+  "navigation_status": "",
+  "start_sim_s": 306.70000000000005,
+  "end_sim_s": "",
+  "elapsed_sim_s": "",
+  "elapsed_wall_s": "",
+  "final_x_m": "",
+  "final_y_m": "",
+  "final_yaw_rad": "",
+  "final_tf_stamp_sim_s": "",
+  "xy_error_m": "",
+  "yaw_error_rad": "",
+  "recovery_count_max_observed": "",
+  "feedback_messages": 0,
+  "notes": "doorway repro; run03 map; shim default | INCOMPLETE/ERROR: TimeoutError: wall watchdog expired (not a simulation duration)"
+}
+Traceback (most recent call last):
+  File "/home/ronaldo/team13_ws/src/team13_simulation/docs/test_results/nav003/record_trial.py", line 239, in <module>
+    main()
+  File "/home/ronaldo/team13_ws/src/team13_simulation/docs/test_results/nav003/record_trial.py", line 191, in main
+    handle = n.wait(nav.send_goal_async(request, feedback_callback=n.feedback))
+  File "/home/ronaldo/team13_ws/src/team13_simulation/docs/test_results/nav003/record_trial.py", line 94, in wait
+    raise TimeoutError('wall watchdog expired (not a simulation duration)')
+TimeoutError: wall watchdog expired (not a simulation duration)

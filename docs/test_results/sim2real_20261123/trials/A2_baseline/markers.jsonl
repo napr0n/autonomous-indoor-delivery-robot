@@ -1,0 +1,4 @@
+{"label": "pre_leg_start", "sim_s": 11.5, "wall": 1795483437.4527428, "destination": "Hallway", "robot_truth": [0.00120132995787921, 0.0002777589538917457, -0.00406000991788741]}
+{"label": "pre_leg_end", "sim_s": 25.400000000000002, "wall": 1795483451.7705092, "destination": "Hallway", "state": "SUCCEEDED", "detail": "Arrived at Hallway", "duration_wall_s": 14.13, "recoveries": 0, "final_truth": [0.6643126434119874, -0.05003599957748064, 0.00546185674107378]}
+{"label": "test_leg_start", "sim_s": 25.400000000000002, "wall": 1795483451.7719986, "destination": "North Room", "robot_truth": [0.6643126434119874, -0.05003599957748064, 0.00546185674107378]}
+{"label": "test_leg_end", "sim_s": 87.7, "wall": 1795483515.4354913, "destination": "North Room", "state": "SUCCEEDED", "detail": "Arrived at North Room", "duration_wall_s": 63.48, "recoveries": 0, "final_truth": [-0.9212508873943368, 1.2331385670748731, 1.7279584306712041]}

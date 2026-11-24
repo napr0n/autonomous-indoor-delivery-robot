@@ -1,0 +1,70 @@
+{
+  "map": "/home/ronaldo/team13_ws/demo_run_20261115_223955/map/office_explored.yaml",
+  "alignment_map_to_world": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "checks": {
+    "no_slam_node": true,
+    "single_map_server_publisher": true,
+    "tf_single_parent_per_frame": true,
+    "tf_chain_present": true,
+    "pose_available": true,
+    "amcl_matches_simulator_truth": true,
+    "scan_matches_map": true
+  },
+  "last_tf_error": "\"radar_Link\" passed to lookupTransform argument source_frame does not exist. ",
+  "graph": {
+    "slam_nodes": [],
+    "map_publishers": [
+      "map_server"
+    ]
+  },
+  "tf": {
+    "edges": {
+      "base_link": [
+        "odom"
+      ],
+      "odom": [
+        "map"
+      ],
+      "yh_Link": [
+        "base_link"
+      ],
+      "yq_Link": [
+        "base_link"
+      ],
+      "zh_Link": [
+        "base_link"
+      ],
+      "zq_Link": [
+        "base_link"
+      ]
+    },
+    "children_with_multiple_parents": {}
+  },
+  "amcl_map_pose": {
+    "x": 0.001438831677180202,
+    "y": 0.00032818919306887474,
+    "yaw": -0.004713386277491468
+  },
+  "simulator_truth_world_pose": {
+    "x": 0.0014141810892452917,
+    "y": 0.0003224898079968223,
+    "yaw": -0.004717222479727178
+  },
+  "truth_minus_tf_stamp_s": 0.012,
+  "localization_error_vs_simulator_truth": {
+    "xy_m": 2.530087895185209e-05,
+    "yaw_rad": 3.836202235709199e-06
+  },
+  "scan_alignment": {
+    "finite_beams": 360,
+    "beams_inside_map": 330,
+    "matched_fraction": 0.9166666666666666,
+    "median_distance_to_occupied_m": 0.0,
+    "tolerance_m": 0.1
+  },
+  "passed": true
+}

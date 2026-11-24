@@ -1,0 +1,1 @@
+bt_server_timeout_ms:=100 | doorway repro; run03 map; shim + DWB forward_prune_distance 0.5 (default) + bt default_server_timeout 100 ms (only change vs DP) | -0.3 -1.1 0 -0.74 0.41 1.5707963 -0.3 -1.1 0 -0.74 0.41 1.5707963 -0.3 -1.1 0 -0.74 0.41 1.5707963

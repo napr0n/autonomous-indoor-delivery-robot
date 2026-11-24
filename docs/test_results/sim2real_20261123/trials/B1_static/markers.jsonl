@@ -1,0 +1,6 @@
+{"label": "pre_leg_start", "sim_s": 13.700000000000001, "wall": 1795483030.1738844, "destination": "Hallway", "robot_truth": [0.001546781245842073, 0.00035011176632021465, -0.005116643781404644]}
+{"label": "pre_leg_end", "sim_s": 26.400000000000002, "wall": 1795483042.942045, "destination": "Hallway", "state": "SUCCEEDED", "detail": "Arrived at Hallway", "duration_wall_s": 12.56, "recoveries": 0, "final_truth": [0.6212681732975299, -0.016427370796310202, -0.14236237561220866]}
+{"label": "obstacle_spawned", "sim_s": 26.6, "wall": 1795483043.14485, "name": "obstacle_b", "center": [-0.35, 0.3], "size": [0.3, 0.3], "baseline_lethal_cells": {"global": 9, "local": 0}, "robot_truth": [0.628444870982476, -0.017455729358579242, -0.14236994495199914], "robot_to_obstacle_m": 0.763}
+{"label": "test_leg_start", "sim_s": 27.8, "wall": 1795483044.3546896, "destination": "North Room", "robot_truth": [0.6328687642727626, -0.018080618802323385, -0.14239355434790754]}
+{"label": "test_leg_end", "sim_s": 100.10000000000001, "wall": 1795483117.3355043, "destination": "North Room", "state": "SUCCEEDED", "detail": "Arrived at North Room", "duration_wall_s": 72.87, "recoveries": 0, "final_truth": [-0.9237285086527395, 1.236826278006502, 1.7028897552434594]}
+{"label": "obstacle_deleted", "sim_s": 104.2, "wall": 1795483121.64094, "name": "obstacle_b"}

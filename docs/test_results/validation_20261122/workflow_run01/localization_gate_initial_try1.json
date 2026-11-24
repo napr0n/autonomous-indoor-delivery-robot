@@ -1,0 +1,81 @@
+{
+  "map": "/home/ronaldo/team13_ws/demo_auto_20261122_01/map/office_explored.yaml",
+  "alignment_map_to_world": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "checks": {
+    "no_slam_node": true,
+    "single_map_server_publisher": true,
+    "tf_single_parent_per_frame": true,
+    "tf_chain_present": true,
+    "pose_available": true,
+    "amcl_matches_simulator_truth": true,
+    "scan_matches_map": true
+  },
+  "graph": {
+    "slam_nodes": [],
+    "map_publishers": [
+      "map_server"
+    ]
+  },
+  "tf": {
+    "edges": {
+      "imu_Link": [
+        "base_link"
+      ],
+      "jq1_Link": [
+        "base_link"
+      ],
+      "jq2_Link": [
+        "jq1_Link"
+      ],
+      "radar_Link": [
+        "base_link"
+      ],
+      "yh_Link": [
+        "base_link"
+      ],
+      "yq_Link": [
+        "base_link"
+      ],
+      "zh_Link": [
+        "base_link"
+      ],
+      "zq_Link": [
+        "base_link"
+      ],
+      "odom": [
+        "map"
+      ],
+      "base_link": [
+        "odom"
+      ]
+    },
+    "children_with_multiple_parents": {}
+  },
+  "amcl_map_pose": {
+    "x": 0.0005879555058523921,
+    "y": 0.00014041288258611457,
+    "yaw": -0.0020695787074009437
+  },
+  "simulator_truth_world_pose": {
+    "x": 0.0006208670064399156,
+    "y": 0.000147674581187483,
+    "yaw": -0.0022521556352911275
+  },
+  "truth_minus_tf_stamp_s": 0.399,
+  "localization_error_vs_simulator_truth": {
+    "xy_m": 3.370310278742415e-05,
+    "yaw_rad": 0.0001825769278901838
+  },
+  "scan_alignment": {
+    "finite_beams": 360,
+    "beams_inside_map": 331,
+    "matched_fraction": 0.9194444444444444,
+    "median_distance_to_occupied_m": 0.0,
+    "tolerance_m": 0.1
+  },
+  "passed": true
+}

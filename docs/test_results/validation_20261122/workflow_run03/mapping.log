@@ -1,0 +1,1162 @@
+[INFO] [launch]: All log files can be found below /home/ronaldo/.ros/log/2026-11-22-22-37-57-431932-ronaldo-VirtualBox-17491
+[INFO] [launch]: Default logging verbosity is set to INFO
+[INFO] [gzserver-1]: process started with pid [17492]
+[INFO] [robot_state_publisher-2]: process started with pid [17494]
+[INFO] [spawn_entity.py-3]: process started with pid [17496]
+[INFO] [async_slam_toolbox_node-4]: process started with pid [17498]
+[INFO] [controller_server-5]: process started with pid [17505]
+[INFO] [planner_server-6]: process started with pid [17511]
+[INFO] [behavior_server-7]: process started with pid [17514]
+[INFO] [bt_navigator-8]: process started with pid [17534]
+[INFO] [velocity_smoother-9]: process started with pid [17541]
+[INFO] [lifecycle_manager-10]: process started with pid [17549]
+[robot_state_publisher-2] [WARN] [1795405077.836486360] [kdl_parser]: The root link base_link has an inertia specified in the URDF, but KDL does not support a root link with an inertia.  As a workaround, you can add an extra dummy link to your URDF.
+[robot_state_publisher-2] [INFO] [1795405077.836559849] [robot_state_publisher]: got segment base_link
+[robot_state_publisher-2] [INFO] [1795405077.836608822] [robot_state_publisher]: got segment imu_Link
+[robot_state_publisher-2] [INFO] [1795405077.836613662] [robot_state_publisher]: got segment jq1_Link
+[robot_state_publisher-2] [INFO] [1795405077.836617289] [robot_state_publisher]: got segment jq2_Link
+[robot_state_publisher-2] [INFO] [1795405077.836620895] [robot_state_publisher]: got segment radar_Link
+[robot_state_publisher-2] [INFO] [1795405077.836624502] [robot_state_publisher]: got segment yh_Link
+[robot_state_publisher-2] [INFO] [1795405077.836628059] [robot_state_publisher]: got segment yq_Link
+[robot_state_publisher-2] [INFO] [1795405077.836631626] [robot_state_publisher]: got segment zh_Link
+[robot_state_publisher-2] [INFO] [1795405077.836635243] [robot_state_publisher]: got segment zq_Link
+[planner_server-6] [INFO] [1795405078.224633684] [planner_server]: 
+[planner_server-6] 	planner_server lifecycle node launched. 
+[planner_server-6] 	Waiting on external lifecycle transitions to activate
+[planner_server-6] 	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[planner_server-6] [INFO] [1795405078.240198690] [planner_server]: Creating
+[velocity_smoother-9] [INFO] [1795405078.261052534] [velocity_smoother]: 
+[velocity_smoother-9] 	velocity_smoother lifecycle node launched. 
+[velocity_smoother-9] 	Waiting on external lifecycle transitions to activate
+[velocity_smoother-9] 	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[behavior_server-7] [INFO] [1795405078.279513536] [behavior_server]: 
+[behavior_server-7] 	behavior_server lifecycle node launched. 
+[behavior_server-7] 	Waiting on external lifecycle transitions to activate
+[behavior_server-7] 	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[controller_server-5] [INFO] [1795405078.325577243] [controller_server]: 
+[controller_server-5] 	controller_server lifecycle node launched. 
+[controller_server-5] 	Waiting on external lifecycle transitions to activate
+[controller_server-5] 	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[controller_server-5] [INFO] [1795405078.343603414] [controller_server]: Creating controller server
+[bt_navigator-8] [INFO] [1795405078.373124630] [bt_navigator]: 
+[bt_navigator-8] 	bt_navigator lifecycle node launched. 
+[bt_navigator-8] 	Waiting on external lifecycle transitions to activate
+[bt_navigator-8] 	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[bt_navigator-8] [INFO] [1795405078.373239178] [bt_navigator]: Creating
+[lifecycle_manager-10] [INFO] [1795405078.386019772] [lifecycle_manager_navigation]: Creating
+[planner_server-6] [INFO] [1795405078.403339781] [global_costmap.global_costmap]: 
+[planner_server-6] 	global_costmap lifecycle node launched. 
+[planner_server-6] 	Waiting on external lifecycle transitions to activate
+[planner_server-6] 	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[planner_server-6] [INFO] [1795405078.403790789] [global_costmap.global_costmap]: Creating Costmap
+[lifecycle_manager-10] [INFO] [1795405078.407468435] [lifecycle_manager_navigation]: [34m[1mCreating and initializing lifecycle service clients[0m[0m
+[controller_server-5] [INFO] [1795405078.408312776] [local_costmap.local_costmap]: 
+[controller_server-5] 	local_costmap lifecycle node launched. 
+[controller_server-5] 	Waiting on external lifecycle transitions to activate
+[controller_server-5] 	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[controller_server-5] [INFO] [1795405078.408762962] [local_costmap.local_costmap]: Creating Costmap
+[async_slam_toolbox_node-4] [INFO] [1795405078.422706466] [slam_toolbox]: Using solver plugin solver_plugins::CeresSolver
+[spawn_entity.py-3] [INFO] [1795405078.438975387] [spawn_entity]: Spawn Entity started
+[spawn_entity.py-3] [INFO] [1795405078.440145381] [spawn_entity]: Loading entity published on topic /robot_description
+[spawn_entity.py-3] [INFO] [1795405078.445999000] [spawn_entity]: Waiting for entity xml on /robot_description
+[lifecycle_manager-10] [INFO] [1795405078.454708027] [lifecycle_manager_navigation]: [34m[1mStarting managed nodes bringup...[0m[0m
+[lifecycle_manager-10] [INFO] [1795405078.454842393] [lifecycle_manager_navigation]: [34m[1mConfiguring controller_server[0m[0m
+[controller_server-5] [INFO] [1795405078.455345680] [controller_server]: Configuring controller interface
+[controller_server-5] [INFO] [1795405078.456804944] [controller_server]: getting goal checker plugins..
+[controller_server-5] [INFO] [1795405078.456855781] [controller_server]: Controller frequency set to 10.0000Hz
+[controller_server-5] [INFO] [1795405078.456882672] [local_costmap.local_costmap]: Configuring
+[spawn_entity.py-3] [INFO] [1795405078.463689053] [spawn_entity]: Waiting for service /spawn_entity, timeout = 60
+[spawn_entity.py-3] [INFO] [1795405078.464325322] [spawn_entity]: Waiting for service /spawn_entity
+[controller_server-5] [INFO] [1795405078.468806151] [local_costmap.local_costmap]: Using plugin "obstacle_layer"
+[controller_server-5] [INFO] [1795405078.474839201] [local_costmap.local_costmap]: Subscribed to Topics: scan
+[controller_server-5] [INFO] [1795405078.481032306] [local_costmap.local_costmap]: Initialized plugin "obstacle_layer"
+[controller_server-5] [INFO] [1795405078.481148587] [local_costmap.local_costmap]: Using plugin "inflation_layer"
+[controller_server-5] [INFO] [1795405078.484342427] [local_costmap.local_costmap]: Initialized plugin "inflation_layer"
+[controller_server-5] [INFO] [1795405078.506995707] [controller_server]: Created progress_checker : progress_checker of type nav2_controller::SimpleProgressChecker
+[controller_server-5] [INFO] [1795405078.510742601] [controller_server]: Created goal checker : general_goal_checker of type nav2_controller::SimpleGoalChecker
+[controller_server-5] [INFO] [1795405078.510978429] [controller_server]: Controller Server has general_goal_checker  goal checkers available.
+[controller_server-5] [INFO] [1795405078.512919901] [controller_server]: Created controller : FollowPath of type nav2_rotation_shim_controller::RotationShimController
+[controller_server-5] [INFO] [1795405078.515380429] [controller_server]: Created internal controller for rotation shimming: FollowPath of type dwb_core::DWBLocalPlanner
+[controller_server-5] [INFO] [1795405078.515707731] [controller_server]: Setting transform_tolerance to 0.300000
+[controller_server-5] [INFO] [1795405078.526050194] [controller_server]: Using critic "RotateToGoal" (dwb_critics::RotateToGoalCritic)
+[controller_server-5] [INFO] [1795405078.526471826] [controller_server]: Critic plugin initialized
+[controller_server-5] [INFO] [1795405078.526530146] [controller_server]: Using critic "Oscillation" (dwb_critics::OscillationCritic)
+[controller_server-5] [INFO] [1795405078.526630748] [controller_server]: Critic plugin initialized
+[controller_server-5] [INFO] [1795405078.526672667] [controller_server]: Using critic "BaseObstacle" (dwb_critics::BaseObstacleCritic)
+[controller_server-5] [INFO] [1795405078.526739054] [controller_server]: Critic plugin initialized
+[controller_server-5] [INFO] [1795405078.526785793] [controller_server]: Using critic "GoalAlign" (dwb_critics::GoalAlignCritic)
+[controller_server-5] [INFO] [1795405078.526897886] [controller_server]: Critic plugin initialized
+[controller_server-5] [INFO] [1795405078.526993628] [controller_server]: Using critic "PathAlign" (dwb_critics::PathAlignCritic)
+[controller_server-5] [INFO] [1795405078.527196103] [controller_server]: Critic plugin initialized
+[controller_server-5] [INFO] [1795405078.527253792] [controller_server]: Using critic "PathDist" (dwb_critics::PathDistCritic)
+[controller_server-5] [INFO] [1795405078.527473149] [controller_server]: Critic plugin initialized
+[controller_server-5] [INFO] [1795405078.527536059] [controller_server]: Using critic "GoalDist" (dwb_critics::GoalDistCritic)
+[controller_server-5] [INFO] [1795405078.527620860] [controller_server]: Critic plugin initialized
+[controller_server-5] [INFO] [1795405078.527636961] [controller_server]: Controller Server has FollowPath  controllers available.
+[lifecycle_manager-10] [INFO] [1795405078.542442133] [lifecycle_manager_navigation]: [34m[1mConfiguring planner_server[0m[0m
+[planner_server-6] [INFO] [1795405078.543021388] [planner_server]: Configuring
+[planner_server-6] [INFO] [1795405078.543055283] [global_costmap.global_costmap]: Configuring
+[planner_server-6] [INFO] [1795405078.556239260] [global_costmap.global_costmap]: Using plugin "static_layer"
+[planner_server-6] [INFO] [1795405078.561567169] [global_costmap.global_costmap]: Subscribing to the map topic (/map) with transient local durability
+[planner_server-6] [INFO] [1795405078.565842172] [global_costmap.global_costmap]: Subscribing to updates
+[planner_server-6] [INFO] [1795405078.567860308] [global_costmap.global_costmap]: Initialized plugin "static_layer"
+[planner_server-6] [INFO] [1795405078.567887390] [global_costmap.global_costmap]: Using plugin "obstacle_layer"
+[planner_server-6] [INFO] [1795405078.571235415] [global_costmap.global_costmap]: Subscribed to Topics: scan
+[planner_server-6] [INFO] [1795405078.576670383] [global_costmap.global_costmap]: Initialized plugin "obstacle_layer"
+[planner_server-6] [INFO] [1795405078.576744654] [global_costmap.global_costmap]: Using plugin "inflation_layer"
+[planner_server-6] [INFO] [1795405078.577123043] [global_costmap.global_costmap]: Initialized plugin "inflation_layer"
+[planner_server-6] [INFO] [1795405078.597902199] [planner_server]: Created global planner plugin GridBased of type nav2_navfn_planner/NavfnPlanner
+[planner_server-6] [INFO] [1795405078.597944440] [planner_server]: Configuring plugin GridBased of type NavfnPlanner
+[planner_server-6] [INFO] [1795405078.598309504] [planner_server]: Planner Server has GridBased  planners available.
+[lifecycle_manager-10] [INFO] [1795405078.617224664] [lifecycle_manager_navigation]: [34m[1mConfiguring behavior_server[0m[0m
+[behavior_server-7] [INFO] [1795405078.618825348] [behavior_server]: Configuring
+[behavior_server-7] [INFO] [1795405078.641269098] [behavior_server]: Creating behavior plugin spin of type nav2_behaviors/Spin
+[behavior_server-7] [INFO] [1795405078.641858609] [behavior_server]: Configuring spin
+[behavior_server-7] [INFO] [1795405078.657677644] [behavior_server]: Creating behavior plugin backup of type nav2_behaviors/BackUp
+[behavior_server-7] [INFO] [1795405078.658236717] [behavior_server]: Configuring backup
+[behavior_server-7] [INFO] [1795405078.672549368] [behavior_server]: Creating behavior plugin wait of type nav2_behaviors/Wait
+[behavior_server-7] [INFO] [1795405078.673102500] [behavior_server]: Configuring wait
+[lifecycle_manager-10] [INFO] [1795405078.688451287] [lifecycle_manager_navigation]: [34m[1mConfiguring bt_navigator[0m[0m
+[bt_navigator-8] [INFO] [1795405078.689026415] [bt_navigator]: Configuring
+[lifecycle_manager-10] [INFO] [1795405078.810574032] [lifecycle_manager_navigation]: [34m[1mConfiguring velocity_smoother[0m[0m
+[velocity_smoother-9] [INFO] [1795405078.811227835] [velocity_smoother]: Configuring velocity smoother
+[lifecycle_manager-10] [INFO] [1795405078.820903791] [lifecycle_manager_navigation]: [34m[1mActivating controller_server[0m[0m
+[controller_server-5] [INFO] [1795405078.821241874] [controller_server]: Activating
+[controller_server-5] [INFO] [1795405078.821277582] [local_costmap.local_costmap]: Activating
+[controller_server-5] [INFO] [1795405078.821289244] [local_costmap.local_costmap]: Checking transform
+[controller_server-5] [INFO] [1795405078.821313590] [local_costmap.local_costmap]: Timed out waiting for transform from base_link to odom to become available, tf error: Invalid frame ID "odom" passed to canTransform argument target_frame - frame does not exist
+[controller_server-5] [INFO] [1795405079.321434874] [local_costmap.local_costmap]: Timed out waiting for transform from base_link to odom to become available, tf error: Invalid frame ID "odom" passed to canTransform argument target_frame - frame does not exist
+[spawn_entity.py-3] [INFO] [1795405079.481209058] [spawn_entity]: Calling service /spawn_entity
+[spawn_entity.py-3] [INFO] [1795405079.775904625] [spawn_entity]: Spawn status: SpawnEntity: Successfully spawned entity [yahboom]
+[controller_server-5] [INFO] [1795405079.821506323] [local_costmap.local_costmap]: Timed out waiting for transform from base_link to odom to become available, tf error: Invalid frame ID "odom" passed to canTransform argument target_frame - frame does not exist
+[gzserver-1] [INFO] [1795405079.901747326] [yahboom_drive]: Wheel pair 1 separation set to [0.135000m]
+[gzserver-1] [INFO] [1795405079.902104455] [yahboom_drive]: Wheel pair 2 separation set to [0.135000m]
+[gzserver-1] [INFO] [1795405079.902117680] [yahboom_drive]: Wheel pair 1 diameter set to [0.048000m]
+[gzserver-1] [INFO] [1795405079.902124924] [yahboom_drive]: Wheel pair 2 diameter set to [0.048000m]
+[gzserver-1] [INFO] [1795405079.904396990] [yahboom_drive]: Subscribed to [/cmd_vel]
+[gzserver-1] [INFO] [1795405079.908313600] [yahboom_drive]: Advertise odometry on [/odom]
+[gzserver-1] [INFO] [1795405079.912069911] [yahboom_drive]: Publishing odom transforms between [odom] and [base_link]
+[gzserver-1] [INFO] [1795405079.932212323] [yahboom_joint_states]: Going to publish joint [zq_Joint]
+[gzserver-1] [INFO] [1795405079.932256026] [yahboom_joint_states]: Going to publish joint [yq_Joint]
+[gzserver-1] [INFO] [1795405079.932262869] [yahboom_joint_states]: Going to publish joint [zh_Joint]
+[gzserver-1] [INFO] [1795405079.932276424] [yahboom_joint_states]: Going to publish joint [yh_Joint]
+[INFO] [spawn_entity.py-3]: process has finished cleanly [pid 17496]
+[async_slam_toolbox_node-4] [WARN] [1795405080.034379499] [slam_toolbox]: minimum laser range setting (0.1 m) exceeds the capabilities of the used Lidar (0.1 m)
+[async_slam_toolbox_node-4] Registering sensor: [Custom Described Lidar]
+[controller_server-5] [INFO] [1795405080.321639073] [local_costmap.local_costmap]: start
+[planner_server-6] [INFO] [1795405080.462022650] [global_costmap.global_costmap]: StaticLayer: Resizing costmap to 120 X 87 at 0.050000 m/pix
+[controller_server-5] [INFO] [1795405080.673667767] [controller_server]: Activating controller: FollowPath of type nav2_rotation_shim_controller::RotationShimController
+[controller_server-5] [INFO] [1795405080.673763018] [controller_server]: Creating bond (controller_server) to lifecycle manager.
+[lifecycle_manager-10] [INFO] [1795405080.781262958] [lifecycle_manager_navigation]: Server controller_server connected with bond.
+[lifecycle_manager-10] [INFO] [1795405080.781497013] [lifecycle_manager_navigation]: [34m[1mActivating planner_server[0m[0m
+[planner_server-6] [INFO] [1795405080.782041908] [planner_server]: Activating
+[planner_server-6] [INFO] [1795405080.782091052] [global_costmap.global_costmap]: Activating
+[planner_server-6] [INFO] [1795405080.782106270] [global_costmap.global_costmap]: Checking transform
+[planner_server-6] [INFO] [1795405080.782213013] [global_costmap.global_costmap]: start
+[planner_server-6] [INFO] [1795405081.833792097] [planner_server]: Activating plugin GridBased of type NavfnPlanner
+[planner_server-6] [INFO] [1795405081.835802690] [planner_server]: Creating bond (planner_server) to lifecycle manager.
+[lifecycle_manager-10] [INFO] [1795405081.944067378] [lifecycle_manager_navigation]: Server planner_server connected with bond.
+[lifecycle_manager-10] [INFO] [1795405081.944113165] [lifecycle_manager_navigation]: [34m[1mActivating behavior_server[0m[0m
+[behavior_server-7] [INFO] [1795405081.944710987] [behavior_server]: Activating
+[behavior_server-7] [INFO] [1795405081.944736455] [behavior_server]: Activating spin
+[behavior_server-7] [INFO] [1795405081.944747606] [behavior_server]: Activating backup
+[behavior_server-7] [INFO] [1795405081.944754700] [behavior_server]: Activating wait
+[behavior_server-7] [INFO] [1795405081.944766212] [behavior_server]: Creating bond (behavior_server) to lifecycle manager.
+[lifecycle_manager-10] [INFO] [1795405082.052786691] [lifecycle_manager_navigation]: Server behavior_server connected with bond.
+[lifecycle_manager-10] [INFO] [1795405082.052870721] [lifecycle_manager_navigation]: [34m[1mActivating bt_navigator[0m[0m
+[bt_navigator-8] [INFO] [1795405082.053535695] [bt_navigator]: Activating
+[bt_navigator-8] [INFO] [1795405082.136333906] [bt_navigator]: Creating bond (bt_navigator) to lifecycle manager.
+[lifecycle_manager-10] [INFO] [1795405082.244370125] [lifecycle_manager_navigation]: Server bt_navigator connected with bond.
+[lifecycle_manager-10] [INFO] [1795405082.244438185] [lifecycle_manager_navigation]: [34m[1mActivating velocity_smoother[0m[0m
+[velocity_smoother-9] [INFO] [1795405082.244833656] [velocity_smoother]: Activating
+[velocity_smoother-9] [INFO] [1795405082.244886256] [velocity_smoother]: Creating bond (velocity_smoother) to lifecycle manager.
+[lifecycle_manager-10] [INFO] [1795405082.356448779] [lifecycle_manager_navigation]: Server velocity_smoother connected with bond.
+[lifecycle_manager-10] [INFO] [1795405082.356494686] [lifecycle_manager_navigation]: [34m[1mManaged nodes are active[0m[0m
+[lifecycle_manager-10] [INFO] [1795405082.356517930] [lifecycle_manager_navigation]: [34m[1mCreating bond timer...[0m[0m
+[bt_navigator-8] [INFO] [1795405085.560972495] [bt_navigator]: Begin navigating from current location (0.00, 0.00) to (0.42, 0.02)
+[controller_server-5] [INFO] [1795405085.573498683] [controller_server]: Received a goal, begin computing control effort.
+[controller_server-5] [WARN] [1795405085.573600617] [controller_server]: No goal checker was specified in parameter 'current_goal_checker'. Server will use only plugin loaded general_goal_checker . This warning will appear once.
+[controller_server-5] [INFO] [1795405086.674105214] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405087.674316330] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405088.674522214] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405089.673903307] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405090.773930751] [controller_server]: Passing new path to controller.
+[planner_server-6] [INFO] [1795405090.783396949] [global_costmap.global_costmap]: StaticLayer: Resizing costmap to 120 X 87 at 0.050000 m/pix
+[controller_server-5] [INFO] [1795405091.774030762] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405092.274498845] [controller_server]: Reached the goal!
+[bt_navigator-8] [INFO] [1795405092.311806705] [bt_navigator]: Goal succeeded
+[bt_navigator-8] [INFO] [1795405092.602107211] [bt_navigator]: Begin navigating from current location (0.33, -0.03) to (0.87, -0.48)
+[controller_server-5] [INFO] [1795405092.623535866] [controller_server]: Received a goal, begin computing control effort.
+[controller_server-5] [INFO] [1795405093.723797219] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405094.724021591] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405095.724218632] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405096.723850048] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405097.723942457] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405098.823903892] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405099.823812405] [controller_server]: Passing new path to controller.
+[bt_navigator-8] [WARN] [1795405100.535746969] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[controller_server-5] [INFO] [1795405100.823901595] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405101.823840220] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405102.923974240] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405103.924771052] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405104.923927162] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405106.024300449] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405107.023989252] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405108.024268931] [controller_server]: Passing new path to controller.
+[bt_navigator-8] [WARN] [1795405108.143029930] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[bt_navigator-8] [WARN] [1795405108.633438397] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[controller_server-5] [INFO] [1795405109.027838733] [controller_server]: Passing new path to controller.
+[bt_navigator-8] [WARN] [1795405109.029014347] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[bt_navigator-8] [WARN] [1795405109.129469375] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[controller_server-5] [INFO] [1795405110.023851098] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405111.125062418] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405112.125399353] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405113.123827341] [controller_server]: Passing new path to controller.
+[bt_navigator-8] [WARN] [1795405113.717812890] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[bt_navigator-8] [WARN] [1795405113.719559178] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[bt_navigator-8] [WARN] [1795405113.872805984] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[controller_server-5] [WARN] [1795405114.183699036] [controller_server]: Control loop missed its desired rate of 10.0000Hz
+[bt_navigator-8] [WARN] [1795405114.189580006] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[controller_server-5] [INFO] [1795405114.283846577] [controller_server]: Passing new path to controller.
+[bt_navigator-8] [WARN] [1795405114.331829357] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[bt_navigator-8] [WARN] [1795405114.482611104] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[bt_navigator-8] [WARN] [1795405114.607423643] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[bt_navigator-8] [WARN] [1795405114.660823788] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[controller_server-5] [WARN] [1795405114.975399270] [controller_server]: Control loop missed its desired rate of 10.0000Hz
+[bt_navigator-8] [WARN] [1795405114.978342065] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[controller_server-5] [INFO] [1795405115.186889608] [controller_server]: Reached the goal!
+[bt_navigator-8] [INFO] [1795405115.220421088] [bt_navigator]: Goal succeeded
+[bt_navigator-8] [INFO] [1795405115.313445181] [bt_navigator]: Begin navigating from current location (0.84, -0.37) to (0.77, -0.93)
+[controller_server-5] [INFO] [1795405115.324767251] [controller_server]: Received a goal, begin computing control effort.
+[bt_navigator-8] [WARN] [1795405115.847921804] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[bt_navigator-8] [WARN] [1795405116.024803674] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[bt_navigator-8] [WARN] [1795405116.088382700] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[bt_navigator-8] [WARN] [1795405116.161432895] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[bt_navigator-8] [WARN] [1795405116.228297253] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[controller_server-5] [INFO] [1795405116.425007966] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405117.425054535] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405118.425281576] [controller_server]: Passing new path to controller.
+[bt_navigator-8] [WARN] [1795405118.558506564] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[controller_server-5] [INFO] [1795405119.524964296] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405120.524955630] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405121.525684681] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405122.525580569] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405123.524908067] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405124.625076845] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405125.625311216] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405126.625451528] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405127.725260943] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405128.725503470] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405129.724954822] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405130.725560849] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405131.825675916] [controller_server]: Passing new path to controller.
+[bt_navigator-8] [WARN] [1795405132.728371035] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[controller_server-5] [INFO] [1795405132.825398815] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405133.825143285] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405134.925365012] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405135.925807090] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405136.924911884] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405137.825562505] [controller_server]: Reached the goal!
+[bt_navigator-8] [INFO] [1795405137.859341872] [bt_navigator]: Goal succeeded
+[bt_navigator-8] [INFO] [1795405138.510757852] [bt_navigator]: Begin navigating from current location (0.80, -0.85) to (0.12, -1.03)
+[controller_server-5] [INFO] [1795405138.522367901] [controller_server]: Received a goal, begin computing control effort.
+[controller_server-5] [INFO] [1795405139.623274607] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405140.622735838] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405141.622725404] [controller_server]: Passing new path to controller.
+[bt_navigator-8] [WARN] [1795405141.680893779] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[controller_server-5] [INFO] [1795405142.622610059] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405143.622659501] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405144.724219373] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405145.723333122] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405146.722551474] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405147.822911850] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405148.822682756] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405149.823050941] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405150.822953763] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405151.822737587] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405152.922972270] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405153.922607382] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405154.922611095] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405155.922798863] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405157.022692056] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405158.023028863] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405158.722867230] [controller_server]: Reached the goal!
+[bt_navigator-8] [INFO] [1795405158.761811751] [bt_navigator]: Goal succeeded
+[bt_navigator-8] [INFO] [1795405159.669617752] [bt_navigator]: Begin navigating from current location (0.22, -1.04) to (-2.58, -1.03)
+[controller_server-5] [INFO] [1795405159.692518061] [controller_server]: Received a goal, begin computing control effort.
+[controller_server-5] [INFO] [1795405160.792850299] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405161.792795259] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405162.792947605] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405163.892704189] [controller_server]: Passing new path to controller.
+[planner_server-6] [INFO] [1795405164.782602970] [global_costmap.global_costmap]: StaticLayer: Resizing costmap to 120 X 87 at 0.050000 m/pix
+[controller_server-5] [INFO] [1795405164.892939437] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405165.892753204] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405166.892792475] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405167.992807820] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405168.993130139] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405169.992721448] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405170.992732434] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405172.093001402] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405173.093115996] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405174.092823145] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405175.094044443] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405176.193498070] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405177.193229220] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405178.192931184] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405179.192688624] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405180.293319120] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405181.293351001] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405182.292746988] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405183.292907505] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405184.292667059] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405185.392844683] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405186.392701506] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405187.392723013] [controller_server]: Passing new path to controller.
+[bt_navigator-8] [WARN] [1795405188.371197214] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[controller_server-5] [INFO] [1795405188.493565737] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405189.492668751] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405190.492852523] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405191.492911625] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405192.492702584] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405193.592940433] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405194.592793389] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405195.592803545] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405196.592815771] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405197.692833845] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405198.692903642] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405199.693483692] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405200.693363790] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405201.792786659] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405202.793069101] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405203.793740384] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405204.892798307] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405205.892699437] [controller_server]: Passing new path to controller.
+[planner_server-6] [INFO] [1795405206.782611743] [global_costmap.global_costmap]: StaticLayer: Resizing costmap to 120 X 87 at 0.050000 m/pix
+[controller_server-5] [INFO] [1795405206.893159768] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405207.892841870] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405208.892756594] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405209.992660758] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405210.992854151] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405211.992838441] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405212.993257896] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405214.092785083] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405215.096385799] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405216.093811557] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405217.093264087] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405218.193032683] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405219.192900823] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405220.192764414] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405221.192762758] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405222.292912744] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405222.793125767] [controller_server]: Reached the goal!
+[bt_navigator-8] [INFO] [1795405222.833402702] [bt_navigator]: Goal succeeded
+[bt_navigator-8] [INFO] [1795405223.121785993] [bt_navigator]: Begin navigating from current location (-2.50, -1.02) to (-0.83, -1.99)
+[controller_server-5] [INFO] [1795405223.135022853] [controller_server]: Received a goal, begin computing control effort.
+[controller_server-5] [INFO] [1795405224.235686452] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405225.235609652] [controller_server]: Passing new path to controller.
+[bt_navigator-8] [WARN] [1795405226.203481174] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[controller_server-5] [INFO] [1795405226.235468910] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405227.235572251] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405228.335701976] [controller_server]: Passing new path to controller.
+[bt_navigator-8] [WARN] [1795405228.567717264] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[bt_navigator-8] [WARN] [1795405228.626424297] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[controller_server-5] [INFO] [1795405229.336834645] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405230.335371227] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405231.335614828] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405232.435550771] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405233.435311954] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405234.435459947] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405235.535843087] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405236.536620790] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405237.535379021] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405238.535825110] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405239.635785005] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405240.635369000] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405241.635718836] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405242.635382964] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405243.735349527] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405244.736023814] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405245.735693126] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405246.735343493] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405247.835575228] [controller_server]: Passing new path to controller.
+[bt_navigator-8] [WARN] [1795405248.419580920] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[controller_server-5] [INFO] [1795405248.835432264] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405249.835366249] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405250.836264418] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405251.835378674] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405252.935597410] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405253.937405004] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405254.935430336] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405255.935550656] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405257.035366736] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405258.035533690] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405259.035514099] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405260.035702163] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405261.135597549] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405262.135432742] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405263.135395283] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405264.235791067] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405265.235947539] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405266.235461948] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405267.235382257] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405268.335723232] [controller_server]: Passing new path to controller.
+[bt_navigator-8] [WARN] [1795405269.220085176] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[controller_server-5] [INFO] [1795405269.336071169] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405270.336270574] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405271.335529742] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405272.335288990] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405273.436406886] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405274.435933748] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405275.435295731] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405276.435610615] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405277.535400292] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405278.535509214] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405279.535499733] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405280.535496137] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405281.635332692] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405282.635616799] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405283.635479944] [controller_server]: Passing new path to controller.
+[bt_navigator-8] [WARN] [1795405284.609872239] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[controller_server-5] [INFO] [1795405284.636269581] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405285.735450426] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405286.735375800] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405287.535575033] [controller_server]: Reached the goal!
+[bt_navigator-8] [INFO] [1795405287.571295524] [bt_navigator]: Goal succeeded
+[bt_navigator-8] [INFO] [1795405288.550038908] [bt_navigator]: Begin navigating from current location (-0.84, -1.92) to (-0.78, -1.64)
+[controller_server-5] [INFO] [1795405288.571429881] [controller_server]: Received a goal, begin computing control effort.
+[bt_navigator-8] [WARN] [1795405289.036274712] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[controller_server-5] [INFO] [1795405289.671778185] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405290.671784713] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405291.671745705] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405292.671740396] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405293.771749134] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405294.771918757] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405295.772227855] [controller_server]: Passing new path to controller.
+[bt_navigator-8] [WARN] [1795405296.772665804] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[controller_server-5] [INFO] [1795405296.871762036] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405297.875789649] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405298.873442568] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405299.871715436] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405300.872222044] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405301.971817102] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405302.972451564] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405303.971892476] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405304.971787202] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405306.072077349] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405307.071798897] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405308.071864007] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405309.071769453] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405310.172344993] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405311.171777119] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405312.171818529] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405313.171826701] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405314.272249394] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405315.272040785] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405316.271886478] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405317.271859250] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405317.972206576] [controller_server]: Reached the goal!
+[bt_navigator-8] [INFO] [1795405318.011311362] [bt_navigator]: Goal succeeded
+[bt_navigator-8] [INFO] [1795405318.754806404] [bt_navigator]: Begin navigating from current location (-0.89, -1.66) to (1.47, -2.04)
+[controller_server-5] [INFO] [1795405318.777799593] [controller_server]: Received a goal, begin computing control effort.
+[controller_server-5] [INFO] [1795405319.878675324] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405320.878319355] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405321.878664617] [controller_server]: Passing new path to controller.
+[bt_navigator-8] [WARN] [1795405322.085878423] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[bt_navigator-8] [WARN] [1795405322.167374383] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[bt_navigator-8] [WARN] [1795405322.226459336] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[bt_navigator-8] [WARN] [1795405322.344822218] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[bt_navigator-8] [WARN] [1795405322.401389705] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[controller_server-5] [WARN] [1795405322.458667310] [controller_server]: Control loop missed its desired rate of 10.0000Hz
+[bt_navigator-8] [WARN] [1795405322.458699552] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[bt_navigator-8] [WARN] [1795405322.508760839] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[bt_navigator-8] [WARN] [1795405322.569731848] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[bt_navigator-8] [WARN] [1795405322.626522769] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[bt_navigator-8] [WARN] [1795405322.747532042] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[bt_navigator-8] [WARN] [1795405322.813306393] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[controller_server-5] [WARN] [1795405322.990611337] [controller_server]: Control loop missed its desired rate of 10.0000Hz
+[bt_navigator-8] [WARN] [1795405323.096725110] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[bt_navigator-8] [WARN] [1795405323.096773492] [bt_navigator_navigate_to_pose_rclcpp_node]: Timed out while waiting for action server to acknowledge goal request for compute_path_to_pose
+[planner_server-6] [INFO] [1795405323.098261081] [global_costmap.global_costmap]: Received request to clear entirely the global_costmap
+[controller_server-5] [INFO] [1795405323.878535293] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405324.878046529] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405325.878296064] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405326.978077389] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405327.978543823] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405328.978004524] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405329.978896736] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405331.078296411] [controller_server]: Passing new path to controller.
+[bt_navigator-8] [WARN] [1795405332.018329348] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[controller_server-5] [INFO] [1795405332.078372772] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405333.078637762] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405334.178312330] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405335.178638966] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405336.178140485] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405337.178158470] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405338.278476641] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405339.277993894] [controller_server]: Passing new path to controller.
+[bt_navigator-8] [WARN] [1795405340.247719016] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[controller_server-5] [INFO] [1795405340.278100812] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405341.378477310] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405342.378294202] [controller_server]: Passing new path to controller.
+[bt_navigator-8] [WARN] [1795405343.327876244] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[controller_server-5] [INFO] [1795405343.379248314] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405344.378890378] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405345.479347815] [controller_server]: Passing new path to controller.
+[bt_navigator-8] [WARN] [1795405345.500599979] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[controller_server-5] [INFO] [1795405346.477998185] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405347.478717909] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405348.479226302] [controller_server]: Passing new path to controller.
+[bt_navigator-8] [WARN] [1795405349.076763257] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[controller_server-5] [INFO] [1795405349.478448434] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405350.578338125] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405351.578509477] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405352.578199864] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405353.578034736] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405354.678515722] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405355.678048916] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405356.678795656] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405357.778390738] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405358.778813187] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405359.778562366] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405360.778070552] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405361.778252377] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405362.878091920] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405363.878096694] [controller_server]: Passing new path to controller.
+[bt_navigator-8] [WARN] [1795405364.829290615] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[controller_server-5] [INFO] [1795405364.878211303] [controller_server]: Passing new path to controller.
+[bt_navigator-8] [WARN] [1795405365.850767638] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[controller_server-5] [INFO] [1795405365.878256084] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405366.878490200] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405367.978654820] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405368.978119747] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405369.978136531] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405370.978698070] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405372.078266816] [controller_server]: Passing new path to controller.
+[planner_server-6] [INFO] [1795405372.782645966] [global_costmap.global_costmap]: StaticLayer: Resizing costmap to 121 X 87 at 0.050000 m/pix
+[controller_server-5] [INFO] [1795405373.078242922] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405374.078158778] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405375.178288015] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405376.178876890] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405377.178741920] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405378.178335703] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405379.177989070] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405380.278613804] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405381.278131453] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405382.278130457] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405382.679826194] [controller_server]: Reached the goal!
+[bt_navigator-8] [INFO] [1795405382.717321790] [bt_navigator]: Goal succeeded
+[bt_navigator-8] [INFO] [1795405383.035659315] [bt_navigator]: Begin navigating from current location (1.45, -1.95) to (2.67, -1.24)
+[controller_server-5] [INFO] [1795405383.057122121] [controller_server]: Received a goal, begin computing control effort.
+[controller_server-5] [INFO] [1795405384.158141703] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405385.158072119] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405386.158572756] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405387.258699660] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405388.258030734] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405389.258255367] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405390.259256321] [controller_server]: Passing new path to controller.
+[bt_navigator-8] [WARN] [1795405390.306281333] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[controller_server-5] [INFO] [1795405391.258473378] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405392.359270550] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405393.359324298] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405394.358463246] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405395.359256531] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405396.458095681] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405397.457987831] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405398.458260696] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405399.559370472] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405400.558381627] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405401.558303015] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405402.558257993] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405403.658225500] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405404.659718434] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405405.658720778] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405406.658856856] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405407.758447745] [controller_server]: Passing new path to controller.
+[bt_navigator-8] [WARN] [1795405408.673375121] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[bt_navigator-8] [WARN] [1795405408.710491668] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[controller_server-5] [INFO] [1795405408.758237392] [controller_server]: Passing new path to controller.
+[bt_navigator-8] [WARN] [1795405408.903748809] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[controller_server-5] [INFO] [1795405409.758337684] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405410.858185846] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405411.859563046] [controller_server]: Passing new path to controller.
+[bt_navigator-8] [WARN] [1795405411.918751370] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[bt_navigator-8] [WARN] [1795405412.485452765] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[controller_server-5] [INFO] [1795405412.858569576] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405413.859283134] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405414.858280560] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405415.958238983] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405416.958630457] [controller_server]: Passing new path to controller.
+[bt_navigator-8] [WARN] [1795405417.494706419] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[bt_navigator-8] [WARN] [1795405417.495846717] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[controller_server-5] [INFO] [1795405417.958175303] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405418.958089782] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405420.058154927] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405421.058281980] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405422.058209087] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405423.058384782] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405424.158567900] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405425.158260012] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405426.158316085] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405427.158346333] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405428.258629147] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405429.258348494] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405430.258614045] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405431.258086807] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405432.258353711] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405433.358063907] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405434.358066688] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405435.358496069] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405435.858658060] [controller_server]: Reached the goal!
+[bt_navigator-8] [INFO] [1795405435.896140899] [bt_navigator]: Goal succeeded
+[bt_navigator-8] [INFO] [1795405436.380639050] [bt_navigator]: Begin navigating from current location (2.60, -1.20) to (-0.83, 0.51)
+[controller_server-5] [INFO] [1795405436.403116600] [controller_server]: Received a goal, begin computing control effort.
+[controller_server-5] [INFO] [1795405437.503425522] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405438.503272578] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405439.503751876] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405440.603428352] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405441.603659472] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405442.603343527] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405443.703737964] [controller_server]: Passing new path to controller.
+[bt_navigator-8] [WARN] [1795405444.534740360] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[controller_server-5] [INFO] [1795405444.703288109] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405445.704515122] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405446.703443647] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405447.703305184] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405448.803580594] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405449.803369899] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405450.803386898] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405451.804220619] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405452.903402809] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405453.903721763] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405454.903381953] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405455.903286026] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405457.005549887] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405458.003276661] [controller_server]: Passing new path to controller.
+[bt_navigator-8] [WARN] [1795405458.961275263] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[controller_server-5] [INFO] [1795405459.003420199] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405460.003422550] [controller_server]: Passing new path to controller.
+[bt_navigator-8] [WARN] [1795405461.033440366] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[bt_navigator-8] [WARN] [1795405461.035912757] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[controller_server-5] [INFO] [1795405461.103425297] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405462.103466641] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405463.103456222] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405464.204233497] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405465.204560853] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405466.203819361] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405467.203562483] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405468.304077544] [controller_server]: Passing new path to controller.
+[bt_navigator-8] [WARN] [1795405468.305351064] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[bt_navigator-8] [WARN] [1795405469.033547051] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[bt_navigator-8] [WARN] [1795405469.035591383] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[controller_server-5] [INFO] [1795405469.303723577] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405470.303331227] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405471.303550208] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405472.403904248] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405473.403296359] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405474.403724339] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405475.403689744] [controller_server]: Passing new path to controller.
+[bt_navigator-8] [WARN] [1795405476.391265373] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[controller_server-5] [INFO] [1795405476.403772522] [controller_server]: Passing new path to controller.
+[bt_navigator-8] [WARN] [1795405477.410555393] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[controller_server-5] [INFO] [1795405477.503651626] [controller_server]: Passing new path to controller.
+[bt_navigator-8] [WARN] [1795405478.442633777] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[controller_server-5] [INFO] [1795405478.503304855] [controller_server]: Passing new path to controller.
+[bt_navigator-8] [WARN] [1795405478.570122237] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[controller_server-5] [INFO] [1795405479.504435876] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405480.503938873] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405481.603643958] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405482.603643994] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405483.603387902] [controller_server]: Passing new path to controller.
+[bt_navigator-8] [WARN] [1795405484.580688393] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[bt_navigator-8] [WARN] [1795405484.580892771] [bt_navigator_navigate_to_pose_rclcpp_node]: Timed out while waiting for action server to acknowledge goal request for compute_path_to_pose
+[planner_server-6] [INFO] [1795405484.584312768] [global_costmap.global_costmap]: Received request to clear entirely the global_costmap
+[bt_navigator-8] [WARN] [1795405484.585729762] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[controller_server-5] [INFO] [1795405484.903381288] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405485.903795461] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405486.903529201] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405487.903354204] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405489.003764551] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405490.003351762] [controller_server]: Passing new path to controller.
+[bt_navigator-8] [WARN] [1795405490.943075290] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[controller_server-5] [INFO] [1795405491.003501050] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405492.003366541] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405493.003503899] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405494.103302192] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405495.103827045] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405496.103474796] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405497.205671876] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405498.204075131] [controller_server]: Passing new path to controller.
+[planner_server-6] [INFO] [1795405498.782577463] [global_costmap.global_costmap]: StaticLayer: Resizing costmap to 121 X 87 at 0.050000 m/pix
+[controller_server-5] [INFO] [1795405499.204267016] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405500.203369506] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405501.204869388] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405502.303806528] [controller_server]: Passing new path to controller.
+[planner_server-6] [INFO] [1795405502.782667778] [global_costmap.global_costmap]: StaticLayer: Resizing costmap to 121 X 100 at 0.050000 m/pix
+[controller_server-5] [INFO] [1795405503.303619524] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405504.303308935] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405505.403449207] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405506.403422017] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405507.403474411] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405508.403645778] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405509.404282581] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405510.503511425] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405511.503418104] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405512.506309416] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405513.504015772] [controller_server]: Passing new path to controller.
+[bt_navigator-8] [WARN] [1795405514.207386815] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[controller_server-5] [INFO] [1795405514.503321549] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405515.603324040] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405516.603303076] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405517.603856514] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405518.703388241] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405519.703517061] [controller_server]: Passing new path to controller.
+[bt_navigator-8] [WARN] [1795405520.654571622] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[controller_server-5] [INFO] [1795405520.703391957] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405520.803765399] [controller_server]: Reached the goal!
+[bt_navigator-8] [INFO] [1795405520.838311624] [bt_navigator]: Goal succeeded
+[bt_navigator-8] [INFO] [1795405521.080782191] [bt_navigator]: Begin navigating from current location (-0.78, 0.42) to (-0.68, 1.01)
+[controller_server-5] [INFO] [1795405521.101984285] [controller_server]: Received a goal, begin computing control effort.
+[bt_navigator-8] [WARN] [1795405521.143802140] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[controller_server-5] [INFO] [1795405522.202470667] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405523.202552417] [controller_server]: Passing new path to controller.
+[bt_navigator-8] [WARN] [1795405523.447058453] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[bt_navigator-8] [WARN] [1795405523.485535717] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[controller_server-5] [INFO] [1795405524.202834919] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405525.303255697] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405526.302689866] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405527.302326257] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405528.302830054] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405529.402698893] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405530.402390818] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405531.402597831] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405532.402327304] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405533.502646296] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405534.502642265] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405535.502735667] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405536.502985094] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405537.602506009] [controller_server]: Passing new path to controller.
+[bt_navigator-8] [WARN] [1795405538.046248736] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[bt_navigator-8] [WARN] [1795405538.579424027] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[controller_server-5] [INFO] [1795405538.602340941] [controller_server]: Passing new path to controller.
+[bt_navigator-8] [WARN] [1795405539.546003288] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[controller_server-5] [INFO] [1795405539.602334349] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405540.603699807] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405541.703271724] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405542.702976569] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405543.702305078] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405544.405435834] [controller_server]: Reached the goal!
+[bt_navigator-8] [INFO] [1795405544.438908226] [bt_navigator]: Goal succeeded
+[bt_navigator-8] [INFO] [1795405545.347559015] [bt_navigator]: Begin navigating from current location (-0.76, 0.96) to (-1.18, 2.06)
+[controller_server-5] [INFO] [1795405545.368851401] [controller_server]: Received a goal, begin computing control effort.
+[bt_navigator-8] [WARN] [1795405545.595610590] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[controller_server-5] [INFO] [1795405546.469159448] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405547.469124478] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405548.469881803] [controller_server]: Passing new path to controller.
+[bt_navigator-8] [WARN] [1795405549.454417959] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[controller_server-5] [INFO] [1795405549.469716986] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405550.569237736] [controller_server]: Passing new path to controller.
+[bt_navigator-8] [WARN] [1795405551.517486040] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[controller_server-5] [INFO] [1795405551.569310490] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405552.569261253] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405553.569289277] [controller_server]: Passing new path to controller.
+[bt_navigator-8] [WARN] [1795405554.598433502] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[controller_server-5] [INFO] [1795405554.669840040] [controller_server]: Passing new path to controller.
+[bt_navigator-8] [WARN] [1795405555.615806838] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[controller_server-5] [INFO] [1795405555.669940297] [controller_server]: Passing new path to controller.
+[bt_navigator-8] [WARN] [1795405556.603536476] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[controller_server-5] [INFO] [1795405556.669073685] [controller_server]: Passing new path to controller.
+[bt_navigator-8] [WARN] [1795405557.669100051] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[controller_server-5] [INFO] [1795405557.670581808] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405558.769556846] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405559.769159857] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405560.769438543] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405561.769290397] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405562.869295959] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405563.870250074] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405564.869258765] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405565.869494859] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405566.970345113] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405567.969733977] [controller_server]: Passing new path to controller.
+[bt_navigator-8] [WARN] [1795405568.929120738] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[controller_server-5] [INFO] [1795405568.969091281] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405569.969289984] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405571.069233148] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405572.069378855] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405573.069943225] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405574.070548532] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405575.069068192] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405576.169548643] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405577.169309114] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405578.169091130] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405579.169213353] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405580.269096142] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405581.269320705] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405581.770229280] [controller_server]: Reached the goal!
+[bt_navigator-8] [INFO] [1795405581.808804864] [bt_navigator]: Goal succeeded
+[bt_navigator-8] [INFO] [1795405582.604061596] [bt_navigator]: Begin navigating from current location (-1.09, 2.03) to (0.87, 2.06)
+[bt_navigator-8] [WARN] [1795405582.626311213] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[controller_server-5] [INFO] [1795405582.627746411] [controller_server]: Received a goal, begin computing control effort.
+[bt_navigator-8] [WARN] [1795405583.656439272] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[controller_server-5] [INFO] [1795405583.728067985] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405584.728430580] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405585.728057120] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405586.728178661] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405587.828497745] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405588.828650662] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405589.831314312] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405590.828079864] [controller_server]: Passing new path to controller.
+[bt_navigator-8] [WARN] [1795405591.921463236] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[controller_server-5] [INFO] [1795405591.928355279] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405592.929191800] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405593.928682498] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405595.028231011] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405596.027973567] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405597.028353586] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405598.028049709] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405599.128057811] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405600.129218443] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405601.128252112] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405602.228275647] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405603.228120159] [controller_server]: Passing new path to controller.
+[bt_navigator-8] [WARN] [1795405604.194733179] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[controller_server-5] [INFO] [1795405604.228287572] [controller_server]: Passing new path to controller.
+[bt_navigator-8] [WARN] [1795405604.987592097] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[controller_server-5] [INFO] [1795405605.328278732] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405606.330219573] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405607.328360484] [controller_server]: Passing new path to controller.
+[bt_navigator-8] [WARN] [1795405608.305542814] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[controller_server-5] [INFO] [1795405608.328219612] [controller_server]: Passing new path to controller.
+[bt_navigator-8] [WARN] [1795405609.328477082] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[controller_server-5] [INFO] [1795405609.428307371] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405610.428324534] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405611.428525588] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405612.428085226] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405613.528095993] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405614.528683805] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405615.527976708] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405616.528642679] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405617.628166982] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405618.628218546] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405619.628370175] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405620.728315633] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405621.728679610] [controller_server]: Passing new path to controller.
+[bt_navigator-8] [WARN] [1795405622.686423620] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[controller_server-5] [INFO] [1795405622.728731997] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405623.729113197] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405624.828140444] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405625.829238217] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405626.828226514] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405627.928030884] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405628.928622725] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405629.929046397] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405630.928742044] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405631.928277667] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405633.028487452] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405634.028297592] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405635.028625682] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405636.128136784] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405637.128246782] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405638.128591275] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405639.128247652] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405640.228009326] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405640.728951324] [controller_server]: Reached the goal!
+[bt_navigator-8] [INFO] [1795405640.766948815] [bt_navigator]: Goal succeeded
+[bt_navigator-8] [INFO] [1795405640.969280935] [bt_navigator]: Begin navigating from current location (0.79, 1.98) to (2.42, 1.16)
+[controller_server-5] [INFO] [1795405640.993062770] [controller_server]: Received a goal, begin computing control effort.
+[bt_navigator-8] [WARN] [1795405640.994183375] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[bt_navigator-8] [WARN] [1795405641.129602670] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[controller_server-5] [INFO] [1795405642.093382324] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405643.093934899] [controller_server]: Passing new path to controller.
+[bt_navigator-8] [WARN] [1795405644.069935588] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[controller_server-5] [INFO] [1795405644.093551121] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405645.194229302] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405646.193751319] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405647.193350443] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405648.193596146] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405649.193639419] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405650.293367494] [controller_server]: Passing new path to controller.
+[bt_navigator-8] [WARN] [1795405651.242976476] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[controller_server-5] [INFO] [1795405651.293394641] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405652.294438682] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405653.294070333] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405654.393472357] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405655.393548748] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405656.394205303] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405657.394260323] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405658.393360197] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405659.493341533] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405660.493348388] [controller_server]: Passing new path to controller.
+[bt_navigator-8] [WARN] [1795405660.980456529] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[controller_server-5] [INFO] [1795405661.493344235] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405662.494084217] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405663.593403721] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405664.593998888] [controller_server]: Passing new path to controller.
+[bt_navigator-8] [WARN] [1795405665.554772036] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[controller_server-5] [INFO] [1795405665.593552911] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405666.609469743] [controller_server]: Passing new path to controller.
+[bt_navigator-8] [WARN] [1795405666.645362132] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[bt_navigator-8] [WARN] [1795405667.604865907] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[controller_server-5] [INFO] [1795405667.693403599] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405668.693389803] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405669.694083137] [controller_server]: Passing new path to controller.
+[bt_navigator-8] [WARN] [1795405670.663382175] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[controller_server-5] [INFO] [1795405670.693336244] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405671.793298254] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405672.793472486] [controller_server]: Passing new path to controller.
+[bt_navigator-8] [WARN] [1795405673.758453763] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[controller_server-5] [INFO] [1795405673.794063299] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405674.893475162] [controller_server]: Passing new path to controller.
+[bt_navigator-8] [WARN] [1795405675.097686331] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[bt_navigator-8] [WARN] [1795405675.100712689] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[controller_server-5] [INFO] [1795405675.893842648] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405676.893836571] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405677.893352733] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405678.893398180] [controller_server]: Passing new path to controller.
+[bt_navigator-8] [WARN] [1795405679.892859221] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[controller_server-5] [INFO] [1795405679.994418166] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405680.993824401] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405681.993414108] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405682.993326288] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405683.993544799] [controller_server]: Passing new path to controller.
+[bt_navigator-8] [WARN] [1795405685.001880032] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[controller_server-5] [INFO] [1795405685.094569203] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405686.093822339] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405687.093388560] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405688.193450034] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405689.193347916] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405690.193436740] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405691.193326069] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405692.293523267] [controller_server]: Passing new path to controller.
+[planner_server-6] [INFO] [1795405692.782676573] [global_costmap.global_costmap]: StaticLayer: Resizing costmap to 121 X 101 at 0.050000 m/pix
+[controller_server-5] [INFO] [1795405693.293581814] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405694.293443738] [controller_server]: Passing new path to controller.
+[bt_navigator-8] [WARN] [1795405695.283795901] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[controller_server-5] [INFO] [1795405695.393489831] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405696.393358553] [controller_server]: Passing new path to controller.
+[bt_navigator-8] [WARN] [1795405697.348429936] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[controller_server-5] [INFO] [1795405697.393633065] [controller_server]: Passing new path to controller.
+[bt_navigator-8] [WARN] [1795405698.379819339] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[controller_server-5] [INFO] [1795405698.394429946] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405699.493466552] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405700.493344495] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405700.794704392] [controller_server]: Reached the goal!
+[bt_navigator-8] [INFO] [1795405700.834060577] [bt_navigator]: Goal succeeded
+[bt_navigator-8] [INFO] [1795405701.384863396] [bt_navigator]: Begin navigating from current location (2.36, 1.10) to (-2.63, 1.06)
+[bt_navigator-8] [WARN] [1795405701.407951180] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[controller_server-5] [INFO] [1795405701.411798304] [controller_server]: Received a goal, begin computing control effort.
+[controller_server-5] [INFO] [1795405702.513598634] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405703.512342427] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405704.512108373] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405705.612287721] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405706.612556186] [controller_server]: Passing new path to controller.
+[bt_navigator-8] [WARN] [1795405707.505027429] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[bt_navigator-8] [WARN] [1795405707.570729511] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[controller_server-5] [INFO] [1795405707.612082442] [controller_server]: Passing new path to controller.
+[bt_navigator-8] [WARN] [1795405708.589383412] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[bt_navigator-8] [WARN] [1795405708.605411624] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[controller_server-5] [INFO] [1795405708.612421682] [controller_server]: Passing new path to controller.
+[bt_navigator-8] [WARN] [1795405709.463908484] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[bt_navigator-8] [WARN] [1795405709.626802239] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[controller_server-5] [INFO] [1795405709.712121058] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405710.712335161] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405711.712218755] [controller_server]: Passing new path to controller.
+[bt_navigator-8] [WARN] [1795405711.935410347] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[controller_server-5] [INFO] [1795405712.712431175] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405713.812270626] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405714.812113814] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405715.812895306] [controller_server]: Passing new path to controller.
+[bt_navigator-8] [WARN] [1795405716.355978118] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[controller_server-5] [INFO] [1795405716.812006857] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405717.916293985] [controller_server]: Passing new path to controller.
+[bt_navigator-8] [WARN] [1795405718.870410471] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[controller_server-5] [INFO] [1795405718.912269493] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405719.912255122] [controller_server]: Passing new path to controller.
+[bt_navigator-8] [WARN] [1795405721.022766514] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[controller_server-5] [INFO] [1795405721.028454868] [controller_server]: Passing new path to controller.
+[bt_navigator-8] [WARN] [1795405721.949102378] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[controller_server-5] [INFO] [1795405722.012321862] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405723.013529322] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405724.012029448] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405725.112342720] [controller_server]: Passing new path to controller.
+[bt_navigator-8] [WARN] [1795405726.054690307] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[controller_server-5] [INFO] [1795405726.112655488] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405727.111982447] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405728.212713953] [controller_server]: Passing new path to controller.
+[bt_navigator-8] [WARN] [1795405728.541517983] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[planner_server-6] [INFO] [1795405728.782545987] [global_costmap.global_costmap]: StaticLayer: Resizing costmap to 121 X 101 at 0.050000 m/pix
+[controller_server-5] [INFO] [1795405729.212068653] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405730.212346346] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405731.212681960] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405732.312323516] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405733.312253198] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405734.312037960] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405735.412269461] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405736.412262533] [controller_server]: Passing new path to controller.
+[bt_navigator-8] [WARN] [1795405736.616786025] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[controller_server-5] [INFO] [1795405737.414640200] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405738.412141551] [controller_server]: Passing new path to controller.
+[bt_navigator-8] [WARN] [1795405739.422495696] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[controller_server-5] [INFO] [1795405739.512313229] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405740.512415890] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405741.512384133] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405742.612151139] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405743.612298495] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405744.612737691] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405745.612840442] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405746.712779292] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405747.712014113] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405748.712092072] [controller_server]: Passing new path to controller.
+[bt_navigator-8] [WARN] [1795405749.697690758] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[controller_server-5] [INFO] [1795405749.712699904] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405750.812021369] [controller_server]: Passing new path to controller.
+[bt_navigator-8] [WARN] [1795405751.747284067] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[controller_server-5] [INFO] [1795405751.812526295] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405752.812891014] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405753.812709546] [controller_server]: Passing new path to controller.
+[bt_navigator-8] [WARN] [1795405754.827904941] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[controller_server-5] [INFO] [1795405754.912975919] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405755.912167273] [controller_server]: Passing new path to controller.
+[planner_server-6] [INFO] [1795405756.783310049] [global_costmap.global_costmap]: StaticLayer: Resizing costmap to 121 X 101 at 0.050000 m/pix
+[controller_server-5] [INFO] [1795405756.912865321] [controller_server]: Passing new path to controller.
+[bt_navigator-8] [WARN] [1795405757.932660111] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[controller_server-5] [INFO] [1795405758.012093609] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405759.012259371] [controller_server]: Passing new path to controller.
+[bt_navigator-8] [WARN] [1795405759.999210408] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[controller_server-5] [INFO] [1795405760.112340131] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405761.112511588] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405762.112726166] [controller_server]: Passing new path to controller.
+[bt_navigator-8] [WARN] [1795405763.099702952] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[controller_server-5] [INFO] [1795405763.112063202] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405764.211957385] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405765.212370694] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405766.212580373] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405767.312726386] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405768.312849117] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405769.312335835] [controller_server]: Passing new path to controller.
+[bt_navigator-8] [WARN] [1795405769.555682528] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[bt_navigator-8] [WARN] [1795405770.307044563] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[controller_server-5] [INFO] [1795405770.312075328] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405771.412300512] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405772.412148970] [controller_server]: Passing new path to controller.
+[bt_navigator-8] [WARN] [1795405773.384935477] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[controller_server-5] [INFO] [1795405773.412791067] [controller_server]: Passing new path to controller.
+[bt_navigator-8] [WARN] [1795405774.425514392] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[controller_server-5] [INFO] [1795405774.513318456] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405775.512228500] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405776.512224728] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405777.512143237] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405778.612229248] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405779.612575994] [controller_server]: Passing new path to controller.
+[bt_navigator-8] [WARN] [1795405780.580567821] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[controller_server-5] [INFO] [1795405780.612042300] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405781.713580335] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405782.712267481] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405783.712747314] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405784.712284240] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405785.812599204] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405786.812015702] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405787.812144821] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405788.812244944] [controller_server]: Passing new path to controller.
+[bt_navigator-8] [WARN] [1795405789.828084338] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[controller_server-5] [INFO] [1795405789.912134715] [controller_server]: Passing new path to controller.
+[bt_navigator-8] [WARN] [1795405790.862583916] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[controller_server-5] [INFO] [1795405790.912100061] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405791.912361233] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405793.012123864] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405794.012101637] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405795.011958820] [controller_server]: Passing new path to controller.
+[bt_navigator-8] [WARN] [1795405796.020879362] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[controller_server-5] [INFO] [1795405796.112339782] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405797.111991435] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405798.112037344] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405799.112224691] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405800.112282347] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405801.213897422] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405802.212116028] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405803.212093942] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405804.212188122] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405805.212663159] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405806.312587318] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405807.312313719] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405808.312681985] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405809.311986458] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405810.411971036] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405811.412515787] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405812.413228753] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405813.412296331] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405814.512327196] [controller_server]: Passing new path to controller.
+[controller_server-5] [INFO] [1795405815.012363729] [controller_server]: Reached the goal!
+[bt_navigator-8] [INFO] [1795405815.051942972] [bt_navigator]: Goal succeeded
+[WARNING] [launch]: user interrupted with ctrl-c (SIGINT)
+[INFO] [lifecycle_manager-10]: sending signal 'SIGINT' to process[lifecycle_manager-10]
+[INFO] [velocity_smoother-9]: sending signal 'SIGINT' to process[velocity_smoother-9]
+[INFO] [bt_navigator-8]: sending signal 'SIGINT' to process[bt_navigator-8]
+[INFO] [behavior_server-7]: sending signal 'SIGINT' to process[behavior_server-7]
+[INFO] [planner_server-6]: sending signal 'SIGINT' to process[planner_server-6]
+[INFO] [controller_server-5]: sending signal 'SIGINT' to process[controller_server-5]
+[INFO] [async_slam_toolbox_node-4]: sending signal 'SIGINT' to process[async_slam_toolbox_node-4]
+[INFO] [robot_state_publisher-2]: sending signal 'SIGINT' to process[robot_state_publisher-2]
+[INFO] [gzserver-1]: sending signal 'SIGINT' to process[gzserver-1]
+[lifecycle_manager-10] [INFO] [1795405938.979475671] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[lifecycle_manager-10] [INFO] [1795405938.979714465] [lifecycle_manager_navigation]: Running Nav2 LifecycleManager rcl preshutdown (lifecycle_manager_navigation)
+[lifecycle_manager-10] [INFO] [1795405938.980341467] [lifecycle_manager_navigation]: [34m[1mTerminating bond timer...[0m[0m
+[velocity_smoother-9] [INFO] [1795405938.989707746] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[velocity_smoother-9] [INFO] [1795405938.989852741] [velocity_smoother]: Running Nav2 LifecycleNode rcl preshutdown (velocity_smoother)
+[velocity_smoother-9] [INFO] [1795405938.989933725] [velocity_smoother]: Deactivating
+[velocity_smoother-9] [INFO] [1795405938.989957871] [velocity_smoother]: Destroying bond (velocity_smoother) to lifecycle manager.
+[bt_navigator-8] [INFO] [1795405938.992482346] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[bt_navigator-8] [INFO] [1795405938.992757819] [bt_navigator]: Running Nav2 LifecycleNode rcl preshutdown (bt_navigator)
+[bt_navigator-8] [INFO] [1795405938.993361277] [bt_navigator]: Deactivating
+[bt_navigator-8] [INFO] [1795405938.993505861] [bt_navigator]: Destroying bond (bt_navigator) to lifecycle manager.
+[behavior_server-7] [INFO] [1795405938.994458438] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[behavior_server-7] [INFO] [1795405938.994537658] [behavior_server]: Running Nav2 LifecycleNode rcl preshutdown (behavior_server)
+[behavior_server-7] [INFO] [1795405938.994600858] [behavior_server]: Deactivating
+[behavior_server-7] [INFO] [1795405938.994790058] [behavior_server]: Destroying bond (behavior_server) to lifecycle manager.
+[planner_server-6] [INFO] [1795405938.997553722] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[planner_server-6] [INFO] [1795405938.997637722] [planner_server]: Running Nav2 LifecycleNode rcl preshutdown (planner_server)
+[planner_server-6] [INFO] [1795405938.997696824] [planner_server]: Deactivating
+[planner_server-6] [INFO] [1795405938.997721832] [global_costmap.global_costmap]: Deactivating
+[velocity_smoother-9] [INFO] [1795405939.000540721] [velocity_smoother]: Cleaning up
+[velocity_smoother-9] [INFO] [1795405939.000665188] [velocity_smoother]: Destroying bond (velocity_smoother) to lifecycle manager.
+[controller_server-5] [INFO] [1795405939.005322327] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[controller_server-5] [INFO] [1795405939.005496759] [controller_server]: Running Nav2 LifecycleNode rcl preshutdown (controller_server)
+[controller_server-5] [INFO] [1795405939.006432277] [controller_server]: Deactivating
+[controller_server-5] [INFO] [1795405939.006482543] [controller_server]: Deactivating controller: FollowPath of type nav2_rotation_shim_controller::RotationShimController
+[controller_server-5] [INFO] [1795405939.006552977] [local_costmap.local_costmap]: Deactivating
+[behavior_server-7] [INFO] [1795405939.006348832] [behavior_server]: Cleaning up
+[async_slam_toolbox_node-4] [INFO] [1795405939.012482996] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[bt_navigator-8] [INFO] [1795405939.013557383] [bt_navigator]: Cleaning up
+[robot_state_publisher-2] [INFO] [1795405939.019326536] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[velocity_smoother-9] [INFO] [1795405939.079009857] [velocity_smoother]: Destroying
+[behavior_server-7] [INFO] [1795405939.152255953] [behavior_server]: Destroying bond (behavior_server) to lifecycle manager.
+[behavior_server-7] [INFO] [1795405939.174762292] [behavior_server]: Destroying
+[lifecycle_manager-10] [INFO] [1795405939.193416005] [lifecycle_manager_navigation]: Destroying lifecycle_manager_navigation
+[controller_server-5] [INFO] [1795405939.232569841] [controller_server]: Destroying bond (controller_server) to lifecycle manager.
+[controller_server-5] [INFO] [1795405939.242790703] [controller_server]: Cleaning up
+[controller_server-5] [INFO] [1795405939.242826862] [controller_server]: Cleaning up controller: FollowPath of type nav2_rotation_shim_controller::RotationShimController
+[controller_server-5] [INFO] [1795405939.242987267] [local_costmap.local_costmap]: Cleaning up
+[INFO] [async_slam_toolbox_node-4]: process has finished cleanly [pid 17498]
+[INFO] [robot_state_publisher-2]: process has finished cleanly [pid 17494]
+[controller_server-5] [INFO] [1795405939.272461689] [controller_server]: Destroying bond (controller_server) to lifecycle manager.
+[bt_navigator-8] [INFO] [1795405939.280064453] [bt_navigator]: Completed Cleaning up
+[bt_navigator-8] [INFO] [1795405939.280263281] [bt_navigator]: Destroying bond (bt_navigator) to lifecycle manager.
+[controller_server-5] [INFO] [1795405939.285084999] [local_costmap.local_costmap]: Destroying
+[INFO] [velocity_smoother-9]: process has finished cleanly [pid 17541]
+[bt_navigator-8] [INFO] [1795405939.302766916] [bt_navigator]: Destroying
+[controller_server-5] [INFO] [1795405939.310616780] [controller_server]: Destroying
+[INFO] [behavior_server-7]: process has finished cleanly [pid 17514]
+[INFO] [lifecycle_manager-10]: process has finished cleanly [pid 17549]
+[INFO] [controller_server-5]: process has finished cleanly [pid 17505]
+[INFO] [bt_navigator-8]: process has finished cleanly [pid 17534]
+[INFO] [gzserver-1]: process has finished cleanly [pid 17492]
+[INFO] [launch]: process[gzserver-1] was required: shutting down launched system
+[planner_server-6] [INFO] [1795405939.785311692] [planner_server]: Deactivating plugin GridBased of type NavfnPlanner
+[planner_server-6] [INFO] [1795405939.785491614] [planner_server]: Destroying bond (planner_server) to lifecycle manager.
+[planner_server-6] [INFO] [1795405939.797896348] [planner_server]: Cleaning up
+[planner_server-6] [INFO] [1795405939.806700682] [global_costmap.global_costmap]: Cleaning up
+[planner_server-6] [INFO] [1795405939.809292690] [planner_server]: Cleaning up plugin GridBased of type NavfnPlanner
+[planner_server-6] [INFO] [1795405939.809434670] [planner_server]: Destroying plugin GridBased of type NavfnPlanner
+[planner_server-6] [INFO] [1795405939.815502431] [planner_server]: Destroying bond (planner_server) to lifecycle manager.
+[planner_server-6] [INFO] [1795405939.819341730] [global_costmap.global_costmap]: Destroying
+[planner_server-6] [INFO] [1795405939.827088814] [planner_server]: Destroying
+[INFO] [planner_server-6]: process has finished cleanly [pid 17511]

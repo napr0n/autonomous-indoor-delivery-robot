@@ -1,0 +1,40 @@
+{
+  "scenario": "dynamic",
+  "start": "Hallway",
+  "destination": "North Room",
+  "obstacles": [
+    {
+      "name": "obstacle_c",
+      "center": [
+        -0.35,
+        0.3
+      ],
+      "size": [
+        0.3,
+        0.3
+      ]
+    }
+  ],
+  "map": "/home/ronaldo/team13_ws/src/team13_simulation/deployment/src/team13_robot_bringup/maps/office_explored_20261123.yaml",
+  "map_file_sha256_before": "fc47beba99fae01930d82056ce78991b33370893db24dcd4433ec2dd0cf799bf",
+  "navigation_args": [],
+  "started": "2026-11-23T20:27:26-0500",
+  "result": "ERROR",
+  "limitation": "Simulation only (Gazebo Classic, simulated LiDAR and drivetrain).",
+  "localization_initial": {
+    "exit_code": 1,
+    "xy_m": 1.843186339106204e-05,
+    "yaw_rad": 2.1317206208362315e-05,
+    "scan_match": 1.0
+  },
+  "error": "RuntimeError: initial localization gate failed",
+  "cleanup": [
+    {
+      "process": "stack",
+      "signal": "SIGINT",
+      "returncode": 0
+    }
+  ],
+  "leftover_processes": [],
+  "finished": "2026-11-23T20:27:55-0500"
+}

@@ -1,0 +1,9 @@
+{
+  "output": "/home/ronaldo/team13_ws/sim2real_20261123/E1_removal",
+  "scenario": "removal",
+  "start": "Hallway",
+  "destination": "North Room",
+  "mission_timeout": 420.0,
+  "startup_timeout": 300.0,
+  "navigation_args": []
+}

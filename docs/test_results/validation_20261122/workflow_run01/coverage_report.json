@@ -1,0 +1,62 @@
+{
+  "map": {
+    "yaml": "/home/ronaldo/team13_ws/demo_auto_20261122_01/map/office_explored.yaml",
+    "image": "/home/ronaldo/team13_ws/demo_auto_20261122_01/map/office_explored.pgm",
+    "resolution_m": 0.05,
+    "origin": [
+      -3,
+      -2.5,
+      0
+    ],
+    "width": 120,
+    "height": 87,
+    "occupied": 591,
+    "free": 6937,
+    "unknown": 2912,
+    "observed_area_m2": 18.820000000000004,
+    "free_area_m2": 17.342500000000005,
+    "occupied_area_m2": 1.4775000000000003,
+    "unknown_area_m2": 7.280000000000001,
+    "sha256": "06ce71dd59bf9b29c34f35716d800731f328f0d2d7a804f96172249f1adc1869",
+    "limitation": "Map-cell statistics do not establish full office coverage."
+  },
+  "alignment_map_to_world": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "baseline_resolution_m": 0.05,
+  "baseline": "Spawn-connected robot centers, padded radius 0.14 m, conservative rasterized SDF boxes",
+  "reachable_area_m2": 16.637500000000003,
+  "reachable_class_area_m2": {
+    "free": 11.810000000000002,
+    "occupied": 0.0,
+    "unknown": 4.827500000000001
+  },
+  "reachable_observed_fraction": 0.7098422238918106,
+  "reachable_free_fraction": 0.7098422238918106,
+  "limitation": "Conditional on alignment; occupied-on-reachable cells indicate mismatch. Not total floor or visibility coverage.",
+  "alignment_fit": {
+    "occupied_cells": 591,
+    "identity": {
+      "mean_m": 0.011968083054128338,
+      "median_m": 0.02,
+      "within_one_map_cell": 1.0
+    },
+    "best_fit": {
+      "x": -0.01999999999999988,
+      "y": -0.01999999999999988,
+      "yaw": -1.3877787807814457e-17,
+      "mean_m": 0.004156630359551479,
+      "median_m": 0.0,
+      "within_one_map_cell": 1.0
+    },
+    "search": {
+      "translation_span_m": 0.15,
+      "translation_step_m": 0.01,
+      "yaw_span_rad": 0.05235987755982989,
+      "yaw_step_rad": 0.004363323129985824
+    },
+    "limitation": "Fit to SDF geometry; translation is quantized to the search step."
+  }
+}

@@ -1,0 +1,6 @@
+{"kind": "state", "wall_time": 1795483538.0858166, "mission_id": 1, "state": "SENDING", "destination": "Hallway", "detail": "Goal sent to Hallway"}
+{"kind": "state", "wall_time": 1795483538.2699594, "mission_id": 1, "state": "ACTIVE", "destination": "Hallway", "detail": "Nav2 accepted the goal to Hallway"}
+{"kind": "state", "wall_time": 1795483552.332541, "mission_id": 1, "state": "SUCCEEDED", "destination": "Hallway", "detail": "Arrived at Hallway"}
+{"kind": "state", "wall_time": 1795483553.6894884, "mission_id": 2, "state": "SENDING", "destination": "North Room", "detail": "Goal sent to North Room"}
+{"kind": "state", "wall_time": 1795483553.7004793, "mission_id": 2, "state": "ACTIVE", "destination": "North Room", "detail": "Nav2 accepted the goal to North Room"}
+{"kind": "state", "wall_time": 1795483635.3646536, "mission_id": 2, "state": "SUCCEEDED", "destination": "North Room", "detail": "Arrived at North Room"}

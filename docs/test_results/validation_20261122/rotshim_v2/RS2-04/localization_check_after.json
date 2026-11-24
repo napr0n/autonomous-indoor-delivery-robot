@@ -1,0 +1,82 @@
+{
+  "map": "/home/ronaldo/team13_ws/demo_run_20261115_223955/map/office_explored.yaml",
+  "alignment_map_to_world": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "checks": {
+    "no_slam_node": true,
+    "single_map_server_publisher": true,
+    "tf_single_parent_per_frame": true,
+    "tf_chain_present": true,
+    "pose_available": true,
+    "amcl_matches_simulator_truth": true,
+    "scan_matches_map": true
+  },
+  "last_tf_error": "Lookup would require extrapolation into the past.  Requested time 141.405000 but the earliest data is at time 141.411000, when looking up transform from frame [base_link] to frame [map]",
+  "graph": {
+    "slam_nodes": [],
+    "map_publishers": [
+      "map_server"
+    ]
+  },
+  "tf": {
+    "edges": {
+      "odom": [
+        "map"
+      ],
+      "yh_Link": [
+        "base_link"
+      ],
+      "yq_Link": [
+        "base_link"
+      ],
+      "zh_Link": [
+        "base_link"
+      ],
+      "zq_Link": [
+        "base_link"
+      ],
+      "imu_Link": [
+        "base_link"
+      ],
+      "jq1_Link": [
+        "base_link"
+      ],
+      "jq2_Link": [
+        "jq1_Link"
+      ],
+      "radar_Link": [
+        "base_link"
+      ],
+      "base_link": [
+        "odom"
+      ]
+    },
+    "children_with_multiple_parents": {}
+  },
+  "amcl_map_pose": {
+    "x": 0.09320610645188662,
+    "y": 0.020256172957266026,
+    "yaw": 0.04120542449576339
+  },
+  "simulator_truth_world_pose": {
+    "x": 0.02195376784626483,
+    "y": 0.026967536009826452,
+    "yaw": 0.025690265582046675
+  },
+  "truth_minus_tf_stamp_s": 0.026000000000000002,
+  "localization_error_vs_simulator_truth": {
+    "xy_m": 0.07156771723894409,
+    "yaw_rad": 0.015515158913716718
+  },
+  "scan_alignment": {
+    "finite_beams": 360,
+    "beams_inside_map": 330,
+    "matched_fraction": 0.9166666666666666,
+    "median_distance_to_occupied_m": 0.0,
+    "tolerance_m": 0.1
+  },
+  "passed": true
+}

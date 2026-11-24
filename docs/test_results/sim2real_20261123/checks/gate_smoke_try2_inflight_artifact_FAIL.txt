@@ -1,0 +1,60 @@
+PASS  blocked by default: every output zero 39 messages
+PASS  authorization refused when allow_motion false refused: allow_motion is false (commissioning not complete)
+PASS  status reports not permitted allow_motion is false (commissioning not complete)
+PASS  authorization accepted with fresh inputs authorized: Nav2 commands forwarded within limits
+PASS  commands forwarded and clamped to 0.10 m/s, 0.40 rad/s 37 forwarded
+FAIL  reverse blocked 
+PASS  heartbeat loss -> zero within 1.5 s and fault latched first zero after 0.97 s; fault=stale heartbeat
+PASS  stays stopped after inputs return (re-authorization required) latched fault: stale heartbeat; re-authorize
+PASS  LiDAR/odometry loss -> zero, fault latched stale scan, odom
+{
+ "results": [
+  {
+   "check": "blocked by default: every output zero",
+   "ok": true,
+   "detail": "39 messages"
+  },
+  {
+   "check": "authorization refused when allow_motion false",
+   "ok": true,
+   "detail": "refused: allow_motion is false (commissioning not complete)"
+  },
+  {
+   "check": "status reports not permitted",
+   "ok": true,
+   "detail": "allow_motion is false (commissioning not complete)"
+  },
+  {
+   "check": "authorization accepted with fresh inputs",
+   "ok": true,
+   "detail": "authorized: Nav2 commands forwarded within limits"
+  },
+  {
+   "check": "commands forwarded and clamped to 0.10 m/s, 0.40 rad/s",
+   "ok": true,
+   "detail": "37 forwarded"
+  },
+  {
+   "check": "reverse blocked",
+   "ok": false,
+   "detail": ""
+  },
+  {
+   "check": "heartbeat loss -> zero within 1.5 s and fault latched",
+   "ok": true,
+   "detail": "first zero after 0.97 s; fault=stale heartbeat"
+  },
+  {
+   "check": "stays stopped after inputs return (re-authorization required)",
+   "ok": true,
+   "detail": "latched fault: stale heartbeat; re-authorize"
+  },
+  {
+   "check": "LiDAR/odometry loss -> zero, fault latched",
+   "ok": true,
+   "detail": "stale scan, odom"
+  }
+ ],
+ "overall": "FAIL",
+ "note": "Synthetic inputs on an isolated ROS domain; not a hardware test."
+}

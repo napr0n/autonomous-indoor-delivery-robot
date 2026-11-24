@@ -1,0 +1,84 @@
+{
+  "map": "/home/ronaldo/team13_ws/src/team13_simulation/deployment/src/team13_robot_bringup/maps/office_explored_20261123.yaml",
+  "alignment_map_to_world": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "checks": {
+    "no_slam_node": true,
+    "single_map_server_publisher": true,
+    "tf_single_parent_per_frame": true,
+    "tf_chain_present": true,
+    "pose_available": true,
+    "amcl_matches_simulator_truth": true,
+    "scan_matches_map": true
+  },
+  "graph": {
+    "slam_nodes": [],
+    "map_publishers": [
+      "map_server"
+    ]
+  },
+  "tf": {
+    "edges": {
+      "imu_Link": [
+        "base_link"
+      ],
+      "jq1_Link": [
+        "base_link"
+      ],
+      "jq2_Link": [
+        "jq1_Link"
+      ],
+      "radar_Link": [
+        "base_link"
+      ],
+      "yh_Link": [
+        "base_link"
+      ],
+      "yq_Link": [
+        "base_link"
+      ],
+      "zh_Link": [
+        "base_link"
+      ],
+      "zq_Link": [
+        "base_link"
+      ],
+      "odom": [
+        "map"
+      ],
+      "base_link": [
+        "odom"
+      ]
+    },
+    "children_with_multiple_parents": {}
+  },
+  "amcl_map_pose": {
+    "x": 0.0007048978626770133,
+    "y": 0.0001670745273136089,
+    "yaw": -0.0024373211916997465
+  },
+  "simulator_truth_world_pose": {
+    "x": 0.0006948528192269612,
+    "y": 0.0001627109772006296,
+    "yaw": -0.0024747145503502266
+  },
+  "truth_minus_tf_stamp_s": 0.095,
+  "localization_error_vs_simulator_truth": {
+    "xy_m": 1.0951870502426367e-05,
+    "yaw_rad": 3.739335865048012e-05
+  },
+  "scan_alignment": {
+    "finite_beams": 360,
+    "beams_inside_map": 359,
+    "beams_into_unobserved_space": 1,
+    "matched_fraction_of_all_beams": 0.9972222222222222,
+    "matched_fraction": 1.0,
+    "median_distance_to_occupied_m": 0.0,
+    "tolerance_m": 0.1,
+    "definition": "matched_fraction excludes beams ending outside the map or in unknown cells; at least 30 judged beams are required"
+  },
+  "passed": true
+}

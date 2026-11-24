@@ -1,0 +1,38 @@
+{
+  "started": "2026-11-22T22:25:29-0500",
+  "stages": [
+    {
+      "stage": "mapping_stack_active",
+      "status": "ok",
+      "wall_s": 6.0
+    },
+    {
+      "stage": "exploration",
+      "status": "ok",
+      "wall_s": 671.3,
+      "exit_code": 0,
+      "navigation_succeeded": 13,
+      "navigation_failed": 1,
+      "navigation_canceled": 0,
+      "stop_reason": "robot_not_in_cleared_free_cell_no_reachable_targets_under_current_constraints_not_full_coverage"
+    },
+    {
+      "stage": "map_saved",
+      "status": "ok",
+      "wall_s": 0.9,
+      "map": "/home/ronaldo/team13_ws/demo_auto_20261122_02/map/office_explored.yaml"
+    }
+  ],
+  "cleanup": [
+    {
+      "process": "mapping.log",
+      "signal": "SIGINT",
+      "returncode": 0
+    }
+  ],
+  "result": "FAILED",
+  "limitation": "Workflow completion is not full-office coverage.",
+  "error": "RuntimeError: Saved map does not fit the world at identity; initial pose cannot be assumed (see coverage_report.json)",
+  "leftover_processes_after_cleanup": [],
+  "finished": "2026-11-22T22:36:50-0500"
+}

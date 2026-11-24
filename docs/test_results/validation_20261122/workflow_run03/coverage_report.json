@@ -1,0 +1,26 @@
+{
+  "alignment_fit": {
+    "occupied_cells": 1012,
+    "identity": {
+      "mean_m": 0.005816767334481151,
+      "median_m": 0.01,
+      "within_one_map_cell": 0.9851778656126482
+    },
+    "best_fit": {
+      "x": -0.00999999999999987,
+      "y": 0.010000000000000148,
+      "yaw": -1.3877787807814457e-17,
+      "mean_m": 0.005642994741223966,
+      "median_m": 0.0,
+      "within_one_map_cell": 1.0
+    },
+    "search": {
+      "translation_span_m": 0.15,
+      "translation_step_m": 0.01,
+      "yaw_span_rad": 0.05235987755982989,
+      "yaw_step_rad": 0.004363323129985824
+    },
+    "limitation": "Fit to SDF geometry; translation is quantized to the search step."
+  },
+  "error": "Identity alignment not supported; pass --alignment explicitly after inspection"
+}

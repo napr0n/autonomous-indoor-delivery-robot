@@ -1,0 +1,36 @@
+{
+  "results": [
+    {
+      "check": "lifecycle: localization and navigation active",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "check": "/navigate_to_pose available",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "check": "motion gate blocks by default",
+      "ok": true,
+      "detail": "allow_motion is false (commissioning not complete)"
+    },
+    {
+      "check": "gate-requiring mission refused locally",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "check": "Nav2 commanded motion for the goal",
+      "ok": true,
+      "detail": "108 non-zero commands"
+    },
+    {
+      "check": "/cmd_vel carried only zeros (gate not authorized)",
+      "ok": true,
+      "detail": "214 messages on /cmd_vel, 0 non-zero"
+    }
+  ],
+  "overall": "PASS",
+  "note": "Synthetic sensors and TF on an isolated ROS domain; software wiring only, not a hardware test."
+}

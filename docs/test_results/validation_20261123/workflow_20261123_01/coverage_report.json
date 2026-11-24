@@ -1,0 +1,69 @@
+{
+  "map": {
+    "yaml": "/home/ronaldo/team13_ws/demo_auto_20261123_01/map/office_explored.yaml",
+    "image": "/home/ronaldo/team13_ws/demo_auto_20261123_01/map/office_explored.pgm",
+    "resolution_m": 0.05,
+    "origin": [
+      -3.02,
+      -2.5,
+      0
+    ],
+    "width": 121,
+    "height": 100,
+    "occupied": 929,
+    "free": 9993,
+    "unknown": 1178,
+    "observed_area_m2": 27.305000000000007,
+    "free_area_m2": 24.982500000000005,
+    "occupied_area_m2": 2.3225000000000002,
+    "unknown_area_m2": 2.9450000000000007,
+    "sha256": "fc47beba99fae01930d82056ce78991b33370893db24dcd4433ec2dd0cf799bf",
+    "limitation": "Map-cell statistics do not establish full office coverage."
+  },
+  "alignment_map_to_world": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "baseline_resolution_m": 0.05,
+  "baseline": "Spawn-connected robot centers, padded radius 0.14 m, conservative rasterized SDF boxes",
+  "reachable_area_m2": 16.637500000000003,
+  "reachable_class_area_m2": {
+    "free": 16.630000000000003,
+    "occupied": 0.0,
+    "unknown": 0.0075000000000000015
+  },
+  "reachable_observed_fraction": 0.999549211119459,
+  "reachable_free_fraction": 0.999549211119459,
+  "limitation": "Conditional on alignment; occupied-on-reachable cells indicate mismatch. Not total floor or visibility coverage.",
+  "alignment_fit": {
+    "occupied_cells": 929,
+    "identity_supported": true,
+    "identity_criteria": {
+      "best_fit_offset_max_m": 0.05,
+      "best_fit_yaw_max_rad": 0.017453292519943295,
+      "identity_mean_max_m": 0.025,
+      "identity_within_one_cell_min": 0.95
+    },
+    "identity": {
+      "mean_m": 0.012341932235679583,
+      "median_m": 0.01,
+      "within_one_map_cell": 0.9989235737351991
+    },
+    "best_fit": {
+      "x": 1.3877787807814457e-16,
+      "y": -0.01999999999999988,
+      "yaw": -1.3877787807814457e-17,
+      "mean_m": 0.007278472414698151,
+      "median_m": 0.0,
+      "within_one_map_cell": 0.9989235737351991
+    },
+    "search": {
+      "translation_span_m": 0.15,
+      "translation_step_m": 0.01,
+      "yaw_span_rad": 0.05235987755982989,
+      "yaw_step_rad": 0.004363323129985824
+    },
+    "limitation": "Fit to SDF geometry; translation is quantized to the search step."
+  }
+}

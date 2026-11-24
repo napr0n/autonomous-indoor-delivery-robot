@@ -1,0 +1,6 @@
+{"kind": "state", "wall_time": 1795483256.166101, "mission_id": 1, "state": "SENDING", "destination": "Hallway", "detail": "Goal sent to Hallway"}
+{"kind": "state", "wall_time": 1795483256.1683748, "mission_id": 1, "state": "ACTIVE", "destination": "Hallway", "detail": "Nav2 accepted the goal to Hallway"}
+{"kind": "state", "wall_time": 1795483270.0136538, "mission_id": 1, "state": "SUCCEEDED", "destination": "Hallway", "detail": "Arrived at Hallway"}
+{"kind": "state", "wall_time": 1795483271.067163, "mission_id": 2, "state": "SENDING", "destination": "North Room", "detail": "Goal sent to North Room"}
+{"kind": "state", "wall_time": 1795483271.069643, "mission_id": 2, "state": "ACTIVE", "destination": "North Room", "detail": "Nav2 accepted the goal to North Room"}
+{"kind": "state", "wall_time": 1795483309.8389776, "mission_id": 2, "state": "FAILED", "destination": "North Room", "detail": "Nav2 aborted the mission: no feasible path or recoveries exhausted."}

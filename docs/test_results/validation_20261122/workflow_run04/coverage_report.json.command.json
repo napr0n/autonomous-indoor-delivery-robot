@@ -1,0 +1,1 @@
+["/usr/bin/python3", "/home/ronaldo/team13_ws/src/team13_simulation/scripts/evaluate_coverage.py", "--world", "/home/ronaldo/team13_ws/src/team13_simulation/worlds/office.world", "--map", "/home/ronaldo/team13_ws/demo_auto_20261122_04/map/office_explored.yaml", "--fit-alignment"]

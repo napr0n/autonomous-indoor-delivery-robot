@@ -1,0 +1,7 @@
+# Exploration-only additions; all Yahboom motion/footprint settings are inherited
+# unchanged from nav2_office.yaml. SLAM publishes full /map replacements as it grows.
+global_costmap:
+  global_costmap:
+    ros__parameters:
+      static_layer:
+        subscribe_to_updates: true

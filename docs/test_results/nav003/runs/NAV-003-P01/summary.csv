@@ -1,0 +1,2 @@
+trial,mode,goal_x_m,goal_y_m,goal_yaw_rad,initial_x_m,initial_y_m,initial_yaw_rad,plan_status,planning_time_s,planned_length_m,plan_endpoint_error_m,navigation_status,start_sim_s,end_sim_s,elapsed_sim_s,elapsed_wall_s,final_x_m,final_y_m,final_yaw_rad,final_tf_stamp_sim_s,xy_error_m,yaw_error_rad,recovery_count_max_observed,feedback_messages,notes
+NAV-003-P01,planning_only,1.75,0.0,1.5707963267948966,0.2893456971497489,-0.014796266673947664,-0.10226121490105039,4,0.0,1.4499999508261818,0.0,,,,,,,,,,,,,0,

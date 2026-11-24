@@ -1,0 +1,53 @@
+1794798912.4583015 [INFO] [launch]: All log files can be found below /home/ronaldo/.ros/log/2026-11-15-22-15-12-456187-ronaldo-VirtualBox-6887
+1794798912.4584880 [INFO] [launch]: Default logging verbosity is set to INFO
+1794798913.0962274 [INFO] [gzserver-1]: process started with pid [6906]
+1794798913.0968056 [INFO] [robot_state_publisher-2]: process started with pid [6908]
+1794798913.0969205 [INFO] [spawn_entity.py-3]: process started with pid [6910]
+1794798913.0969930 [INFO] [map_server-4]: process started with pid [6912]
+1794798913.0970516 [INFO] [amcl-5]: process started with pid [6914]
+1794798913.0971060 [INFO] [lifecycle_manager-6]: process started with pid [6919]
+1794798913.0971553 [INFO] [controller_server-7]: process started with pid [6923]
+1794798913.0972044 [INFO] [planner_server-8]: process started with pid [6927]
+1794798913.0972536 [INFO] [behavior_server-9]: process started with pid [6942]
+1794798913.0973020 [INFO] [bt_navigator-10]: process started with pid [6945]
+1794798913.0973492 [INFO] [velocity_smoother-11]: process started with pid [6947]
+1794798913.0973940 [INFO] [lifecycle_manager-12]: process started with pid [6950]
+1794798915.2376277 [ERROR] [amcl-5]: process has died [pid 6914, exit code -6, cmd '/opt/ros/humble/lib/nav2_amcl/amcl --ros-args --log-level info --ros-args -r __node:=amcl --params-file /tmp/launch_params_2odr53pv -r /tf:=tf -r /tf_static:=tf_static'].
+1794798919.5811348 [gzserver-1] [INFO] [1794798919.579416955] [yahboom_drive]: Wheel pair 1 separation set to [0.135000m]
+1794798919.5822873 [gzserver-1] [INFO] [1794798919.579811352] [yahboom_drive]: Wheel pair 2 separation set to [0.135000m]
+1794798919.5823817 [gzserver-1] [INFO] [1794798919.579826709] [yahboom_drive]: Wheel pair 1 diameter set to [0.048000m]
+1794798919.5824351 [gzserver-1] [INFO] [1794798919.579834187] [yahboom_drive]: Wheel pair 2 diameter set to [0.048000m]
+1794798919.5831780 [gzserver-1] [INFO] [1794798919.581509270] [yahboom_drive]: Subscribed to [/cmd_vel]
+1794798919.5862052 [gzserver-1] [INFO] [1794798919.585563909] [yahboom_drive]: Advertise odometry on [/odom]
+1794798919.5905371 [gzserver-1] [INFO] [1794798919.589809766] [yahboom_drive]: Publishing odom transforms between [odom] and [base_link]
+1794798919.6099920 [gzserver-1] [INFO] [1794798919.607906040] [yahboom_joint_states]: Going to publish joint [zq_Joint]
+1794798919.6104386 [gzserver-1] [INFO] [1794798919.607963889] [yahboom_joint_states]: Going to publish joint [yq_Joint]
+1794798919.6105440 [gzserver-1] [INFO] [1794798919.607971176] [yahboom_joint_states]: Going to publish joint [zh_Joint]
+1794798919.6106226 [gzserver-1] [INFO] [1794798919.607976489] [yahboom_joint_states]: Going to publish joint [yh_Joint]
+1794798919.6429133 [INFO] [spawn_entity.py-3]: process has finished cleanly [pid 6910]
+1794799010.2996774 [WARNING] [launch]: user interrupted with ctrl-c (SIGINT)
+1794799010.3368790 [INFO] [lifecycle_manager-12]: sending signal 'SIGINT' to process[lifecycle_manager-12]
+1794799010.3403482 [INFO] [velocity_smoother-11]: sending signal 'SIGINT' to process[velocity_smoother-11]
+1794799010.3429146 [INFO] [bt_navigator-10]: sending signal 'SIGINT' to process[bt_navigator-10]
+1794799010.3483529 [INFO] [behavior_server-9]: sending signal 'SIGINT' to process[behavior_server-9]
+1794799010.3508573 [INFO] [planner_server-8]: sending signal 'SIGINT' to process[planner_server-8]
+1794799010.3520169 [ERROR] [velocity_smoother-11]: process has died [pid 6947, exit code -2, cmd '/opt/ros/humble/lib/nav2_velocity_smoother/velocity_smoother --ros-args -r __node:=velocity_smoother --params-file /tmp/launch_params_hzsig1fi -r cmd_vel:=/cmd_vel_nav -r cmd_vel_smoothed:=/cmd_vel'].
+1794799010.3530204 [INFO] [controller_server-7]: sending signal 'SIGINT' to process[controller_server-7]
+1794799010.3544266 [INFO] [lifecycle_manager-6]: sending signal 'SIGINT' to process[lifecycle_manager-6]
+1794799010.3560376 [INFO] [map_server-4]: sending signal 'SIGINT' to process[map_server-4]
+1794799010.3638256 [INFO] [robot_state_publisher-2]: sending signal 'SIGINT' to process[robot_state_publisher-2]
+1794799010.3679414 [INFO] [gzserver-1]: sending signal 'SIGINT' to process[gzserver-1]
+1794799010.3705235 [ERROR] [map_server-4]: process has died [pid 6912, exit code -2, cmd '/opt/ros/humble/lib/nav2_map_server/map_server --ros-args --log-level info --ros-args -r __node:=map_server --params-file /tmp/launch_params_2odr53pv -r /tf:=tf -r /tf_static:=tf_static'].
+1794799010.4949157 [INFO] [robot_state_publisher-2]: process has finished cleanly [pid 6908]
+1794799010.5280924 [INFO] [behavior_server-9]: process has finished cleanly [pid 6942]
+1794799010.5530953 [INFO] [bt_navigator-10]: process has finished cleanly [pid 6945]
+1794799010.6425114 [INFO] [gzserver-1]: process has finished cleanly [pid 6906]
+1794799010.6436496 [INFO] [launch]: process[gzserver-1] was required: shutting down launched system
+1794799010.7519825 [INFO] [controller_server-7]: process has finished cleanly [pid 6923]
+1794799012.4441738 [INFO] [lifecycle_manager-12]: process has finished cleanly [pid 6950]
+1794799012.8096783 [ERROR] [planner_server-8]: process has died [pid 6927, exit code -6, cmd '/opt/ros/humble/lib/nav2_planner/planner_server --ros-args -r __node:=planner_server --params-file /tmp/launch_params_hzsig1fi'].
+1794799015.3241272 [ERROR] [lifecycle_manager-6]: process[lifecycle_manager-6] failed to terminate '5' seconds after receiving 'SIGINT', escalating to 'SIGTERM'
+1794799015.3259676 [INFO] [lifecycle_manager-6]: sending signal 'SIGTERM' to process[lifecycle_manager-6]
+1794799020.3278129 [ERROR] [lifecycle_manager-6]: process[lifecycle_manager-6] failed to terminate '10.0' seconds after receiving 'SIGTERM', escalating to 'SIGKILL'
+1794799020.3303366 [INFO] [lifecycle_manager-6]: sending signal 'SIGKILL' to process[lifecycle_manager-6]
+1794799020.3381071 [ERROR] [lifecycle_manager-6]: process has died [pid 6919, exit code -9, cmd '/opt/ros/humble/lib/nav2_lifecycle_manager/lifecycle_manager --ros-args --log-level info --ros-args -r __node:=lifecycle_manager_localization --params-file /tmp/launch_params_d1hj_gs3 --params-file /tmp/launch_params_9tpdi7as --params-file /tmp/launch_params_7p6_saiz'].

@@ -1,0 +1,37 @@
+[INFO] [1794797785.666092951] [behavior_server]: 
+	behavior_server lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1794797786.225241577] [behavior_server]: Configuring
+[INFO] [1794797786.259183788] [behavior_server]: Creating behavior plugin spin of type nav2_behaviors/Spin
+[INFO] [1794797786.267732821] [behavior_server]: Configuring spin
+[INFO] [1794797786.301346784] [behavior_server]: Creating behavior plugin backup of type nav2_behaviors/BackUp
+[INFO] [1794797786.320777683] [behavior_server]: Configuring backup
+[INFO] [1794797786.324888095] [behavior_server]: Creating behavior plugin wait of type nav2_behaviors/Wait
+[INFO] [1794797786.339222302] [behavior_server]: Configuring wait
+[INFO] [1794797791.545564247] [behavior_server]: Activating
+[INFO] [1794797791.545593487] [behavior_server]: Activating spin
+[INFO] [1794797791.545606419] [behavior_server]: Activating backup
+[INFO] [1794797791.545615029] [behavior_server]: Activating wait
+[INFO] [1794797791.545628953] [behavior_server]: Creating bond (behavior_server) to lifecycle manager.
+[INFO] [1794797948.195856299] [behavior_server]: Running spin
+[INFO] [1794797948.196173110] [behavior_server]: Turning 1.57 for spin behavior.
+[INFO] [1794797958.196993645] [behavior_server]: spin completed successfully
+[INFO] [1794798195.437059844] [behavior_server]: Running wait
+[INFO] [1794798200.438019491] [behavior_server]: wait completed successfully
+[INFO] [1794798241.550671862] [behavior_server]: Running backup
+[INFO] [1794798241.550790207] [behavior_server]: DriveOnHeading: no acceleration or deceleration limits set
+[WARN] [1794798244.351196352] [behavior_server]: Collision Ahead - Exiting DriveOnHeading
+[WARN] [1794798244.351239145] [behavior_server]: backup failed
+[WARN] [1794798244.351259103] [behavior_server]: [backup] [ActionServer] Aborting handle.
+[INFO] [1794798368.780774415] [behavior_server]: Running spin
+[INFO] [1794798368.781123348] [behavior_server]: Turning 1.57 for spin behavior.
+[INFO] [1794798378.181409790] [behavior_server]: spin completed successfully
+[INFO] [1794798522.438703615] [behavior_server]: Running wait
+[INFO] [1794798527.438996220] [behavior_server]: wait completed successfully
+[INFO] [1794798758.425292308] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[INFO] [1794798758.425366106] [behavior_server]: Running Nav2 LifecycleNode rcl preshutdown (behavior_server)
+[INFO] [1794798758.425452744] [behavior_server]: Deactivating
+[INFO] [1794798758.425535853] [behavior_server]: Destroying bond (behavior_server) to lifecycle manager.
+[INFO] [1794798758.437314874] [behavior_server]: Cleaning up
+[INFO] [1794798758.482681795] [behavior_server]: Destroying bond (behavior_server) to lifecycle manager.

@@ -1,0 +1,6 @@
+{"label": "pre_leg_start", "sim_s": 5.4, "wall": 1795483700.3018734, "destination": "Hallway", "robot_truth": [0.0006488434044913658, 0.0001564839303713736, -0.0023510129377094066]}
+{"label": "pre_leg_end", "sim_s": 18.8, "wall": 1795483713.8990715, "destination": "Hallway", "state": "SUCCEEDED", "detail": "Arrived at Hallway", "duration_wall_s": 13.36, "recoveries": 0, "final_truth": [0.6394561379564714, -0.039523434708128594, -0.11758695691314609]}
+{"label": "obstacle_spawned", "sim_s": 18.8, "wall": 1795483714.0020752, "name": "doorway_block", "center": [-1.0, 0.65], "size": [1.0, 0.1], "baseline_lethal_cells": {"global": 40, "local": 0}, "robot_truth": [0.6412755377538748, -0.03973754870719072, -0.11768395291754255], "robot_to_obstacle_m": 1.204}
+{"label": "test_leg_start", "sim_s": 21.0, "wall": 1795483716.2139103, "destination": "North Room", "robot_truth": [0.6431970789229032, -0.03995482896525502, -0.11763849638763349]}
+{"label": "test_leg_end", "sim_s": 31.900000000000002, "wall": 1795483727.290936, "destination": "North Room", "state": "FAILED", "detail": "Nav2 aborted the mission: no feasible path or recoveries exhausted.", "duration_wall_s": 10.82, "recoveries": 9, "final_truth": [0.6460024817278999, -0.0402177888048302, -0.11751920103382543]}
+{"label": "obstacle_deleted", "sim_s": 34.6, "wall": 1795483730.2780638, "name": "doorway_block"}

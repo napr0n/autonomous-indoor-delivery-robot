@@ -1,0 +1,1 @@
+["ros2", "run", "team13_simulation", "save_exploration_map.py", "--output", "/home/ronaldo/team13_ws/demo_auto_20261122_02/map"]

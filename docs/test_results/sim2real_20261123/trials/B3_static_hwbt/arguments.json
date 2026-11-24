@@ -1,0 +1,11 @@
+{
+  "output": "/home/ronaldo/team13_ws/sim2real_20261123/B3_static_hwbt",
+  "scenario": "static",
+  "start": "Hallway",
+  "destination": "North Room",
+  "mission_timeout": 420.0,
+  "startup_timeout": 300.0,
+  "navigation_args": [
+    "nav_to_pose_bt_xml:=/home/ronaldo/team13_ws/src/team13_simulation/deployment/src/team13_robot_bringup/behavior_trees/navigate_to_pose_hw_no_motion_recovery.xml"
+  ]
+}

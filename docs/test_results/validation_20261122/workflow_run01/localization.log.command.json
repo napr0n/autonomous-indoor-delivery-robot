@@ -1,0 +1,1 @@
+["ros2", "launch", "team13_simulation", "navigation.launch.py", "start_gazebo:=true", "gui:=false", "rviz:=false", "map:=/home/ronaldo/team13_ws/demo_auto_20261122_01/map/office_explored.yaml", "set_initial_pose:=true", "initial_x:=0.0", "initial_y:=0.0", "initial_yaw:=0.0"]

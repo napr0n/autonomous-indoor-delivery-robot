@@ -1,0 +1,85 @@
+{
+  "map": "/home/ronaldo/team13_ws/demo_auto_20261123_01/map/office_explored.yaml",
+  "alignment_map_to_world": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "checks": {
+    "no_slam_node": true,
+    "single_map_server_publisher": true,
+    "tf_single_parent_per_frame": true,
+    "tf_chain_present": true,
+    "pose_available": true,
+    "amcl_matches_simulator_truth": true,
+    "scan_matches_map": true
+  },
+  "last_tf_error": "Lookup would require extrapolation into the future.  Requested time 15.973000 but the latest data is at time 15.969000, when looking up transform from frame [base_link] to frame [map]",
+  "graph": {
+    "slam_nodes": [],
+    "map_publishers": [
+      "map_server"
+    ]
+  },
+  "tf": {
+    "edges": {
+      "yh_Link": [
+        "base_link"
+      ],
+      "yq_Link": [
+        "base_link"
+      ],
+      "zh_Link": [
+        "base_link"
+      ],
+      "zq_Link": [
+        "base_link"
+      ],
+      "imu_Link": [
+        "base_link"
+      ],
+      "jq1_Link": [
+        "base_link"
+      ],
+      "jq2_Link": [
+        "jq1_Link"
+      ],
+      "radar_Link": [
+        "base_link"
+      ],
+      "odom": [
+        "map"
+      ],
+      "base_link": [
+        "odom"
+      ]
+    },
+    "children_with_multiple_parents": {}
+  },
+  "amcl_map_pose": {
+    "x": 0.002203515596009165,
+    "y": 0.0004978383374073285,
+    "yaw": -0.0071034349603835345
+  },
+  "simulator_truth_world_pose": {
+    "x": 0.0021920812962998096,
+    "y": 0.0004925957336229507,
+    "yaw": -0.007134040276032104
+  },
+  "truth_minus_tf_stamp_s": 0.076,
+  "localization_error_vs_simulator_truth": {
+    "xy_m": 1.257887531869742e-05,
+    "yaw_rad": 3.0605315648569303e-05
+  },
+  "scan_alignment": {
+    "finite_beams": 360,
+    "beams_inside_map": 360,
+    "beams_into_unobserved_space": 0,
+    "matched_fraction_of_all_beams": 1.0,
+    "matched_fraction": 1.0,
+    "median_distance_to_occupied_m": 0.0,
+    "tolerance_m": 0.1,
+    "definition": "matched_fraction excludes beams ending outside the map or in unknown cells; at least 30 judged beams are required"
+  },
+  "passed": true
+}

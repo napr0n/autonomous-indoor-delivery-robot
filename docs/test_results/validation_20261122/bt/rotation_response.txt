@@ -1,0 +1,6 @@
+Pure-rotation /cmd_vel (vx=0) held >=1.0 s vs mean measured /odom yaw rate (WORLD source)
+  |cmd wz| 0.05 rad/s: holds 3, measured |wz| mean 0.005 rad/s (min 0.001, max 0.009)
+  |cmd wz| 0.10 rad/s: holds 1, measured |wz| mean 0.051 rad/s (min 0.051, max 0.051)
+  |cmd wz| 0.15 rad/s: holds 1, measured |wz| mean 0.076 rad/s (min 0.076, max 0.076)
+  |cmd wz| 0.20 rad/s: holds 1, measured |wz| mean 0.067 rad/s (min 0.067, max 0.067)
+  |cmd wz| 0.35 rad/s: holds 2, measured |wz| mean 0.163 rad/s (min 0.145, max 0.182)

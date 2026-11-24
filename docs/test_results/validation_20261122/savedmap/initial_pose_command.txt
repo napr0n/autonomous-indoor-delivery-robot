@@ -1,0 +1,2 @@
+# Initial pose = Gazebo truth (/odom, WORLD source) at 21:13 local, map->world alignment fitted at <=1 cm / 0 deg.
+ros2 topic pub --once /initialpose geometry_msgs/msg/PoseWithCovarianceStamped "{header: {frame_id: map}, pose: {pose: {position: {x: 0.0217, y: 0.0038, z: 0.0}, orientation: {z: -0.03175, w: 0.99950}}, covariance: [0.0025,0,0,0,0,0, 0,0.0025,0,0,0,0, 0,0,0,0,0,0, 0,0,0,0,0,0, 0,0,0,0,0,0, 0,0,0,0,0,0.0076]}}"

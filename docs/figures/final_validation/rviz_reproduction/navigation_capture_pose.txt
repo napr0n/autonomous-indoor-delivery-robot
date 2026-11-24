@@ -1,0 +1,1 @@
+Capture of rviz_03/rviz_04: AMCL map-frame feedback pose (x, y) = (0.795, -0.456) at sim time 384.1 s, during NAV-R1.

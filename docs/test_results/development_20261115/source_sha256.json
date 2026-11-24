@@ -1,0 +1,18 @@
+{
+  "scripts/evaluate_coverage.py": "d4b92c208f03de7cf1b4a1d36a614526eaad9690cb9545bfdddc11dd9f760945",
+  "scripts/save_exploration_map.py": "e0831a35c2a7984f1c3a21554f3b0b0426ca32fc9c03d3bdba2147a919eb7bb1",
+  "scripts/validate_navigation.py": "04c4e5c97389a87e4c89199cfffef3e29af23811f2efcc825d0ce56db5f01647",
+  "scripts/frontier_geometry.py": "ddcde3bee72aaf8c6fc9180c311130755d6aae7528f3a0e294ec729c71f97ffc",
+  "scripts/demo_workflow.py": "1532551c65e72e2f2d182946cd653d45e32fcdb583d501c3e0a9642a3357344b",
+  "scripts/frontier_explorer.py": "63eebef0d2e56bbd1fe5a0f04040db7fe95013afddcd51184d7dad3da692c8fe",
+  "launch/mapping.launch.py": "bcfa6a1f10cbe0fddd98ebb2f97d5a9551814e75ab2f20d052661347956b63fe",
+  "launch/exploration_mapping.launch.py": "ebee1c781df0e93517383ccb5f10469b12821f674266893fe83bd60b15b2e451",
+  "launch/gazebo_robot.launch.py": "1e391623cdfcbec0e2f60999447b040835893ae1921359b639dea437245c2d49",
+  "launch/display_robot.launch.py": "9aee953e83940b20463cc6bfcb50c93cf14e8c30fad3752697b6796d29b5a2f6",
+  "launch/navigation.launch.py": "455020292c9dc79ed6e5bcdb204ac40759040489d77e2430b4b91fe1e3ae1b74",
+  "launch/saved_map.launch.py": "06e343e4a6fbd651d722f47363c3a2d9ab5ae5ae0246c6973a659a8674f1229a",
+  "docs/test_results/nav003/record_trial.py": "eb191c67803f8f9a4766b8be7f7961bbd45eddbad85d7840e57b395620f86b8b",
+  "tests/test_exploration.py": "8f46c8bb2c10ca5a897184fe949c28cac273d103e41d941f3e2b571f282a0671",
+  "CMakeLists.txt": "5e7e45d872138afb4e4244c82f4b360dbaae30a7bb3bd4a306ff139cb8a91417",
+  "package.xml": "a6f1f1dd5955106add354c43453878375dd00dcd12f872ace4d827737265d76a"
+}

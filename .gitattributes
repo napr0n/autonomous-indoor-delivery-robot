@@ -1,0 +1,6 @@
+# Verbatim experiment evidence is stored exactly as recorded: CSV files use the CRLF
+# row terminator written by Python's csv module, and ROS logs are raw console output.
+# Exempt them from whitespace checks instead of rewriting the evidence.
+*.csv -whitespace
+*.log -whitespace
+docs/test_results/sim2real_20261123/checks/*.txt -whitespace

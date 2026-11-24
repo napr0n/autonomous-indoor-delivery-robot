@@ -1,0 +1,90 @@
+{
+  "pairs": [
+    {
+      "start": "Home",
+      "goal": "Hallway",
+      "planned": true,
+      "status": 4,
+      "length_m": 0.77
+    },
+    {
+      "start": "Home",
+      "goal": "South Room",
+      "planned": true,
+      "status": 4,
+      "length_m": 1.874
+    },
+    {
+      "start": "Home",
+      "goal": "North Room",
+      "planned": true,
+      "status": 4,
+      "length_m": 1.83
+    },
+    {
+      "start": "Hallway",
+      "goal": "Home",
+      "planned": true,
+      "status": 4,
+      "length_m": 0.73
+    },
+    {
+      "start": "Hallway",
+      "goal": "South Room",
+      "planned": true,
+      "status": 4,
+      "length_m": 1.384
+    },
+    {
+      "start": "Hallway",
+      "goal": "North Room",
+      "planned": true,
+      "status": 4,
+      "length_m": 2.563
+    },
+    {
+      "start": "South Room",
+      "goal": "Home",
+      "planned": true,
+      "status": 4,
+      "length_m": 1.824
+    },
+    {
+      "start": "South Room",
+      "goal": "Hallway",
+      "planned": true,
+      "status": 4,
+      "length_m": 1.329
+    },
+    {
+      "start": "South Room",
+      "goal": "North Room",
+      "planned": true,
+      "status": 4,
+      "length_m": 3.664
+    },
+    {
+      "start": "North Room",
+      "goal": "Home",
+      "planned": true,
+      "status": 4,
+      "length_m": 1.847
+    },
+    {
+      "start": "North Room",
+      "goal": "Hallway",
+      "planned": true,
+      "status": 4,
+      "length_m": 2.586
+    },
+    {
+      "start": "North Room",
+      "goal": "South Room",
+      "planned": true,
+      "status": 4,
+      "length_m": 3.693
+    }
+  ],
+  "all_planned": true,
+  "note": "Nav2 NavFn planning on the global costmap only; no motion."
+}

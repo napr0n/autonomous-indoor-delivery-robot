@@ -1,0 +1,1 @@
+ | doorway diagnosis; run03 map; adopted default (shim, DWB unchanged); /evaluation recorded | -0.3 -1.1 0 -0.74 0.41 1.5707963

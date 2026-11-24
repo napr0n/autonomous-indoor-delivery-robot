@@ -1,0 +1,104 @@
+{
+  "started": "2026-11-23T09:56:46-0500",
+  "stages": [
+    {
+      "stage": "mapping_stack_active",
+      "status": "ok",
+      "wall_s": 8.0
+    },
+    {
+      "stage": "exploration",
+      "status": "ok",
+      "wall_s": 852.1,
+      "exit_code": 0,
+      "nav2_bond_failures": 0,
+      "navigation_succeeded": 14,
+      "navigation_failed": 0,
+      "navigation_canceled": 0,
+      "stop_reason": "no_cleared_frontier_targets_no_reachable_targets_under_current_constraints_not_full_coverage"
+    },
+    {
+      "stage": "map_saved",
+      "status": "ok",
+      "wall_s": 3.1,
+      "map": "/home/ronaldo/team13_ws/demo_auto_20261123_01/map/office_explored.yaml"
+    },
+    {
+      "stage": "coverage_and_alignment",
+      "status": "ok",
+      "wall_s": 1.9,
+      "reachable_observed_fraction": 0.999549211119459,
+      "identity_within_one_cell": 0.9989235737351991
+    },
+    {
+      "stage": "mapping_shutdown",
+      "status": "ok",
+      "wall_s": 0.8
+    },
+    {
+      "stage": "localization_stack_active",
+      "status": "ok",
+      "wall_s": 8.0
+    },
+    {
+      "stage": "localization_gate_initial",
+      "status": "ok",
+      "wall_s": 3.3,
+      "xy_m": 1.4729111992391837e-05,
+      "yaw_rad": 3.1699777653632945e-05,
+      "scan_match": 1.0
+    },
+    {
+      "stage": "goal_01",
+      "status": "ok",
+      "wall_s": 17.5,
+      "navigation_status": "4",
+      "elapsed_sim_s": "13.600000000000001",
+      "planned_length_m": "0.7699999552965511",
+      "xy_error_m": "0.10581328404241666",
+      "yaw_error_rad": "0.0657984102432885",
+      "recovery_count_max_observed": "0",
+      "amcl_vs_truth_xy_m": 0.016145040665478044
+    },
+    {
+      "stage": "goal_02",
+      "status": "ok",
+      "wall_s": 40.0,
+      "navigation_status": "4",
+      "elapsed_sim_s": "36.2",
+      "planned_length_m": "1.3649107224894892",
+      "xy_error_m": "0.09546662361465463",
+      "yaw_error_rad": "0.19535450916699285",
+      "recovery_count_max_observed": "0",
+      "amcl_vs_truth_xy_m": 0.05148243159267995
+    },
+    {
+      "stage": "goal_03",
+      "status": "ok",
+      "wall_s": 74.3,
+      "navigation_status": "4",
+      "elapsed_sim_s": "67.80000000000001",
+      "planned_length_m": "1.7639722184393938",
+      "xy_error_m": "0.11340277415667889",
+      "yaw_error_rad": "0.21124197743780507",
+      "recovery_count_max_observed": "0",
+      "amcl_vs_truth_xy_m": 0.03059279457390344
+    }
+  ],
+  "cleanup": [
+    {
+      "process": "mapping.log",
+      "signal": "SIGINT",
+      "returncode": 0
+    },
+    {
+      "process": "localization.log",
+      "signal": "SIGINT",
+      "returncode": 0
+    }
+  ],
+  "result": "COMPLETED",
+  "limitation": "Workflow completion is not full-office coverage.",
+  "leftover_processes_after_cleanup": [],
+  "finished": "2026-11-23T10:13:37-0500"
+}

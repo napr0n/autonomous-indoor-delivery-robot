@@ -1,0 +1,89 @@
+{
+  "scenario": "baseline",
+  "start": "Hallway",
+  "destination": "North Room",
+  "obstacles": [],
+  "map": "/home/ronaldo/team13_ws/src/team13_simulation/deployment/src/team13_robot_bringup/maps/office_explored_20261123.yaml",
+  "map_file_sha256_before": "fc47beba99fae01930d82056ce78991b33370893db24dcd4433ec2dd0cf799bf",
+  "navigation_args": [],
+  "started": "2026-11-23T20:23:42-0500",
+  "result": "COMPLETED",
+  "limitation": "Simulation only (Gazebo Classic, simulated LiDAR and drivetrain).",
+  "localization_initial": {
+    "exit_code": 0,
+    "xy_m": 2.3448916720356546e-05,
+    "yaw_rad": 1.001153752837802e-05,
+    "scan_match": 1.0
+  },
+  "pre_leg": {
+    "destination": "Hallway",
+    "state": "SUCCEEDED",
+    "detail": "Arrived at Hallway",
+    "duration_wall_s": 14.13,
+    "recoveries": 0,
+    "final_truth": [
+      0.6643126434119874,
+      -0.05003599957748064,
+      0.00546185674107378
+    ]
+  },
+  "test_leg": {
+    "destination": "North Room",
+    "state": "SUCCEEDED",
+    "detail": "Arrived at North Room",
+    "duration_wall_s": 63.48,
+    "recoveries": 0,
+    "final_truth": [
+      -0.9212508873943368,
+      1.2331385670748731,
+      1.7279584306712041
+    ],
+    "final_xy_error_truth_m": 0.103,
+    "final_yaw_error_truth_rad": 0.157
+  },
+  "dynamic_trigger": null,
+  "first_detection_sim_s": {},
+  "min_obstacle_clearance_m": {},
+  "min_wall_or_furniture_clearance_m": 0.2558,
+  "contact_detected": false,
+  "localization_after_test_leg": {
+    "exit_code": 1,
+    "xy_m": 0.014035163491483715,
+    "yaw_rad": 0.0008753335842335286,
+    "scan_match": 0.7055555555555556
+  },
+  "map_topic": {
+    "first": {
+      "sim_s": 0.0,
+      "sha256": "a12962b950600f6d9e4c9ef96465e12401a5caf2235aa6de3ce21d06c7836a98",
+      "width": 121,
+      "height": 100,
+      "occupied": 929,
+      "free": 9993,
+      "unknown": 1178
+    },
+    "last": {
+      "sim_s": 0.0,
+      "sha256": "a12962b950600f6d9e4c9ef96465e12401a5caf2235aa6de3ce21d06c7836a98",
+      "width": 121,
+      "height": 100,
+      "occupied": 929,
+      "free": 9993,
+      "unknown": 1178
+    },
+    "messages": 1,
+    "unchanged": true
+  },
+  "map_file_sha256_after": "fc47beba99fae01930d82056ce78991b33370893db24dcd4433ec2dd0cf799bf",
+  "map_file_unchanged": true,
+  "nav2_bond_failures": 0,
+  "cleanup": [
+    {
+      "process": "stack",
+      "signal": "SIGINT",
+      "returncode": 0
+    }
+  ],
+  "leftover_processes": [],
+  "finished": "2026-11-23T20:25:18-0500"
+}

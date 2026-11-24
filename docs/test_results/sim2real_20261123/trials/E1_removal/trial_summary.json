@@ -1,0 +1,122 @@
+{
+  "scenario": "removal",
+  "start": "Hallway",
+  "destination": "North Room",
+  "obstacles": [
+    {
+      "name": "obstacle_e",
+      "center": [
+        -0.35,
+        0.3
+      ],
+      "size": [
+        0.3,
+        0.3
+      ]
+    }
+  ],
+  "map": "/home/ronaldo/team13_ws/src/team13_simulation/deployment/src/team13_robot_bringup/maps/office_explored_20261123.yaml",
+  "map_file_sha256_before": "fc47beba99fae01930d82056ce78991b33370893db24dcd4433ec2dd0cf799bf",
+  "navigation_args": [],
+  "started": "2026-11-23T20:21:59-0500",
+  "result": "COMPLETED",
+  "limitation": "Simulation only (Gazebo Classic, simulated LiDAR and drivetrain).",
+  "localization_initial": {
+    "exit_code": 0,
+    "xy_m": 2.5701223661969384e-05,
+    "yaw_rad": 1.1463693799593914e-06,
+    "scan_match": 1.0
+  },
+  "pre_leg": {
+    "destination": "Hallway",
+    "state": "SUCCEEDED",
+    "detail": "Arrived at Hallway",
+    "duration_wall_s": 13.37,
+    "recoveries": 0,
+    "final_truth": [
+      0.6613701961725733,
+      -0.04216398609956198,
+      -0.07670772742197546
+    ]
+  },
+  "pre_leg_detection": {
+    "obstacle_e": {
+      "global_marked": true,
+      "lethal_cells": 65
+    }
+  },
+  "removal": {
+    "obstacle_e": {
+      "global_cleared": true,
+      "wall_s_to_clear": 1.6,
+      "baseline_lethal_cells": 9,
+      "lethal_cells_after": 9,
+      "local_lethal_cells_after": 0
+    }
+  },
+  "test_leg": {
+    "destination": "North Room",
+    "state": "SUCCEEDED",
+    "detail": "Arrived at North Room",
+    "duration_wall_s": 67.35,
+    "recoveries": 0,
+    "final_truth": [
+      -0.9366538886744692,
+      1.251346184987516,
+      1.7408189384326993
+    ],
+    "final_xy_error_truth_m": 0.08,
+    "final_yaw_error_truth_rad": 0.17
+  },
+  "dynamic_trigger": null,
+  "first_detection_sim_s": {
+    "scan_obstacle_e": 21.200000000000003,
+    "local_marked_obstacle_e": 21.400000000000002,
+    "global_marked_obstacle_e": 21.8
+  },
+  "min_obstacle_clearance_m": {
+    "obstacle_e": 0.7976
+  },
+  "min_wall_or_furniture_clearance_m": 0.225,
+  "contact_detected": false,
+  "localization_after_test_leg": {
+    "exit_code": 1,
+    "xy_m": 0.04392189046669396,
+    "yaw_rad": 0.0006059545291474677,
+    "scan_match": 0.7027777777777777
+  },
+  "map_topic": {
+    "first": {
+      "sim_s": 7.0,
+      "sha256": "a12962b950600f6d9e4c9ef96465e12401a5caf2235aa6de3ce21d06c7836a98",
+      "width": 121,
+      "height": 100,
+      "occupied": 929,
+      "free": 9993,
+      "unknown": 1178
+    },
+    "last": {
+      "sim_s": 7.0,
+      "sha256": "a12962b950600f6d9e4c9ef96465e12401a5caf2235aa6de3ce21d06c7836a98",
+      "width": 121,
+      "height": 100,
+      "occupied": 929,
+      "free": 9993,
+      "unknown": 1178
+    },
+    "messages": 1,
+    "unchanged": true
+  },
+  "map_file_sha256_after": "fc47beba99fae01930d82056ce78991b33370893db24dcd4433ec2dd0cf799bf",
+  "map_file_unchanged": true,
+  "nav2_bond_failures": 0,
+  "cleanup": [
+    {
+      "process": "stack",
+      "signal": "SIGINT",
+      "returncode": 0
+    }
+  ],
+  "leftover_processes": [],
+  "finished": "2026-11-23T20:23:36-0500"
+}

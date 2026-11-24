@@ -1,0 +1,37 @@
+# ROS/colcon generated output
+/build/
+/install/
+/log/
+/Testing/
+# Python and test caches
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.coverage
+htmlcov/
+# Temporary/editor/OS artifacts
+*.swp
+*.swo
+*~
+*.tmp
+*.bak
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+# Local environments and secrets
+.venv/
+venv/
+.env
+.env.*
+# Large generated recording data; retain curated text logs and screenshots
+*.bag
+*.db3
+*.mcap
+/rosbag2_*/
+# Deployment archives and raw experiment arrays (kept outside Git; see docs/test_results)
+deploy_out/
+*.tar.gz
+*.tar.gz.sha256
+*.npz

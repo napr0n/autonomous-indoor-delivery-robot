@@ -1,0 +1,1 @@
+["/usr/bin/python3", "/home/ronaldo/team13_ws/src/team13_simulation/scripts/check_localization.py", "--map", "/home/ronaldo/team13_ws/demo_auto_20261123_01/map/office_explored.yaml", "--output", "/home/ronaldo/team13_ws/demo_auto_20261123_01/localization_gate_goal_01_try1.json", "--max-xy-error", "0.15", "--max-yaw-error", "0.15"]

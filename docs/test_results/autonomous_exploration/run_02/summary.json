@@ -1,0 +1,26 @@
+{
+  "state": "STOPPED",
+  "selected_candidates": 5,
+  "plans_succeeded": 5,
+  "plans_failed": 0,
+  "navigation_goals_sent": 5,
+  "navigation_succeeded": 5,
+  "navigation_failed": 0,
+  "navigation_canceled": 0,
+  "navigation_rejected": 0,
+  "stop_reason": "goal_or_candidate_limit",
+  "selection_stop_sim_s": 300.0,
+  "start_sim_s": 140.0,
+  "latest_sim_s": 461.8,
+  "elapsed_sim_s": 160.0,
+  "elapsed_wall_s": 163.48447041500003,
+  "initial_observed_area_m2": 2.585000077039004,
+  "latest_map": {
+    "free": 6868,
+    "occupied": 461,
+    "unknown": 4671,
+    "intermediate": 0,
+    "observed_area_m2": 18.322500546053057
+  },
+  "limitation": "Cell statistics are not surveyed office coverage; no independent ground truth."
+}

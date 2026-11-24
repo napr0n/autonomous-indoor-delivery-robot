@@ -1,0 +1,9 @@
+{
+  "output": "/home/ronaldo/team13_ws/sim2real_20261123/C1_dynamic",
+  "scenario": "dynamic",
+  "start": "Hallway",
+  "destination": "North Room",
+  "mission_timeout": 420.0,
+  "startup_timeout": 300.0,
+  "navigation_args": []
+}

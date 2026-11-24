@@ -1,0 +1,24 @@
+id,element,type,world_center_x_m,world_center_y_m,size_x_m,size_y_m,sim_height_m,world_min_x_m,world_max_x_m,world_min_y_m,world_max_y_m,ref_E_min_cm,ref_E_max_cm,ref_N_min_cm,ref_N_max_cm,yaw_rad,notes
+W1,wall_west,exterior wall,-3.05,0.0,0.1,5.2,2.0,-3.1,-3.0,-2.6,2.6,-10.0,0.0,-10.0,510.0,,SDF box collision geometry
+W2,wall_east,exterior wall,3.05,0.0,0.1,5.2,2.0,3.0,3.1,-2.6,2.6,600.0,610.0,-10.0,510.0,,SDF box collision geometry
+W3,wall_north,exterior wall,0.0,2.55,6.0,0.1,2.0,-3.0,3.0,2.5,2.6,0.0,600.0,500.0,510.0,,SDF box collision geometry
+W4,wall_south,exterior wall,0.0,-2.55,6.0,0.1,2.0,-3.0,3.0,-2.6,-2.5,0.0,600.0,-10.0,0.0,,SDF box collision geometry
+P1,north_partition_west,interior partition,-2.25,0.65,1.5,0.1,2.0,-3.0,-1.5,0.6,0.7,0.0,150.0,310.0,320.0,,SDF box collision geometry
+P2,north_partition_east,interior partition,1.25,0.65,3.5,0.1,2.0,-0.5,3.0,0.6,0.7,250.0,600.0,310.0,320.0,,SDF box collision geometry
+P3,south_partition_west,interior partition,-1.25,-0.65,3.5,0.1,2.0,-3.0,0.5,-0.7,-0.6,0.0,350.0,180.0,190.0,,SDF box collision geometry
+P4,south_partition_east,interior partition,2.25,-0.65,1.5,0.1,2.0,1.5,3.0,-0.7,-0.6,450.0,600.0,180.0,190.0,,SDF box collision geometry
+F1,north_desk,furniture obstacle,-2.0,1.7,0.9,0.7,0.75,-2.45,-1.55,1.35,2.05,55.0,145.0,385.0,455.0,,SDF box collision geometry
+F2,north_cabinet,furniture obstacle,1.8,1.75,1.2,0.6,1.0,1.2,2.4,1.45,2.05,420.0,540.0,395.0,455.0,,SDF box collision geometry
+F3,south_desk,furniture obstacle,-1.8,-1.7,1.2,0.7,0.75,-2.4,-1.2,-2.05,-1.35,60.0,180.0,45.0,115.0,,SDF box collision geometry
+F4,south_cabinet,furniture obstacle,2.1,-1.8,0.6,0.6,1.0,1.8,2.4,-2.1,-1.5,480.0,540.0,40.0,100.0,,SDF box collision geometry
+SD,South doorway,doorway (derived gap),1.0,-0.65,1.0,0.1,,0.5,1.5,-0.7,-0.6,350.0,450.0,180.0,190.0,,clear opening between partition ends
+ND,North doorway,doorway (derived gap),-1.0,0.65,1.0,0.1,,-1.5,-0.5,0.6,0.7,150.0,250.0,310.0,320.0,,clear opening between partition ends
+,South room,room/hallway (derived clear space),0.0,-1.6,6.0,1.8,,-3.0,3.0,-2.5,-0.7,0.0,600.0,0.0,180.0,,between inside faces
+,Hallway,room/hallway (derived clear space),0.0,0.0,6.0,1.2,,-3.0,3.0,-0.6,0.6,0.0,600.0,190.0,310.0,,between inside faces
+,North room,room/hallway (derived clear space),0.0,1.6,6.0,1.8,,-3.0,3.0,0.7,2.5,0.0,600.0,320.0,500.0,,between inside faces
+R0,reference corner,reference point,-3.0,-2.5,,,,-3.0,-3.0,-2.5,-2.5,0,0,0,0,,inside corner of west and south walls
+S,robot start,robot pose,0.0,0.0,,,,0.0,0.0,0.0,0.0,300.0,300.0,250.0,250.0,0.0,gazebo_robot.launch.py spawn; AMCL initial pose default; heading +x
+,Home,named destination,0.0,0.0,,,,0.0,0.0,0.0,0.0,300.0,300.0,250.0,250.0,0.0,map frame = world frame (identity alignment measured 2026-11-23)
+,Hallway,named destination,0.75,0.0,,,,0.75,0.75,0.0,0.0,375.0,375.0,250.0,250.0,0.0,map frame = world frame (identity alignment measured 2026-11-23)
+,South Room,named destination,1.0,-1.3,,,,1.0,1.0,-1.3,-1.3,400.0,400.0,120.0,120.0,-1.5707963,map frame = world frame (identity alignment measured 2026-11-23)
+,North Room,named destination,-1.0,1.3,,,,-1.0,-1.0,1.3,1.3,200.0,200.0,380.0,380.0,1.5707963,map frame = world frame (identity alignment measured 2026-11-23)

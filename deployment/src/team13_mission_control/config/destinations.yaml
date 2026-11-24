@@ -1,0 +1,51 @@
+# Named navigation destinations for the office delivery robot.
+#
+# Coordinates are in the `map` frame of the validated saved map from the November 23, 2026
+# unattended workflow (office_explored_20261123.pgm, SHA-256 below). That map fits the Gazebo
+# world at identity (measured: 99.9% of occupied cells within one 0.05 m cell), so map
+# coordinates equal world coordinates and the physical floor marks in
+# docs/physical_deployment/office_construction_drawing.pdf.
+#
+# To add a destination, append an entry and run:
+#   ros2 run team13_mission_control team13_destinations validate
+# No navigation code changes are needed. Names are matched case-insensitively; spaces,
+# hyphens and underscores are equivalent ("north_room" == "North Room").
+schema_version: 1
+frame_id: map
+map_image_sha256: fc47beba99fae01930d82056ce78991b33370893db24dcd4433ec2dd0cf799bf
+home: Home
+# Minimum distance (m) from the goal point to the nearest occupied or unknown map cell.
+# 0.19 m is the clearance used for every validated simulation goal.
+min_goal_clearance_m: 0.19
+destinations:
+  - name: Home
+    aliases: [start, base]
+    x: 0.0
+    y: 0.0
+    yaw: 0.0
+    description: Start and return position, hallway centre, facing +x (east).
+    provenance: Start pose and final goal of the 2026-11-23 unattended workflow.
+  - name: Hallway
+    aliases: []
+    x: 0.75
+    y: 0.0
+    yaw: 0.0
+    description: Hallway, 0.75 m east of Home.
+    provenance: Goal 1 of the 2026-11-23 unattended workflow.
+  - name: South Room
+    aliases: [south]
+    x: 1.0
+    y: -1.3
+    yaw: -1.5707963
+    description: South room, 0.65 m inside the south doorway, facing -y.
+    provenance: Goal 2 of the 2026-11-23 unattended workflow.
+  - name: North Room
+    aliases: [north]
+    x: -1.0
+    y: 1.3
+    yaw: 1.5707963
+    description: North room, 0.65 m inside the north doorway, facing +y (arrival direction).
+    provenance: >-
+      Selected 2026-11-23 on the saved map as the mirror of the validated South Room goal
+      through the north doorway; validated offline and by Nav2 navigation in simulation
+      (docs/test_results/sim2real_20261123/).

@@ -1,0 +1,39 @@
+{
+  "map": {
+    "yaml": "/home/ronaldo/team13_ws/src/team13_simulation/docs/test_results/development_20261115/final_map/office_explored.yaml",
+    "image": "/home/ronaldo/team13_ws/src/team13_simulation/docs/test_results/development_20261115/final_map/office_explored.pgm",
+    "resolution_m": 0.05,
+    "origin": [
+      -3.01,
+      -2.59,
+      0
+    ],
+    "width": 121,
+    "height": 89,
+    "occupied": 677,
+    "free": 6808,
+    "unknown": 3284,
+    "observed_area_m2": 18.712500000000002,
+    "free_area_m2": 17.020000000000003,
+    "occupied_area_m2": 1.6925000000000003,
+    "unknown_area_m2": 8.21,
+    "sha256": "710a2317820445deb03d3aba24882861f7f311c2f5974ca0cf0a4b3648f77685",
+    "limitation": "Map-cell statistics do not establish full office coverage."
+  },
+  "alignment_map_to_world": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "baseline_resolution_m": 0.05,
+  "baseline": "Spawn-connected robot centers, padded radius 0.14 m, conservative rasterized SDF boxes",
+  "reachable_area_m2": 16.637500000000003,
+  "reachable_class_area_m2": {
+    "free": 11.660000000000002,
+    "occupied": 0.0,
+    "unknown": 4.977500000000001
+  },
+  "reachable_observed_fraction": 0.7008264462809918,
+  "reachable_free_fraction": 0.7008264462809918,
+  "limitation": "Conditional on alignment; occupied-on-reachable cells indicate mismatch. Not total floor or visibility coverage."
+}

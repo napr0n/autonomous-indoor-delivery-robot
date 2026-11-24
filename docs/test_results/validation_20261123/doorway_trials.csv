@@ -1,0 +1,27 @@
+series,configuration,trial,goal,leg,status,planned_length_m,elapsed_sim_s,recoveries,map_frame_xy_error_m,notes
+DR,DR: RotationShim + DWB (2026-11-22 adopted default),DR-01,"(-0.3, -1.1, 0.000)",south room,,2.5719,,15,,INCOMPLETE/ERROR: TimeoutError: simulation watchdog expired
+DR,DR: RotationShim + DWB (2026-11-22 adopted default),DR-02,"(-0.74, 0.41, 1.571)",hallway (north doorway),,1.4380,,,,INCOMPLETE/ERROR: TimeoutError: wall watchdog expired (not a simulation duration)
+DR,DR: RotationShim + DWB (2026-11-22 adopted default),DR-03,"(-0.3, -1.1, 0.000)",south room,4,2.0187,155.3,3,0.1083,
+DR,DR: RotationShim + DWB (2026-11-22 adopted default),DR-04,"(-0.74, 0.41, 1.571)",hallway (north doorway),,3.3709,,14,,INCOMPLETE/ERROR: TimeoutError: simulation watchdog expired
+DR,DR: RotationShim + DWB (2026-11-22 adopted default),DR-05,"(-0.3, -1.1, 0.000)",south room,4,0.6947,39.600,0,0.0954,
+DR,DR: RotationShim + DWB (2026-11-22 adopted default),DR-06,"(-0.74, 0.41, 1.571)",hallway (north doorway),6,3.3356,133.79,5,1.6199,
+DM,"DM: DR + DWB min_speed_theta 0.15, min_speed_xy 0.005",DM-01,"(-0.3, -1.1, 0.000)",south room,4,2.5719,242.60,7,0.1052,
+DM,"DM: DR + DWB min_speed_theta 0.15, min_speed_xy 0.005",DM-02,"(-0.74, 0.41, 1.571)",hallway (north doorway),6,3.3194,279.09,19,1.7068,spans 23:33-08:51 host suspend (sim time frozen); trajectory matches DM-04
+DM,"DM: DR + DWB min_speed_theta 0.15, min_speed_xy 0.005",DM-03,"(-0.3, -1.1, 0.000)",south room,4,0.4611,81.800,3,0.0948,
+DM,"DM: DR + DWB min_speed_theta 0.15, min_speed_xy 0.005",DM-04,"(-0.74, 0.41, 1.571)",hallway (north doorway),6,3.4152,275.70,15,1.6972,
+DM,"DM: DR + DWB min_speed_theta 0.15, min_speed_xy 0.005",DM-05,"(-0.3, -1.1, 0.000)",south room,4,0.5109,42.200,1,0.0803,
+DM,"DM: DR + DWB min_speed_theta 0.15, min_speed_xy 0.005",DM-06,"(-0.74, 0.41, 1.571)",hallway (north doorway),6,3.3356,180.10,11,1.7910,final abort coincided with a ~6 s VM stall that tripped both Nav2 bond timeouts; no progress for 180 s before
+DE,DE: DR repeated with /evaluation recorded (diagnosis),DE-01,"(-0.3, -1.1, 0.000)",south room,,2.5719,,15,,INCOMPLETE/ERROR: TimeoutError: simulation watchdog expired
+DE,DE: DR repeated with /evaluation recorded (diagnosis),DE-02,"(-0.74, 0.41, 1.571)",hallway (north doorway),4,1.5014,41.300,1,0.1087,started from the DE-01 stall position
+DP,DP: DR + DWB forward_prune_distance 0.5,DP-01,"(-0.3, -1.1, 0.000)",south room,4,2.5719,69.4,1,0.1016,
+DP,DP: DR + DWB forward_prune_distance 0.5,DP-02,"(-0.74, 0.41, 1.571)",hallway (north doorway),4,3.3709,71.2,0,0.1186,
+DP,DP: DR + DWB forward_prune_distance 0.5,DP-03,"(-0.3, -1.1, 0.000)",south room,4,3.2941,92.700,4,0.0679,
+DP,DP: DR + DWB forward_prune_distance 0.5,DP-04,"(-0.74, 0.41, 1.571)",hallway (north doorway),4,3.3682,69.999,1,0.1058,
+DP,DP: DR + DWB forward_prune_distance 0.5,DP-05,"(-0.3, -1.1, 0.000)",south room,4,3.3727,199.2,6,0.0915,
+DP,DP: DR + DWB forward_prune_distance 0.5,DP-06,"(-0.74, 0.41, 1.571)",hallway (north doorway),4,3.4876,73.0,2,0.1081,
+DQ,DQ: DP + bt_navigator default_server_timeout 100 ms,DQ-01,"(-0.3, -1.1, 0.000)",south room,4,2.5719,66.3,0,0.0990,
+DQ,DQ: DP + bt_navigator default_server_timeout 100 ms,DQ-02,"(-0.74, 0.41, 1.571)",hallway (north doorway),4,3.3356,70.6,0,0.1113,
+DQ,DQ: DP + bt_navigator default_server_timeout 100 ms,DQ-03,"(-0.3, -1.1, 0.000)",south room,4,3.3727,187.60,6,0.1082,
+DQ,DQ: DP + bt_navigator default_server_timeout 100 ms,DQ-04,"(-0.74, 0.41, 1.571)",hallway (north doorway),4,3.3309,72.699,0,0.1099,
+DQ,DQ: DP + bt_navigator default_server_timeout 100 ms,DQ-05,"(-0.3, -1.1, 0.000)",south room,4,3.2941,88.700,0,0.1062,
+DQ,DQ: DP + bt_navigator default_server_timeout 100 ms,DQ-06,"(-0.74, 0.41, 1.571)",hallway (north doorway),4,3.3682,70.299,0,0.0894,

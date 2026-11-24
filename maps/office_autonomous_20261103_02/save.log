@@ -1,0 +1,13 @@
+[INFO] [1793733747.631291535] [map_saver]: 
+	map_saver lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1793733747.631458408] [map_saver]: Creating
+[INFO] [1793733747.632068344] [map_saver]: Configuring
+[INFO] [1793733747.634093808] [map_saver]: Saving map from '/map' topic to '/home/ronaldo/team13_ws/src/team13_simulation/maps/office_autonomous_20261103_02/office_explored' file
+[INFO] [1793733748.134817291] [map_io]: Received a 122 X 103 map @ 0.05 m/pix
+[INFO] [1793733748.149808005] [map_io]: Writing map occupancy data to /home/ronaldo/team13_ws/src/team13_simulation/maps/office_autonomous_20261103_02/office_explored.pgm
+[INFO] [1793733748.150216071] [map_io]: Writing map metadata to /home/ronaldo/team13_ws/src/team13_simulation/maps/office_autonomous_20261103_02/office_explored.yaml
+[INFO] [1793733748.150358499] [map_io]: Map saved
+[INFO] [1793733748.150371022] [map_saver]: Map saved successfully
+[INFO] [1793733748.155678520] [map_saver]: Destroying

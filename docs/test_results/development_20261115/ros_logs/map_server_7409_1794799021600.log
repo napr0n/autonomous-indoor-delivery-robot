@@ -1,0 +1,25 @@
+[INFO] [1794799021.719109280] [map_server]: 
+	map_server lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1794799021.719378757] [map_server]: Creating
+[INFO] [1794799021.760772957] [map_server]: Configuring
+[INFO] [1794799021.760880836] [map_io]: Loading yaml file: /home/ronaldo/team13_ws/src/team13_simulation/docs/test_results/development_20261115/final_map/office_explored.yaml
+[INFO] [1794799021.761104132] [map_io]: resolution: 0.05
+[INFO] [1794799021.761113996] [map_io]: origin[0]: -3.01
+[INFO] [1794799021.761117925] [map_io]: origin[1]: -2.59
+[INFO] [1794799021.761121273] [map_io]: origin[2]: 0
+[INFO] [1794799021.761124982] [map_io]: free_thresh: 0.196
+[INFO] [1794799021.761128621] [map_io]: occupied_thresh: 0.65
+[INFO] [1794799021.761767595] [map_io]: mode: trinary
+[INFO] [1794799021.761775113] [map_io]: negate: 0
+[INFO] [1794799021.761983444] [map_io]: Loading image_file: /home/ronaldo/team13_ws/src/team13_simulation/docs/test_results/development_20261115/final_map/office_explored.pgm
+[INFO] [1794799021.764007886] [map_io]: Read map /home/ronaldo/team13_ws/src/team13_simulation/docs/test_results/development_20261115/final_map/office_explored.pgm: 121 X 89 map @ 0.05 m/cell
+[INFO] [1794799022.012296047] [map_server]: Activating
+[INFO] [1794799022.012423874] [map_server]: Creating bond (map_server) to lifecycle manager.
+[INFO] [1794799487.449275415] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[INFO] [1794799487.449821426] [map_server]: Running Nav2 LifecycleNode rcl preshutdown (map_server)
+[INFO] [1794799487.449871978] [map_server]: Deactivating
+[INFO] [1794799487.449887074] [map_server]: Destroying bond (map_server) to lifecycle manager.
+[INFO] [1794799487.472120754] [map_server]: Cleaning up
+[INFO] [1794799487.472170975] [map_server]: Destroying bond (map_server) to lifecycle manager.

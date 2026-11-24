@@ -1,0 +1,8 @@
+FollowPath.forward_prune_distance: Double value is: 0.5
+FollowPath.prune_distance: Double value is: 2.0
+FollowPath.shorten_transformed_plan: Boolean value is: True
+FollowPath.min_speed_theta: Double value is: 0.0
+FollowPath.plugin: String value is: nav2_rotation_shim_controller::RotationShimController
+FollowPath.primary_controller: String value is: dwb_core::DWBLocalPlanner
+retry FollowPath.forward_prune_distance: Double value is: 0.5
+bt default_server_timeout: Integer value is: 100

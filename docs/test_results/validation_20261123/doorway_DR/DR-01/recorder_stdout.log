@@ -1,0 +1,38 @@
+doorway repro; run03 map; shim default | INCOMPLETE/ERROR: TimeoutError: simulation watchdog expired
+Cancellation requested; confirm robot stopped in RViz.
+{
+  "trial": "DR-01",
+  "mode": "navigation",
+  "goal_x_m": -0.3,
+  "goal_y_m": -1.1,
+  "goal_yaw_rad": 0.0,
+  "initial_x_m": 0.0005898459271693325,
+  "initial_y_m": 0.0001405925911328601,
+  "initial_yaw_rad": -0.002074048271668067,
+  "plan_status": 4,
+  "planning_time_s": 0.0,
+  "planned_length_m": 2.5719654129167733,
+  "plan_endpoint_error_m": 0.0,
+  "navigation_status": "",
+  "start_sim_s": 4.9,
+  "end_sim_s": "",
+  "elapsed_sim_s": "",
+  "elapsed_wall_s": "",
+  "final_x_m": "",
+  "final_y_m": "",
+  "final_yaw_rad": "",
+  "final_tf_stamp_sim_s": "",
+  "xy_error_m": "",
+  "yaw_error_rad": "",
+  "recovery_count_max_observed": 15,
+  "feedback_messages": 30323,
+  "notes": "doorway repro; run03 map; shim default | INCOMPLETE/ERROR: TimeoutError: simulation watchdog expired"
+}
+Traceback (most recent call last):
+  File "/home/ronaldo/team13_ws/src/team13_simulation/docs/test_results/nav003/record_trial.py", line 239, in <module>
+    main()
+  File "/home/ronaldo/team13_ws/src/team13_simulation/docs/test_results/nav003/record_trial.py", line 196, in main
+    result = n.wait(handle.get_result_async(), wall_limit=900, sim_limit=300)
+  File "/home/ronaldo/team13_ws/src/team13_simulation/docs/test_results/nav003/record_trial.py", line 96, in wait
+    raise TimeoutError('simulation watchdog expired')
+TimeoutError: simulation watchdog expired

@@ -1,0 +1,42 @@
+<!--
+  Hardware behavior tree for supervised commissioning.
+
+  Derived from Nav2 Humble navigate_to_pose_w_replanning_and_recovery.xml (Apache-2.0,
+  Open Navigation / Nav2 contributors), the tree validated in simulation. Unchanged: 1 Hz
+  replanning (ComputePathToPose), FollowPath, and the costmap-clearing contexts, so live
+  LiDAR obstacles still trigger replanning around them.
+
+  Changed for hardware: the recovery round-robin keeps only costmap clearing and Wait. The
+  Spin and BackUp recoveries are REMOVED because automatic recovery motions have not been
+  reviewed or validated on the physical robot (and reverse motion is disabled). Retries are
+  reduced from 6 to 3, so a blocked route ends with an ABORTED (FAILED) result sooner.
+  Re-enable motion recoveries only after a supervised review.
+-->
+<root main_tree_to_execute="MainTree">
+  <BehaviorTree ID="MainTree">
+    <RecoveryNode number_of_retries="3" name="NavigateRecovery">
+      <PipelineSequence name="NavigateWithReplanning">
+        <RateController hz="1.0">
+          <RecoveryNode number_of_retries="1" name="ComputePathToPose">
+            <ComputePathToPose goal="{goal}" path="{path}" planner_id="GridBased"/>
+            <ClearEntireCostmap name="ClearGlobalCostmap-Context" service_name="global_costmap/clear_entirely_global_costmap"/>
+          </RecoveryNode>
+        </RateController>
+        <RecoveryNode number_of_retries="1" name="FollowPath">
+          <FollowPath path="{path}" controller_id="FollowPath"/>
+          <ClearEntireCostmap name="ClearLocalCostmap-Context" service_name="local_costmap/clear_entirely_local_costmap"/>
+        </RecoveryNode>
+      </PipelineSequence>
+      <ReactiveFallback name="RecoveryFallback">
+        <GoalUpdated/>
+        <RoundRobin name="RecoveryActions">
+          <Sequence name="ClearingActions">
+            <ClearEntireCostmap name="ClearLocalCostmap-Subtree" service_name="local_costmap/clear_entirely_local_costmap"/>
+            <ClearEntireCostmap name="ClearGlobalCostmap-Subtree" service_name="global_costmap/clear_entirely_global_costmap"/>
+          </Sequence>
+          <Wait wait_duration="5"/>
+        </RoundRobin>
+      </ReactiveFallback>
+    </RecoveryNode>
+  </BehaviorTree>
+</root>
